@@ -1,9 +1,29 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-11-30T03:25:44.555155+00:00",
+  "updated_at": "2026-12-01T10:54:01.034626+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
+    {
+      "pmid": "43109577",
+      "title": "Diagnostic Imaging Features of Degenerative Segmental Instability Associated With Thoracic Intervertebral Disc Extrusion in a Dog: A Case Report.",
+      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+      "publication_date": "2027-Jan",
+      "abstract": "A 13-year-old neutered male Standard Poodle was evaluated for acute-onset ambulatory paraparesis localized to the T3-L3 spinal cord segments. Magnetic resonance imaging and computed tomography revealed severe degenerative changes at T12-T13, including intervertebral disc space collapse, spondylosis deformans, articular facet widening, epidural material, and vertebral misalignment, consistent with spondylolisthesis. Due to neurological deterioration despite conservative management, surgical stabilization and decompression were elected. Histopathology of the extradural lesion confirmed degenerated disc material. Progressive improvement occurred with no relapses at the 6-month follow-up. Thoracic segmental degenerative disease resulting in spondylolisthesis and instability may represent a novel degenerative entity in dogs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109577/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43109571",
+      "title": "Radiation Therapy Planning and Delivery Following Permanent Tracheostomy in a Cat With Adenocarcinoma of the Laryngotracheal Junction.",
+      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+      "publication_date": "2027-Jan",
+      "abstract": "Neoplastic lesions involving the laryngotracheal junction are rarely described in cats and present substantial therapeutic challenges due to the high risk of airway obstruction and anatomical constraints. Permanent tracheostomy may be required to maintain airway patency in severe cases, although this intervention does not address local disease progression and is associated with recognized long-term complications. Radiation therapy represents a potential modality for local tumor control; however, treatment planning in patients with surgically altered airway anatomy is technically complex and has been only rarely described in veterinary medicine. This report describes radiation therapy planning and clinical management in a cat with low-grade adenocarcinoma involving the laryngotracheal junction following permanent tracheostomy. Treatment planning was performed using non-contrast computed tomography (CT) under clinically constrained conditions, requiring anatomical target approximation based on prior contrast imaging. Hypofractionated intensity-modulated radiation therapy (IMRT) was delivered with attention to positional reproducibility, airway management, and dose distribution near the tracheostomy site. Dose-volume histogram (DVH) analysis confirmed appropriate target coverage and sparing of adjacent organs at risk. Sustained local control and prolonged clinical stability were observed. No major acute radiation-associated adverse effects occurred, and acceptable respiratory function was maintained for more than 1 year following treatment. No clinical evidence of local tumor progression was identified during the observation period. This case highlights practical considerations relevant to radiation therapy planning and delivery in cats with altered airway anatomy and suggests that hypofractionated IMRT is a feasible approach for achieving local tumor control in similar clinical scenarios.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109571/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
     {
       "pmid": "43099868",
       "title": "Rapid Bilateral Ocular Metastasis of Feline Injection-Site Sarcoma Despite Early Radical Therapeutic Intervention.",
@@ -781,26 +801,6 @@
       "publication_date": "2026-Nov",
       "abstract": "A 3-year-old neutered male Siamese cat with chronic anorexia showed anemia and elevated liver enzyme levels. Ultrasonography disclosed multiple diffusely heterogeneous hepatic lesions and peritoneal effusion, which was identified as hemoabdomen upon fluid analysis. Computed tomography showed finger-like hypoattenuation extending from the left hepatic margin with focal margin loss in the delayed phase, suggesting hepatic rupture. Infiltrative hepatic diseases were considered, and amyloidosis was the top differential diagnosis given the patient's young age, breed predisposition, and suspected hepatic rupture. Blood oozing was confirmed via laparotomy, and Congo red staining established hepatic amyloidosis, though amyloid typing was not pursued.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42870581/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42830486",
-      "title": "Spontaneous Reduction in Mitral Valve Regurgitation in Three Dogs With Severe Myxomatous Mitral Valve Disease: An Unusual Case Report.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "Myxomatous mitral valve disease (MMVD), the most common heart disease in small-breed dogs, is characterized by mitral regurgitation (MR) resulting from valvular degeneration, which may progress to left-sided heart failure. This report describes the cases of three dogs with severe MMVD (American College of Veterinary Internal Medicine Stages C or D) who exhibited an unexpected spontaneous reduction in MR despite continued valve degeneration. Three dogs initially presented with symptoms of heart failure and left atrial and ventricular enlargement. Standard treatment, including diuretics, improved their conditions; however, further monitoring revealed that the coaptation gap decreased due to mitral valve thickening, leading to a reduction in MR. This was accompanied by a significant decrease in heart size. As a result, diuretics were discontinued, and all dogs were successfully managed with pimobendan alone. To our knowledge, this is the first report of spontaneous MR reduction in MMVD, where coaptation gap narrowing played a role in clinical improvement. These cases may broaden the current understanding of MMVD progression, suggesting that, in rare instances, changes in cardiac remodelling and clinical status can occur. Further research is warranted to better understand the underlying mechanisms.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42830486/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42828758",
-      "title": "Left Medial Liver Lobe Torsion Associated With Hepatocellular Carcinoma in a Pembroke Welsh Corgi: A Case Report.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "Liver lobe torsion (LLT) is a rare, potentially life-threatening condition in dogs and is reported most often in medium- to large-breed dogs. Neoplasia-associated LLT is unusual, and detailed descriptions of LLT associated with hepatocellular carcinoma (HCC) are scarce. A 12-year-old spayed female Pembroke Welsh Corgi (9.5 kg) presented with acute collapse after several months of progressive lethargy and inappetence. Laboratory abnormalities included increased alanine aminotransferase and aspartate aminotransferase activities and C-reactive protein concentration. Computed tomography (CT) identified a 7.2 × 6.7 × 6.5 cm mass arising from the left medial liver lobe, a whirl sign at the base of the mass and a non-enhancing hypoattenuating region consistent with necrosis. Midline celiotomy and left medial liver lobectomy were performed without detorsion. Cytology of abdominal effusion was consistent with a culture-negative inflammatory exudate. Histopathology confirmed HCC with extensive necrosis, and the examined surgical margin was free of neoplastic cells. The dog recovered uneventfully, was discharged on postoperative Day 4 and had no recurrence of clinical abnormalities at 1-year follow-up. This case highlights the apparent association between HCC and LLT and the unusual location of the torsion axis at the base of the mass rather than at the hepatic hilus, although causality cannot be established from a single case. CT visualisation of the whirl sign at this atypical site was instrumental in establishing the preoperative diagnosis and guiding surgical planning.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42828758/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
