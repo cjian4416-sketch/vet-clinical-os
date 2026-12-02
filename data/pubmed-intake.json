@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-01T10:54:01.034626+00:00",
+  "updated_at": "2026-12-02T17:27:14.085268+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -41,6 +41,26 @@
       "publication_date": "2026-07",
       "abstract": "Two male, neutered, Domestic Shorthair cats, aged 5 and 8 years, were presented to the University of Florida for evaluation and correction of rectal perforations that occurred during faecal sample collection with faecal loops at their primary care hospitals. One cat presented with a fever, neutropenia, and lymphocytosis, while the other had a fever, thrombocytopenia, hyperglycaemia, and was approximately 5% dehydrated. In both cases, radiography identified a heterogeneous soft tissue and gas opacity adjacent to the rectum, and CT scans identified a defect in the rectal wall with associated pocketing, subcutaneous faecal material, and subcutaneous emphysema. The rectal defects were repaired surgically in both cats using a lateral perineal approach. Both surgical sites were treated with open wound management and left to heal by second intention. Iatrogenic rectal perforation. There are risks associated with the use of instruments, such as faecal loops or thermometers, in the rectum. Associated trauma can lead to potentially life-threatening complications. Early detection of rectal perforation is vital to reduce further complications and improve clinical outcomes.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42442925/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43120132",
+      "title": "Pythium insidiosum ulcerative colitis in a cat.",
+      "journal": "Veterinary research communications",
+      "publication_date": "2026-12",
+      "abstract": "Pythiosis is an infectious disease rarely reported in cats, and not to date described affecting the colon. Here is described one case of ulcerative colitis associated with Pythium insidiosum in a cat in Northeastern Brazil. An eight-year-old male, mongrel, semi-feral cat was submitted to ophthalmic surgery and died. Macroscopically, the colon had a slightly thickened and edematous wall, multifocal to coalescent ulcers delimited by a blackish-red halo at the mucosa and blood-streaked feces, evidently in the proximal region and affecting 2/3 of the segment. Microscopically, acute severe ulcerative colitis extending into the muscularis associated with vasculitis, fibrinoid necrosis, and hyphae positively immunostained with anti-P. insidiosum antibody was observed. Due to the absence of clinically evident gastrointestinal signs prior to death, the ulcerative colitis associated with P. insidiosum observed in this case was considered an incidental finding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120132/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43115810",
+      "title": "Disseminated  Aspergillus deflectus  infection in a Dog in Spain.",
+      "journal": "Medical mycology case reports",
+      "publication_date": "2026-11",
+      "abstract": "Canine systemic aspergillosis is an uncommon but often fatal mycosis with a poor prognosis despite antifungal therapy. Although rarely reported in Spain-with only three cases previously documented-this report describes a disseminated  Aspergillus deflectus  infection in a 3-year-old Belgian Shepherd Dog. Definitive aetiological identification required six separated culture attempts, underscoring the diagnostic challenges associated with this infection. To the authors' knowledge, this represents the first case of  A. deflectus  infection in Spain and the second in Europe. Despite transient clinical improvement, the dog died two weeks after treatment initiation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115810/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -155,12 +175,62 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "42714271",
+      "title": "Ocular and cutaneous infection due to Curvularia pseudobrachyspora in an immunosuppressed dog: Case report and in vitro antimycotic susceptibilities.",
+      "journal": "Australian veterinary journal",
+      "publication_date": "2026-09",
+      "abstract": "A 3-year-old male Border Collie diagnosed with immune-mediated dermatopathy, managed with tapering prednisolone and cyclosporine, developed rapidly progressive ocular signs and additional cutaneous lesions. Histopathology, mycological culture, polymerase chain reaction and sequencing confirmed intraocular and cutaneous infection due to Curvularia pseudobrachyspora and nasal squamous cell carcinoma. Upon confirmation of cutaneous infection, systemic antifungal therapy was initiated, but the clinical signs worsened and the patient died. Given the lack of guidelines for treatment of C. pseudobrachyspora, this patient's isolates were tested, and the minimum concentration and minimum effective concentration were obtained for selected antifungal drugs commonly used in veterinary medicine and compared to common filamentous and yeast fungal infections in dogs to provide general guidance into the treatment of this fungal species. Commonly utilised antifungal treatments used for common Aspergillus infections may prove ineffective against other filamentous fungi. Therefore, in the absence of standardised guidelines, each isolate should be assessed for appropriate treatment options.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42714271/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42697716",
+      "title": "Airway leakage due to intratracheal malpositioning of an oesophageal temperature probe in an anaesthetised dog.",
+      "journal": "Australian veterinary journal",
+      "publication_date": "2026-09",
+      "abstract": "A 10-year-old, 16.2-kg male neutered Beagle under general anaesthesia developed an airway leak following blind insertion of an oesophageal temperature probe. Before probe placement, anaesthesia was uneventful. Intubation was performed with a high-volume, low-pressure cuffed endotracheal tube. Immediately after probe placement, capnographic morphology transitioned from a normal rectangular waveform to a low-amplitude, triangular trace consistent with airway leakage. Repeated cuff inflation did not resolve the capnographic abnormalities. Reintubation revealed inadvertent tracheal placement of the temperature probe, which had presumably disrupted the cuff seal. Capnography normalised following reintubation and the procedure was completed uneventfully. This case report describes the malpositioning of an oesophageal temperature probe intratracheally, resulting in airway leakage in an anaesthetised dog. Sudden changes in capnographic waveform or a marked reduction in expected temperature following probe insertion should prompt consideration for oesophageal temperature probe malposition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42697716/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "42685523",
       "title": "Sex steroids in animals absent gonads: A case series.",
       "journal": "Theriogenology",
       "publication_date": "2026-08",
       "abstract": "Identifying possible sources of sex steroids is challenging in animals exhibiting apparent responses in reproductive tissues but presenting with a history of having been neutered. Sex steroids, typically secreted by the gonads, also induce responses in non-reproductive tissues including the skin or brain, sometimes affecting behaviors. The analysis of hormones has become a mainstay of diagnostic endocrinology in small and large animal practice. The repertoire of those with reproductive relevance has expanded significantly with specific immunoassays detecting anti-Müllerian hormone (AMH) from either ovarian granulosa or testicular Sertoli cells. This has proven to be extremely useful differentiating neutered animals from those that are not. When AMH is undetectable, indicating neutered status, the possibility of sex steroid secretion by non-gonadal, pathological tissue, or other exogenous sources becomes very real. Reported gonadal status (as stated by owners) is not always reliable given that changes of ownership are common, and neutering is not always complete, complicating initial diagnosis. The cases reported here include several that are unique in either their presentation, diagnostic approach or likely etiologic origin. All were submitted primarily for an assessment of their gonadal status. Collectively, they illustrate, with unusual insight, the utility of AMH as a gonadal biomarker, while obviating the complexity of interpretation of reproductive hormone analyses in supposedly gonadectomized cats, horses and dogs manifesting a variety of apparent, reproductive conditions and pathologies.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42685523/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42488998",
+      "title": "Surgical management of a penetrating cardiac foreign body causing tamponade in a dog: case report.",
+      "journal": "Australian veterinary journal",
+      "publication_date": "2026-07",
+      "abstract": "Penetrating cardiac foreign bodies are rare in dogs but can result in life-threatening complications, including pericardial effusion and cardiac tamponade. Prompt diagnosis, emergency stabilization, and definitive surgical management are essential to achieve a favorable outcome. An 8-year-old spayed female mixed-breed dog weighing 11.3 kg was presented for evaluation of lethargy. The owner suspected that a foreign body had become lodged in the left lateral thoracic wall approximately 24 h earlier. Thoracic radiographs identified a metallic foreign body within the fourth left intercostal space, directed toward the cardiac silhouette. Shortly after radiographic examination, the dog developed acute dyspnea, oral mucosal cyanosis, jugular venous distension, weak femoral pulses, and muffled heart sounds. Echocardiography revealed pericardial effusion causing cardiac tamponade and a hyperechoic structure consistent with a foreign body perforating the pericardium and left ventricular free wall. Emergency pericardiocentesis resulted in rapid clinical improvement. Computed tomography performed for surgical planning confirmed a metallic foreign body embedded approximately 3.1 cm within the left ventricular free wall, with its tip directed toward the left atrium. A left lateral thoracotomy followed by subphrenic pericardiectomy was performed, and the foreign body, identified as a 4.8-cm sewing needle, was successfully removed. At 9-day follow-up, the dog was clinically normal with an uncomplicated surgical wound and no radiographic evidence of pleural effusion or pulmonary abnormalities. Electrocardiography demonstrated persistent right bundle branch block and axis deviation. This case demonstrates that penetrating cardiac foreign bodies should be considered in dogs presenting with thoracic penetrating injuries and acute cardiovascular compromise. Echocardiography is invaluable for rapid diagnosis of cardiac tamponade, while computed tomography facilitates surgical planning. Emergency pericardiocentesis can be life-saving, and prompt surgical removal of the foreign body may result in an excellent short-term clinical outcome despite persistent postoperative conduction abnormalities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42488998/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42486512",
+      "title": "Endogenous rhinolithiasis in a dog: computed tomographic findings, histopathology and surgical removal via a transalveolar approach.",
+      "journal": "The Journal of small animal practice",
+      "publication_date": "2026-07",
+      "abstract": "An 8-year-old spayed female Chihuahua (1.9 kg) was referred for a 7-month history of dyspnoea, stertor and right-sided nasal discharge. Contrast-enhanced computed tomography identified a 6.3 × 4.1 × 3.6 mm irregular mineral-attenuating structure within the right nasal cavity and mild bilateral intranasal fluid, supporting rhinolithiasis. Endoscopic retrieval was attempted but was unsuccessful because the calculus was large relative to the nasal lumen and firmly adhered to the turbinates. Surgical removal was therefore performed via a transalveolar approach following extraction of the right maxillary canine tooth. Postoperative and follow-up computed tomography at 3 and 11 months confirmed complete removal and no recurrence, with resolution of clinical signs. Histopathology demonstrated basophilic mineralised deposits without an exogenous nidus, supporting an endogenous rhinolith. This case highlights the value of computed tomography for diagnosis and procedural planning and suggests that a transalveolar approach can be a useful salvage option when endoscopic extraction is unsuccessful.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42486512/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42472666",
+      "title": "Intracavity catheter fragmentation during modified Seldinger pericardiocentesis and thoracocentesis in two dogs.",
+      "journal": "The Journal of small animal practice",
+      "publication_date": "2026-07",
+      "abstract": "This report describes two canine cases involving fracture of a small-bore wire-guided thoracostomy drain during pericardiocentesis and thoracocentesis. Clinical records were reviewed to extract relevant signalment, presentation details, diagnostic findings, procedural notes, interventions and outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42472666/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -731,76 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Positron emission tomography with 2-deoxy-2-[fluorine-18] fluoro-D-glucose integrated with computed tomography ( 18 F-FDG PET/CT) imaging identified infection and inflammation earlier and with higher sensitivity than other imaging modalities in human medicine. A small case series explored the use of  18 F-FDG PET/CT for detecting the cause of fever of unknown origin in dogs. This report details clinical aspects and  18 F-FDG PET/CT imaging in the workup and treatment of a 12-year-old dog that was presented obtunded with severe neutropenia and hypoglycemia secondary to suspected sepsis. The  18 F-FDG PET/CT revealed moderate, patchy FDG avidity and soft-tissue swelling of the left carpus and tarsus (SUV max: 7.18 and SUV max: 5.58, respectively), moderate heterogeneous splenic and hepatic hypermetabolic activity (SUV max: 3.42), and bilaterally symmetric renal hypermetabolic activity (SUV max: 6.22) without appropriate flourine-18 fluorodeoxyglucose ( 18 F-FDG) excretion. Other notable findings included marked, diffuse  18 F-FDG uptake within all bone marrow spaces (SUV max: 15.47) and a generalized, mild lymphadenopathy with moderate hypermetabolic activity. Positive blood cultures confirmed sepsis. Clinical deterioration despite appropriate antibiotic and supportive therapy prompted euthanasia. Necropsy revealed lymphohistiocytic and neutrophilic necrotizing vasculitis with thrombosis and necrosis in heart, spleen, brain, and liver, consistent with septicemia.  Enterococcus faecium  was isolated from lungs, kidneys, and spleen;  Serratia marcescens  was isolated from lungs and kidneys. This is the first documented report of the use of  18 F-FDG PET/CT for the diagnostic workup of a septic patient in veterinary medicine with corroborative necropsy findings to confirm PET/CT suspicion of disseminated septicemia. Key clinical message: Positron emission tomography with 2-deoxy-2-[fluorine-18] fluoro-D-glucose integrated with computed tomography imaging, which combines the functional, metabolic information from a PET scan with the high-resolution anatomical detail from a CT scan, should be considered as an adjunctive imaging modality for the diagnostic workup to identify focal and systemic infections in veterinary medicine. This is critical for immunocompromised animals in which timely and accurate diagnosis is of utmost importance, either for guiding case management and clinical outcome or for guiding owners through difficult decisions when the prognosis is guarded to poor.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42960181/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42959866",
-      "title": "Ultrasonographic features and clinical outcome of an anaplastic carcinoma arising from a uterus masculinus in an intact, non-cryptorchid male dog.",
-      "journal": "The Canadian veterinary journal = La revue veterinaire canadienne",
-      "publication_date": "2026-11",
-      "abstract": "A 6-year-old intact male dog was referred because of persistent hematuria despite multiple courses of antimicrobial therapy. Urogenital ultrasonography revealed a large, paraprostatic, uterus-like, fluid-filled structure containing echogenic fluid, associated with an adjacent large, heterogeneous mass located cranially and to the right of the lesion. These findings raised suspicion for malignant transformation of a uterus masculinus associated with persistent Müllerian duct syndrome. Exploratory laparotomy confirmed the presence of a uterus masculinus with blind-ended uterine horns, associated adhesions, and a large mass arising from the right cranial aspect. Surgical excision of the abnormal structure and orchiectomy were carried out. Histopathology confirmed an anaplastic carcinoma of Müllerian origin arising from persistent Müllerian duct remnants. The tumor exhibited highly aggressive biological behavior characterized by extensive local invasion. There was rapid clinical deterioration after surgery, including imaging findings consistent with pulmonary, hepatic, and peritoneal metastatic disease, ultimately leading to euthanasia 5 wk after diagnosis. Key clinical message: Persistent Müllerian duct remnants should be considered as a differential diagnosis for paraprostatic cavitary lesions in intact male dogs, even in the absence of cryptorchidism. Malignant transformation of a uterus masculinus, though rare, may exhibit highly aggressive biological behavior with rapid metastatic dissemination.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42959866/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42958886",
-      "title": "Treatment of Refractory Vomiting With Traditional Chinese Veterinary Medicine in Two Dogs and a Cat: A Cases Series.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "Refractory vomiting in dogs and cats is a common clinical condition in small animal practice, typically characterized by recurrent vomiting, belching and related symptoms, which is a great challenge to veterinarians. According to Traditional Chinese Veterinary Medicine (TCVM), this condition is primarily attributed to dysfunction of the spleen and stomach in transformation and transportation, leading to the upward rebellion of stomach Qi. Derived from the Shang Han Lun (Treatise on Cold Damage), Xuanfu Daizhe Decoction functions to direct rebellious Qi downward, resolve phlegm, tonify Qi and harmonize the stomach. It is mainly indicated for conditions resulting from stomach Qi counter flow. In this report, three cases of refractory vomiting in two dogs and a cat diagnosed as stomach Qi rebellion according to TCVM were treated with modified Xuanfu Daizhe Decoction based on syndrome differentiation. The results showed that all three cases achieved favourable therapeutic outcomes. These findings suggest that, for refractory vomiting caused by stomach Qi rebellion in dogs and cats, individualized treatment with modified Xuanfu Daizhe Decoction based on specific clinical presentations can achieve stable and reliable efficacy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42958886/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42928512",
-      "title": "Novel Therapy for Severe Bilateral Pyogranulomatous Blepharitis Secondary to Hyaluronic Acid Filler in a Dog.",
-      "journal": "Veterinary ophthalmology",
-      "publication_date": "2026-Nov",
-      "abstract": "A 9-year-old female spayed mixed breed dog was initially examined for severe bilateral entropion secondary to enophthalmos from chronic oral steroid use for immune-mediated thrombocytopenia as well as potential historic masticatory muscle myositis. Surgical intervention with entropion surgery was pursued; however, trichiasis secondary to laxity of the periocular muscles, eyelid tissues, and tarsal plate developed several months later. Hyaluronic acid (HA) filler (Alayna SG 24 Distinct, BSC Medical Devices GmbH, Munich, Germany) was injected into the superior and inferior eyelids of both eyes to correct recurrent ocular irritation. One month later, the patient developed severe, presumed pyogranulomatous blepharitis in both eyes suspected to be a delayed hypersensitivity reaction to the HA filler. The condition worsened despite medical management. Due to the patient's previous, chronic history of oral steroid use, the owners declined administration of oral steroids at that time. Oral Zenrelia (ilunocitinib) and topical neomycin-polymyxin-dexamethasone ointment were instituted, which resulted in a rapid resolution of the patient's clinical signs. This is the first known report of a dog experiencing a severe hypersensitivity reaction to hyaluronic acid used as an eyelid filler and successful treatment with Zenrelia for this purpose.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42928512/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42912415",
-      "title": "Persistent Microfilaremia Caused by Dirofilaria asiatica Infection in 2-Year-Old Child, Sri Lanka, 2024.",
-      "journal": "Emerging infectious diseases",
-      "publication_date": "2026-Nov",
-      "abstract": "Filarial nematodes cause significant illness worldwide, including lymphatic and subcutaneous filariases in tropical regions. Dirofilaria asiatica is a recently described canine filarioid increasingly implicated in zoonotic human infections. Here, we report a patent infection in a child in Sri Lanka who had persistent microfilaraemia after 2 rounds of diethylcarbamazine treatment.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42912415/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42874233",
-      "title": "Removal of a lodged endotracheal tube in an anaesthetised French Bulldog using manual laryngeal stabilisation and neuromuscular blockade, and subsequent complications.",
-      "journal": "Veterinary anaesthesia and analgesia",
-      "publication_date": "2026-09",
-      "abstract": "A 5-year-old, female neutered French Bulldog presented under anaesthesia with an endotracheal tube (ETT) lodged in the larynx. Cuff inflation and deflation, application of lubricant, ETT rotation, and repeated traction did not allow ETT removal. The ETT was successfully removed under neuromuscular blockade with manual laryngeal stabilisation: the left thumb pressed against the epiglottis intraorally and the left index and middle fingers gripped the larynx externally to immobilise the larynx. The right-hand applied traction to the ETT, which could then be extracted. The dog's larynx obstructed on recovery from anaesthesia with suspected temporary laryngeal paralysis. The dog was managed with a tracheostomy tube for 3 days and made a good recovery. The dog presented in respiratory distress 4 weeks later with tracheal stenosis that was successfully treated with tracheal resection and anastomosis. This case report describes the use of neuromuscular blockade and manual laryngeal stabilisation to remove a lodged ETT and reflects on the subsequent complications.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42874233/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42873078",
-      "title": "Rare Feline Gingival Extramedullary Plasmacytoma: Clinical Application of Electrochemotherapy for Local Control.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "Feline extramedullary plasmacytoma (EMP) is an uncommon plasma cell neoplasm typically regarded as biologically benign; however, its clinical behaviour may be heterogeneous. This case report describes an aggressive gingival EMP in a 14-year-old neutered male Turkish Angora cat, characterised by alveolar bone lysis and cytologically confirmed regional lymph node metastasis in the absence of systemic features consistent with multiple myeloma. Histopathological examination revealed an infiltrative round cell neoplasm with high mitotic index, and strong diffuse MUM-1 immunoreactivity confirmed the diagnosis. As complete surgical excision was declined, and tumour regrowth occurred after repeated radiation therapy, electrochemotherapy (ECT) was selected for local tumour control. Bleomycin (15,000 IU/m 2  IV) was administered before pulse delivery, and three ECT sessions were performed at weekly intervals. The tumour volume decreased by more than 70%, which was consistent with a partial response, and only mild self-limiting local adverse effects were observed. No systemic toxicity was observed. To the best of our knowledge, this is the first report describing the use of ECT for feline gingival EMP. This case highlights the potential biological heterogeneity of feline EMP and suggests that ECT may provide short-term local tumour reduction and palliation when complete surgical excision is not feasible.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42873078/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42870581",
-      "title": "Computed Tomographic Findings of Hepatic Rupture Associated With Amyloidosis in a Young Siamese Cat.",
-      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-      "publication_date": "2026-Nov",
-      "abstract": "A 3-year-old neutered male Siamese cat with chronic anorexia showed anemia and elevated liver enzyme levels. Ultrasonography disclosed multiple diffusely heterogeneous hepatic lesions and peritoneal effusion, which was identified as hemoabdomen upon fluid analysis. Computed tomography showed finger-like hypoattenuation extending from the left hepatic margin with focal margin loss in the delayed phase, suggesting hepatic rupture. Infiltrative hepatic diseases were considered, and amyloidosis was the top differential diagnosis given the patient's young age, breed predisposition, and suspected hepatic rupture. Blood oozing was confirmed via laparotomy, and Congo red staining established hepatic amyloidosis, though amyloid typing was not pursued.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42870581/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
