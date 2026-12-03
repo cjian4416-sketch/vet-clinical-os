@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-02T17:27:14.085268+00:00",
+  "updated_at": "2026-12-03T21:32:30.333980+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -45,12 +45,52 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "43123414",
+      "title": "Sonourethrography in the diagnosis of canine prostatic carcinoma: a case report.",
+      "journal": "Veterinary research communications",
+      "publication_date": "2026-12",
+      "abstract": "Prostatic neoplasms in dogs are uncommon but highly aggressive, and their diagnosis remains challenging due to non-specific clinical signs and overlapping imaging features. This report describes the multimodal imaging findings of a high-grade prostatic carcinoma in a 13-year-old neutered male dog, emphasizing the clinical applicability of intraluminal contrast-enhanced ultrasound (CEUS; sonourethrography). B-mode ultrasonography, Doppler, and strain elastography demonstrated prostatic enlargement, heterogeneous echotexture, hypervascularization, and a heterogeneous elastographic pattern with predominance of areas of increased stiffness. Intraluminal CEUS provided improved delineation of the prostatic urethra, demonstrating preserved urethral patency and visualization of contrast passage through the prostatic urethra into dilated prostatic ducts and adjacent prostatic regions. Computed tomography revealed a heterogeneous prostatic lesion with cystic and mineralized components. Histopathology confirmed a high-grade infiltrative prostatic carcinoma. Immunohistochemistry demonstrated a high proliferative index (Ki-67 ~ 40%) and expression of markers associated with angiogenesis and tumor progression, supporting aggressive biological behavior. These findings highlight the potential applicability of intraluminal CEUS as a non-invasive, real-time complementary imaging technique for evaluation of the prostatic urethra and adjacent prostatic structures. The integration of intraluminal CEUS with conventional ultrasonography and elastography may improve diagnostic accuracy and clinical decision-making in canine prostatic disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123414/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "43120132",
       "title": "Pythium insidiosum ulcerative colitis in a cat.",
       "journal": "Veterinary research communications",
       "publication_date": "2026-12",
       "abstract": "Pythiosis is an infectious disease rarely reported in cats, and not to date described affecting the colon. Here is described one case of ulcerative colitis associated with Pythium insidiosum in a cat in Northeastern Brazil. An eight-year-old male, mongrel, semi-feral cat was submitted to ophthalmic surgery and died. Macroscopically, the colon had a slightly thickened and edematous wall, multifocal to coalescent ulcers delimited by a blackish-red halo at the mucosa and blood-streaked feces, evidently in the proximal region and affecting 2/3 of the segment. Microscopically, acute severe ulcerative colitis extending into the muscularis associated with vasculitis, fibrinoid necrosis, and hyphae positively immunostained with anti-P. insidiosum antibody was observed. Due to the absence of clinically evident gastrointestinal signs prior to death, the ulcerative colitis associated with P. insidiosum observed in this case was considered an incidental finding.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120132/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43126159",
+      "title": "[Management of perineal hernia recurrences in a dog and a cat using semitendinosus muscle flap].",
+      "journal": "Tierarztliche Praxis. Ausgabe K, Kleintiere/Heimtiere",
+      "publication_date": "2026-12",
+      "abstract": "Perineal hernias represent a frequently encountered condition in small animal medicine. In dogs, primarily older, unneutered male animals are affected, while perineal hernias occur significantly less frequently in cats and are often associated with birth trauma. The hernia develops in consequence to a weakening of the pelvic diaphragm, whereby fat, peritoneum, or organs may prolapse to the area between the rectum and anal musculature. Clinically, this leads to defecation problems, tenesmus ani, and frequently fecal impaction in the hernia. This case series presents 2 patients with perineal hernias of different etiology. In a female spayed European Shorthair cat (15 years) with left-sided severe perineal hernia, a recurrence after transposition of the obturator muscle led to a modified technique using a muscle flap plasty using the semitendinosus muscle. In a male Australian Shepherd (7 years) with bilateral perineal hernia, initial treatment involved right-sided repair using polypropylene mesh (Premilene Mesh, B. Braun, D) as well as prescrotal castration, followed by technically identical left-sided repair and later re-operation using bilateral semitendinosus flaps due to bilateral recurrence. In both cases, initial conservative therapy attempts with stool softeners and psyllium husks only led to temporary improvement of clinical signs. Given the risk of life-threatening complications, surgical intervention remains the treatment of choice. This case series demonstrates that the semitendinosus flap can be successfully utilized as a revision technique for recurrences in both dogs and cats. Although the limited number of cases does not allow for definitive conclusions regarding the superiority of this method, a significant and lasting improvement in clinical symptoms was achieved in both patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126159/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43126158",
+      "title": "[Primary mixed ureteral neoplasia in a dog].",
+      "journal": "Tierarztliche Praxis. Ausgabe K, Kleintiere/Heimtiere",
+      "publication_date": "2026-12",
+      "abstract": "A 14-year-old female Belgian Malinois was presented with intermittent, severe abdominal pain and recurrent hematuria. Ultrasonographic examination revealed a mass-like enlargement of the right ureter, raising suspicion of a neoplastic process. Plasma creatinine concentration and symmetric dimethylarginine (SDMA) level were within the reference range. Computed tomography of the thorax and abdomen showed no evidence of metastatic disease. A right-sided ureteronephrectomy was performed. Histopathological evaluation did not allow assignment of the neoplasm to a distinct tissue origin. The tumor was classified as a malignant mixed neoplasm, comprising components of carcinoma, a spindle cell variant, and epithelial mesenchymal transition. The dog showed an uneventful postoperative recovery. Follow-up laboratory values remained stable within the reference range. Monitoring, including abdominal ultrasonography, urinalysis and laboratory diagnostics, was conducted over a period of 11 months. During this time, neither clinical nor imaging findings indicated metastasis. As ureteral neoplasms in dogs are only sporadically described in the veterinary literature, this case report is of particular significance. To the best of current knowledge, this represents the first description of such a mixed tumor variant.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126158/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43126157",
+      "title": "[Surgical management of a zygomatic bone parosteal osteosarcoma in a dog: a critical retrospective case analysis].",
+      "journal": "Tierarztliche Praxis. Ausgabe K, Kleintiere/Heimtiere",
+      "publication_date": "2026-12",
+      "abstract": "An 11-year-old neutered mixed-breed male dog was presented with a firm, non-mobile mass located ventrolateral to the right eye as well as an associated exophthalmos. Computed tomography (CT) revealed an osteoproductive lesion originating from the zygomatic bone, with no evidence of metastasis. Surgical excision was performed. Histopathology revealed a parosteal osteosarcoma. According to the report, resection was performed with narrow and thus insufficient surgical margins. The owners declined the recommended adjuvant therapy. A local recurrence occurred five and a half months after the surgical procedure. Parosteal osteosarcoma of the zygomatic bone in dogs is an entity that has been poorly documented to date. This case underscores the significance of proper preoperative planning and shows that a conservative surgical approach, even for a seemingly less aggressive bone tumor, may result in rapid local recurrence. For local tumor control, sufficiently extensive surgical planning should be performed. Furthermore, the early inclusion of adjuvant therapies, such as radiation and chemotherapy, should be considered for parosteal osteosarcomas in this location.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126157/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -761,46 +801,6 @@
       "publication_date": "2026-Nov",
       "abstract": "A 2-year-old male entire Cocker Spaniel was referred for investigation of progressive right hindlimb lameness and polyuria and polydipsia. Investigations conducted by the primary care veterinary surgeon revealed erythrocytosis (haematocrit of 78%, reference interval: 37%-55%) and urine concentration consistent with polyuria and polydipsia (specific gravity 1.014). Upon referral, physical examination revealed a dark red oral mucosa and right hindlimb lameness, characterised by intermittent non-weight bearing of the limb when standing. Neurological examination only revealed a mild short-strided gait, and orthopaedic examination was unremarkable. Secondary causes of erythrocytosis were excluded by normal arterial blood gas, low erythropoietin levels and normal thoracic and abdominal imaging, resulting in a diagnosis of primary erythrocytosis (PE). Focal ultrasonography identified a right external iliac venous thrombus, suspected to be the cause of the right hindlimb lameness and presumed to be associated with the PE. Initial management involved repeated phlebotomies, followed by long-term treatment with hydroxyurea (31 mg/kg twice weekly) and rivaroxaban (2 mg/kg once daily). At the 5-month recheck, the dog was asymptomatic, with resolution of the iliac thrombus and a normal haematocrit. This case highlights an unusual presentation of PE in a dog, not previously described in the veterinary literature, and re-examines the discussion on the optimal management of this rare condition, with a focus on the necessity of antithrombotic therapy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42977705/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42969429",
-      "title": "Unilateral Hormonally Active Testicular Sertoli Cell Tumour and Feminization Syndrome in a Bernese Mountain Dog With Normally Descended Testes.",
-      "journal": "Reproduction in domestic animals = Zuchthygiene",
-      "publication_date": "2026-Nov",
-      "abstract": "To describe the clinical presentation, diagnostic workup and successful outcome of a hormonally active testicular Sertoli cell tumour (SCT) in a non-cryptorchid Bernese Mountain Dog. A 10-year-old intact male dog was evaluated with a history of progressive alopecia, gynaecomastia and haematuria. Diagnostic investigations included complete blood count, serum biochemistry, oestradiol assay, abdominal and testicular ultrasonography, preputial cytology and histopathological examination following bilateral orchiectomy. Clinical signs included bilaterally symmetrical alopecia, hyperpigmentation and a pendulous prepuce. Laboratory findings revealed mild non-regenerative anaemia and severe hyperestrogenism (oestradiol: 119 pg/mL). Preputial cytology showed a predominance of superficial epithelial cells (> 80%), supporting the state of hyperestrogenism. Ultrasonography identified a large, vascularized left testicular mass and cystic prostatic changes. Histopathology confirmed an SCT. Following surgery, clinical signs and laboratory abnormalities resolved completely within 9 months. This case emphasizes that SCTs should be a differential diagnosis for feminization syndrome in older dogs even without cryptorchidism. It also highlights preputial cytology as a rapid and effective minimally invasive tool for the preliminary identification of hyperestrogenism.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42969429/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42963907",
-      "title": "Intraoperative Indocyanine Green Fluorescence for Assessment of Suspected Venous Invasion in a Dog With Thyroid Carcinoma.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "Accurate intraoperative assessment of vascular involvement in canine thyroid carcinoma remains challenging when preoperative imaging findings are equivocal. This case describes the use of intraoperative indocyanine green fluorescence imaging to assist real-time assessment of suspected venous involvement during canine thyroidectomy. A 5-year-old spayed female Maltese dog was presented with a cervical mass and clinicopathological findings consistent with hypothyroidism. Contrast-enhanced computed tomography identified a left thyroid mass with suspected external jugular vein compression but no definitive evidence of vascular invasion. During left thyroidectomy, dilation and distal tapering of the thyroid veins raised concern for venous involvement. Indocyanine green (0.5 mg/dog) was administered intravenously for intraoperative near-infrared fluorescence imaging. Diffuse fluorescence of the thyroid mass and segmental intraluminal fluorescence within the dilated thyroid vein were observed, with signal loss at the tapering point. Based on these findings, en bloc resection including a short segment of the involved vein was performed. Histopathology confirmed thyroid carcinoma without evidence of regional lymph node metastasis. This case illustrates that intraoperative indocyanine green fluorescence imaging may provide adjunctive real-time information for assessing suspected venous involvement during canine thyroid carcinoma surgery and may complement preoperative imaging when vascular invasion is uncertain.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42963907/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42960229",
-      "title": "Carotid body carcinoma in a French bulldog treated with toceranib phosphate.",
-      "journal": "The Canadian veterinary journal = La revue veterinaire canadienne",
-      "publication_date": "2026-11",
-      "abstract": "Carotid body tumors are rare neuroendocrine neoplasms in dogs, and evidence-based treatment options for malignant or unresectable cases remain poorly defined. An 8-year-old castrated male French bulldog was presented with a large cervical mass accompanied by progressive respiratory distress, neurologic abnormalities, and exophthalmos. Computed tomography revealed multiple, highly vascularized cervical masses with extensive local invasion, including nasopharyngeal obstruction and intracranial extension. Partial surgical excision was undertaken for diagnostic purposes, and histopathologic examination confirmed carotid body carcinoma with intravascular invasion. Because of incomplete surgical resection and malignant features, targeted therapy was initiated. Based on  in vitro  chemosensitivity testing, toceranib phosphate was selected. Following treatment, clinical signs related to mass effect improved, nasopharyngeal obstruction was alleviated, and increased intratumoral necrosis was suspected on follow-up imaging. Adverse effects were mild and manageable. The dog remained clinically stable for ~5 mo after targeted therapy but was subsequently lost to follow-up. On a later follow-up  via  telephone, the owner reported that the dog had died 6 mo after initiation of targeted therapy. Key clinical message: This case suggests that toceranib may represent a potential therapeutic option for dogs with unresectable or incompletely resected carotid body carcinoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42960229/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42960181",
-      "title": "Clinical and  18 F-FDG PET/CT imaging features in a dog with bacterial sepsis of unknown origin.",
-      "journal": "The Canadian veterinary journal = La revue veterinaire canadienne",
-      "publication_date": "2026-11",
-      "abstract": "Positron emission tomography with 2-deoxy-2-[fluorine-18] fluoro-D-glucose integrated with computed tomography ( 18 F-FDG PET/CT) imaging identified infection and inflammation earlier and with higher sensitivity than other imaging modalities in human medicine. A small case series explored the use of  18 F-FDG PET/CT for detecting the cause of fever of unknown origin in dogs. This report details clinical aspects and  18 F-FDG PET/CT imaging in the workup and treatment of a 12-year-old dog that was presented obtunded with severe neutropenia and hypoglycemia secondary to suspected sepsis. The  18 F-FDG PET/CT revealed moderate, patchy FDG avidity and soft-tissue swelling of the left carpus and tarsus (SUV max: 7.18 and SUV max: 5.58, respectively), moderate heterogeneous splenic and hepatic hypermetabolic activity (SUV max: 3.42), and bilaterally symmetric renal hypermetabolic activity (SUV max: 6.22) without appropriate flourine-18 fluorodeoxyglucose ( 18 F-FDG) excretion. Other notable findings included marked, diffuse  18 F-FDG uptake within all bone marrow spaces (SUV max: 15.47) and a generalized, mild lymphadenopathy with moderate hypermetabolic activity. Positive blood cultures confirmed sepsis. Clinical deterioration despite appropriate antibiotic and supportive therapy prompted euthanasia. Necropsy revealed lymphohistiocytic and neutrophilic necrotizing vasculitis with thrombosis and necrosis in heart, spleen, brain, and liver, consistent with septicemia.  Enterococcus faecium  was isolated from lungs, kidneys, and spleen;  Serratia marcescens  was isolated from lungs and kidneys. This is the first documented report of the use of  18 F-FDG PET/CT for the diagnostic workup of a septic patient in veterinary medicine with corroborative necropsy findings to confirm PET/CT suspicion of disseminated septicemia. Key clinical message: Positron emission tomography with 2-deoxy-2-[fluorine-18] fluoro-D-glucose integrated with computed tomography imaging, which combines the functional, metabolic information from a PET scan with the high-resolution anatomical detail from a CT scan, should be considered as an adjunctive imaging modality for the diagnostic workup to identify focal and systemic infections in veterinary medicine. This is critical for immunocompromised animals in which timely and accurate diagnosis is of utmost importance, either for guiding case management and clinical outcome or for guiding owners through difficult decisions when the prognosis is guarded to poor.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42960181/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
