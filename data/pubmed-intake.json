@@ -1,9 +1,19 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-04T11:02:49.870931+00:00",
+  "updated_at": "2026-12-05T03:38:16.721214+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
+    {
+      "pmid": "43134984",
+      "title": "Severe pyloric gastric ulcers and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen in two dogs from the same household.",
+      "journal": "Veterinary and animal science",
+      "publication_date": "2026-11",
+      "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
     {
       "pmid": "43109577",
       "title": "Diagnostic Imaging Features of Degenerative Segmental Instability Associated With Thoracic Intervertebral Disc Extrusion in a Dog: A Case Report.",
@@ -791,16 +801,6 @@
       "publication_date": "2026-Nov",
       "abstract": "Chemodectomas are uncommon, typically benign neoplasms derived from paraganglionic chemoreceptor tissues, most frequently arising in the heart base or carotid bodies of brachycephalic dogs. This report documents a detailed pathological description of a chemodectoma originating from the abdominal aorta in a non-human species, representing, to our knowledge, the first case specifically characterized by its origin at the aortic trifurcation, thereby expanding the recognized anatomical spectrum of this tumour entity. A 9-year-old spayed female terrier was presented with persistent panting, recent-onset obesity following previous cachexia, and a complex clinical history including polyuria/polydipsia and pyoderma. Haematological and biochemical analyses revealed a regenerative anaemia, leucocytosis, and biochemical indicators suggestive of cholestasis and potential endocrinopathy. Advanced imaging identified a solitary, well-demarcated, highly vascular abdominal mass closely associated with the aortic trifurcation. Given the tumour's inaccessibility and pronounced vascularity, cytological confirmation via fine needle aspiration was precluded due to haemorrhagic risk, necessitating exploratory laparotomy. Intraoperatively, the mass was unresectable because of its anatomical relationships and the prohibitive risk of catastrophic haemorrhage. Humane euthanasia was subsequently elected. Histopathological evaluation demonstrated a lobulated neoplasm composed of pleomorphic neuroendocrine cells, with low mitotic activity and an absence of necrosis or haemorrhage. Immunohistochemistry confirmed strong, diffuse synaptophysin reactivity and focal neuron-specific enolase positivity, while chromogranin A and S100 protein were negative, underscoring immunophenotypic variability. This case illustrates the diagnostic complexity and therapeutic limitations posed by extra-cardiac chemodectomas in veterinary species, especially when located in unconventional anatomical sites. Limitations included the unavailability of computed tomography and lack of postoperative follow-up. This report expands the recognized clinico-pathological spectrum of chemodectomas and highlights the necessity for multidisciplinary diagnostic strategies and further research aimed at defining optimal management protocols for such rare and challenging presentations.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42988773/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42977705",
-      "title": "Primary Erythrocytosis (Polycythaemia) in a Neutered Male Dog Presenting With Right Hindlimb Lameness.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "A 2-year-old male entire Cocker Spaniel was referred for investigation of progressive right hindlimb lameness and polyuria and polydipsia. Investigations conducted by the primary care veterinary surgeon revealed erythrocytosis (haematocrit of 78%, reference interval: 37%-55%) and urine concentration consistent with polyuria and polydipsia (specific gravity 1.014). Upon referral, physical examination revealed a dark red oral mucosa and right hindlimb lameness, characterised by intermittent non-weight bearing of the limb when standing. Neurological examination only revealed a mild short-strided gait, and orthopaedic examination was unremarkable. Secondary causes of erythrocytosis were excluded by normal arterial blood gas, low erythropoietin levels and normal thoracic and abdominal imaging, resulting in a diagnosis of primary erythrocytosis (PE). Focal ultrasonography identified a right external iliac venous thrombus, suspected to be the cause of the right hindlimb lameness and presumed to be associated with the PE. Initial management involved repeated phlebotomies, followed by long-term treatment with hydroxyurea (31 mg/kg twice weekly) and rivaroxaban (2 mg/kg once daily). At the 5-month recheck, the dog was asymptomatic, with resolution of the iliac thrombus and a normal haematocrit. This case highlights an unusual presentation of PE in a dog, not previously described in the veterinary literature, and re-examines the discussion on the optimal management of this rare condition, with a focus on the necessity of antithrombotic therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42977705/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
