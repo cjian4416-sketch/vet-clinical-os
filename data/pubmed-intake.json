@@ -1,9 +1,19 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-09T06:43:49.843852+00:00",
+  "updated_at": "2026-12-10T10:22:19.408105+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
+    {
+      "pmid": "42896698",
+      "title": "A case of feline sparganosis caused by Spirometra asiana (Cestoda: Diphyllobothriidae) discovered during left forelimb amputation.",
+      "journal": "Parasitology international",
+      "publication_date": "2026-10",
+      "abstract": "A large plerocercoid was incidentally found and removed during left forelimb amputation performed to treat a refractory wound in a cat rescued in Tokushima Prefecture, Japan. Molecular analysis of the mitochondrial cytochrome c oxidase subunit I gene identified the recovered worm as Spirometra asiana. This represents the first reported case of feline sparganosis caused by this species. Although the association between plerocercoid infection and the clinical signs remains unclear, outdoor cats may potentially harbor plerocercoids.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42896698/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
     {
       "pmid": "43134984",
       "title": "Severe pyloric gastric ulcers and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen in two dogs from the same household.",
@@ -11,6 +21,16 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43161220",
+      "title": "Magnetic Resonance Imaging of Presumptive Cuterebra Parasitic Meningoencephalitis in a Female Spayed Domestic Shorthair Feline.",
+      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+      "publication_date": "2027-Jan",
+      "abstract": "A 3-year-old spayed female domestic shorthair feline with a history of outdoor exposure presented with acute onset of inappropriate mentation and circling to the right. Neurologic examination was consistent with a multifocal encephalopathy primarily of the right forebrain and brainstem, prompting magnetic resonance imaging (MRI) for further assessment. MRI revealed meningoencephalitis, mild ventriculitis, left temporalis myositis, and a tubular cerebral lesion, which increased clinical suspicion of aberrant larval migration. Immunoglobulin serology testing for Cuterebra was positive, and necropsy findings were supportive of the working diagnosis. Although well-documented in dogs, feline-specific imaging literature demonstrating MRI findings of presumed cuterebriasis is currently limited.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161220/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -101,6 +121,16 @@
       "publication_date": "2026-12",
       "abstract": "Pythiosis is an infectious disease rarely reported in cats, and not to date described affecting the colon. Here is described one case of ulcerative colitis associated with Pythium insidiosum in a cat in Northeastern Brazil. An eight-year-old male, mongrel, semi-feral cat was submitted to ophthalmic surgery and died. Macroscopically, the colon had a slightly thickened and edematous wall, multifocal to coalescent ulcers delimited by a blackish-red halo at the mucosa and blood-streaked feces, evidently in the proximal region and affecting 2/3 of the segment. Microscopically, acute severe ulcerative colitis extending into the muscularis associated with vasculitis, fibrinoid necrosis, and hyphae positively immunostained with anti-P. insidiosum antibody was observed. Due to the absence of clinically evident gastrointestinal signs prior to death, the ulcerative colitis associated with P. insidiosum observed in this case was considered an incidental finding.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120132/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43153328",
+      "title": "Small animal medicine: What's your Diagnosis?",
+      "journal": "Schweizer Archiv fur Tierheilkunde",
+      "publication_date": "2026-Dec",
+      "abstract": "The presented case describes an infection with Mycobacterium microti in a cat. While tuberculosis in cats is rare, the disease might be underdiagnosed as ante-mortem diagnosis can be challenging. As skin lesions are the most common clinical sign in infections with M. microti, it is important to test for tuberculosis in cats with chronic skin lesions that are not responsive to treatment. Furthermore, people in contact with infected cats should be aware of the zoonotic potential of the pathogen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153328/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -771,36 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Pork-cat syndrome (PCS) is caused by cross-reactivity between cat serum albumin (Fel d 2) and pork serum albumin (Sus s 1). Although bovine serum albumin (Bos d 6) is also homologous to Fel d 2, milk-related symptoms have rarely been described in patients with PCS. We report an 11-year-old boy with food-dependent exercise-induced anaphylaxis (FDEIA) in whom milk was identified as the trigger and serum albumin cross-reactivity was suspected as a possible mechanism. He had experienced two episodes of anaphylaxis after eating pork sausage for breakfast and school lunch containing milk and pork, followed by exercise. He had lived with a cat since birth. Serum testing showed high levels of specific IgE to Fel d 2, Sus s 1, Bos d 6, cat dander, pork, beef, and milk, whereas casein-specific and alpha-gal-specific IgE levels were low. Skin prick testing was positive for raw pork, raw beef, pork sausage, and unheated milk, but negative for heated pork, heated beef, and heated milk. In an oral food challenge, symptoms were reproduced after exercise following ingestion of 300 mL of unheated milk, leading to a diagnosis of milk-related FDEIA. Inhibition enzyme-linked immunosorbent assay demonstrated partial inhibition of IgE reactivity to Bos d 6 by pork, cat hair, and milk extracts at the tested concentration. These findings suggested serum albumin cross-reactivity involving PCS. This case highlights the clinical utility of component-resolved diagnosis, particularly low casein-specific IgE with high Bos d 6-specific IgE, in raising suspicion of serum albumin-related mechanisms in patients with milk-related FDEIA.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43062433/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43053572",
-      "title": "Intraoperative Extracorporeal Irradiation of Craniotomy Bone Flap for Skull Reconstruction Following Brain Meningioma Resection in a Cat.",
-      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-      "publication_date": "2026-Nov",
-      "abstract": "A 6-year-old male neutered domestic shorthair cat underwent rostro-tentorial biparietal craniotomy for meningioma resection. The bone flap was removed under sterile conditions and subjected to extracorporeal irradiation with 100 Gy before reimplantation using nonabsorbable sutures. Postoperative MRI confirmed gross total resection of the mass. Seven-month follow-up with CT showed no evidence of tumor recurrence and successful integration of the bone flap. To our knowledge, this is the first report of intraoperative extracorporeal irradiation of a craniotomy flap in veterinary medicine and suggests its potential as a viable alternative for skull reconstruction.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43053572/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43041003",
-      "title": "Surgical Management of a Testicular Spermatocytic Tumour in a Rescued Snow Leopard (Panthera uncia) With Successful Wild Reintroduction.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "Neoplastic diseases in wild felids are rarely documented, particularly in threatened species such as the snow leopard (Panthera uncia). An adult male snow leopard rescued in Qinghai Province, China, presented with severe emaciation and marked scrotal enlargement that restricted normal movement. Bilateral orchiectomy was performed following clinical examination and imaging assessment. Histopathological analysis revealed large round tumour cells with prominent nucleoli and frequent mitotic figures. Immunohistochemical staining supported the diagnosis of a spermatocytic tumour with epididymal involvement. After surgery and postoperative care, the animal gradually recovered body condition. Behavioural evaluation indicated that it retained the ability to survive independently in the wild. The individual was therefore released after rehabilitation. Satellite tracking recorded normal movement patterns and confirmed survival for at least 3 years following release. This report provides clinical and pathological documentation of a testicular spermatocytic tumour in a snow leopard and indicates that surgical intervention may be feasible in selected cases encountered during wildlife rescue.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43041003/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43033022",
-      "title": "Ultrasound and CT Features of Isolated Gallbladder Torsion With a Suspected Congenital Anomaly in a Cat: An Imaging Diagnosis.",
-      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-      "publication_date": "2026-Nov",
-      "abstract": "An 8-month-old domestic short-haired cat was presented to the emergency room with an episode of peracute vomiting and abdominal pain. Ultrasound and computed tomography (CT) examination revealed an abnormally positioned and distended gallbladder with a thickened gallbladder wall. A presumptive diagnosis of gallbladder torsion was made and subsequently confirmed during laparotomy. Although uncommon, gallbladder torsion should be considered a differential diagnosis in feline patients with clinical signs of abdominal pain and peracute vomiting.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43033022/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
