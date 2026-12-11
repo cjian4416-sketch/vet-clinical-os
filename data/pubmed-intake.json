@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-10T10:22:19.408105+00:00",
+  "updated_at": "2026-12-11T11:33:46.021198+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -21,6 +21,26 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43162309",
+      "title": "Maxillary Odontogenic Myxoma in a Cat: Aggressive Clinical Behaviour Despite Benign Histopathological Features.",
+      "journal": "Veterinary medicine and science",
+      "publication_date": "2027-Jan",
+      "abstract": "A 6-year-old Turkish Angora presented with a gingival mass on the right maxilla. The mass was biopsied for histopathological examination and diagnosed as odontogenic myxoma, a benign oral tumour. However, despite its benign histological classification, the tumour grew rapidly, leading to progressive clinical deterioration and a presumed fatal outcome. Odontogenic myxoma is an extremely rare tumour in veterinary medicine. Particularly in cats, only a single case of odontogenic myxoma in the mandible has been reported, with a favourable prognosis and no recurrence despite incomplete excision. Herein, we describe the first documented case of maxillary odontogenic myxoma in a cat, showing aggressive behaviour and poor clinical outcome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162309/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43162307",
+      "title": "Suspected Ethylene Glycol Toxicosis in a Wild Eurasian Lynx (Lynx lynx): A Pathological Case Report.",
+      "journal": "Veterinary medicine and science",
+      "publication_date": "2027-Jan",
+      "abstract": "The toxic metabolites of ethylene glycol (EG) exert neurological, metabolic and renal effects. The most severe effects of these metabolites occur in the renal parenchyma, where they can cause acute renal failure, often with fatal consequences. This report describes the pathological and urinalysis findings in a wild female Eurasian lynx (Lynx lynx) with suspected EG toxicosis. An adult female L. lynx had escaped from its enclosure at Baghlar Baghi Wildlife Animal Centre in Tabriz, Iran, and was subsequently found alive in a car garage, exhibiting dehydration, depression, ataxia and salivation. The animal died approximately 2 days after being found, and its carcass was submitted to the pathology laboratory. Following an external examination, a systematic necropsy was performed. Tissue samples were collected for histopathological examination and PCR assays. In addition, a commercial urine test strip was used for urinalysis. Formalin-fixed tissue samples were processed using routine histopathological procedures and stained with haematoxylin and eosin (H&E). PCR assays were also conducted to detect feline calicivirus (FCV), feline coronavirus (FCoV/FIP) and felid alphaherpesvirus 1 (FHV-1) using specific primers following nucleic acid extraction. At necropsy, the urinary bladder was markedly distended with urine, and the kidneys were congested. Pulmonary oedema and focal hepatic necrosis, accompanied by hyperaemia and haemorrhage, were also observed. Microscopically, in addition to hepatic necrosis and pulmonary oedema, the kidneys showed nephrosis, acute tubular necrosis (ATN) and glomerular atrophy. Structures suspected to be calcium oxalate crystals, with rosette- and prism-shaped morphologies, were observed and were most prominent in the proximal tubules. Moreover, urine dipstick analysis indicated renal compromise, as evidenced by proteinuria, haematuria and bilirubinuria. Notably, the PCR results were negative for FCV, FHV-1 and FCoV. The pathological findings and urinalysis results raise suspicion of EG toxicosis in this L. lynx. This represents a rare report of antifreeze intoxication in a wild felid. This report provides important information regarding the vulnerability of endangered wild carnivores to environmental chemical contaminants.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162307/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -71,6 +91,16 @@
       "publication_date": "2026-07",
       "abstract": "Two male, neutered, Domestic Shorthair cats, aged 5 and 8 years, were presented to the University of Florida for evaluation and correction of rectal perforations that occurred during faecal sample collection with faecal loops at their primary care hospitals. One cat presented with a fever, neutropenia, and lymphocytosis, while the other had a fever, thrombocytopenia, hyperglycaemia, and was approximately 5% dehydrated. In both cases, radiography identified a heterogeneous soft tissue and gas opacity adjacent to the rectum, and CT scans identified a defect in the rectal wall with associated pocketing, subcutaneous faecal material, and subcutaneous emphysema. The rectal defects were repaired surgically in both cats using a lateral perineal approach. Both surgical sites were treated with open wound management and left to heal by second intention. Iatrogenic rectal perforation. There are risks associated with the use of instruments, such as faecal loops or thermometers, in the rectum. Associated trauma can lead to potentially life-threatening complications. Early detection of rectal perforation is vital to reduce further complications and improve clinical outcomes.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42442925/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43162455",
+      "title": "Acute Respiratory Distress Syndrome in a Dog: Managing Lung Atelectasis With Airway Pressure Release Ventilation.",
+      "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
+      "publication_date": "2026-12",
+      "abstract": "To describe the use of airway pressure release ventilation (APRV) for the management of lung atelectasis in a dog with acute respiratory distress syndrome (ARDS), with the support of computed tomography (CT). An 11-year-old mixed-breed dog was presented to the emergency service with ARDS, likely secondary to aspiration pneumonia. Noninvasive ventilation and pressure-assisted controlled mechanical ventilation failed to improve oxygenation parameters. Because recruitment maneuvers were beneficial, APRV was initiated. In the following days, respiratory parameters improved, and a follow-up CT showed a reduction in atelectatic pulmonary areas. The dog eventually developed multiple organ dysfunction syndrome, however, and the owners opted for euthanasia. In this report, lung atelectasis due to ARDS was considered to be an important contributor to the patient's respiratory dysfunction. This case highlights a canine patient with ARDS in which APRV was used to promote lung recruitment, as evidenced by a reduction in atelectatic pulmonary areas on follow-up CT.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162455/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -271,6 +301,76 @@
       "publication_date": "2026-11",
       "abstract": "An 8.5-year-old Boxer was referred for evaluation of frequently occurring exercise-induced seizure-like episodes for 2.5 months. Cardiac auscultation revealed a left basilar systolic murmur with an intensity of IV/VI. Echocardiography showed severe pulmonary arterial obstruction with a pressure gradient of 90 mmHg due to a suspected intraluminal mass. Cardiac catheterization was performed, where a right ventriculogram revealed a large rounded filling defect in the pulmonary artery trunk. No balloon angioplasty, biopsy or stenting were attempted. After euthanasia, post-mortem examination revealed an organized thrombus of unknown etiology attached to the wall of the pulmonary artery trunk. The adjacent arterial wall showed a markedly thickened intimal layer. The etiology remains unclear, primarily due to the chronic nature of the condition. Antemortem blood tests and postmortem examination failed to reveal any prothrombotic conditions. Acquired causes of pulmonary arterial obstruction are extremely rare in dogs, and an organized thrombus has not been reported yet.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43036678/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42970992",
+      "title": "Sotalol and flecainide dual therapy in a dog with paroxysmal atrial fibrillation.",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-10",
+      "abstract": "A four-year-old Doberman pinscher was diagnosed with atrial fibrillation (AF) and equivocal dilated cardiomyopathy phenotype. Electrical cardioversion (ECV) was performed following two weeks of amiodarone treatment; however, the dog developed recurrent AF within one week post ECV. Following two additional months of amiodarone therapy, the dog represented with sinus rhythm and new hepatopathy. In-hospital electrocardiographic monitoring identified paroxysmal AF during sleep. Amiodarone therapy was transitioned to sotalol therapy, which prevented further paroxysmal AF episodes. However, episodes of atypical AFL were frequently observed during sleep at follow-ups over five months. Flecainide was added to the sotalol therapy, and no further occurrence of AF or AFL was observed at follow-ups over 10 months. This report highlights that dogs may present with paroxysmal AF post ECV. When the paroxysmal AF is likely vagally mediated, sotalol and flecainide dual therapy may be effective in preventing further occurrence of AF and AFL.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970992/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42966325",
+      "title": "Third-degree atrioventricular block secondary to intracardiac paraganglioma in a dog.",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-10",
+      "abstract": "A 14-year-old, 6-kg dog was referred for lethargy, exercise intolerance, and syncope. Electrocardiography revealed complete atrioventricular (AV) block with a narrow QRS escape rhythm at 40 bpm. Echocardiography identified a solitary mass involving the interatrial septum with extension into the interventricular septum, associated with valvular regurgitation and chamber enlargement. Despite medical management of congestive heart failure, the dog died suddenly 10 days later. Necropsy revealed a large mass infiltrating the interatrial and AV septa, including Koch's triangle and the septal vestibule. Histopathology and immunohistochemistry supported the diagnosis of an intracardiac paraganglioma exhibiting locally invasive histological features. This case describes an intracardiac paraganglioma associated with an AV block and illustrates that intracardiac neoplasia is a rare differential diagnosis for AV conduction disturbances in older dogs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42966325/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42874340",
+      "title": "Multimodal imaging of a coronary artery fistula in a Welsh Springer spaniel.",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-09",
+      "abstract": "A four-year-old intact male Welsh Springer spaniel was presented for a prebreeding evaluation. Thoracic auscultation revealed a grade 2/6 left basilar systolic murmur. Echocardiography demonstrated left atrial and left ventricular dilation with systolic dysfunction, including a left atrium-to-aortic root ratio of 2.24, normalized left ventricular internal dimension in diastole of 2.44, and fractional shortening of 19%. Color and spectral Doppler interrogation identified continuous flow with a peak velocity of approximately 1.5 m/s in the left pulmonary artery. Transesophageal echocardiography, selective angiography, and computed tomography angiography combined revealed a complex, anomalous coronary artery conformation. Branches of the left and right coronary arteries formed two major tortuous vascular plexuses: a cranial one that drained into the pulmonary artery via a multitude of small fistulous openings, and a caudal one that drained into a branch of the celiac artery. These findings confirmed a diagnosis of a complex coronary artery fistula. Because the supernumerary openings meant surgical ligation or interventional embolization could not guarantee complete closure, medical management with oral pimobendan was elected. Three years after the initial diagnosis, the dog developed atrial fibrillation and right-sided congestive heart failure. Despite the escalation of medical therapy, the dog died four months later. This case highlights the rare anatomical presentation and severe long-term hemodynamic consequences of a complex, untreated coronary artery fistula in a dog.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42874340/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42854588",
+      "title": "Right-to-left shunting following left atrial decompression in three dogs.",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-09",
+      "abstract": "Three dogs with advanced myxomatous mitral valve disease underwent left atrial decompression (LAD) via trans-septal puncture and balloon atrial septostomy as a palliative treatment for refractory left-sided congestive heart failure. Variable degrees of pulmonary hypertension were present at the time of LAD. Each dog initially exhibited predominantly left-to-right shunting across the iatrogenic atrial septal defect but subsequently developed clinically relevant right-to-left shunting in the postoperative period. Progressive hypoxaemia, haemodynamic instability and clinical deterioration occurred in all cases, culminating in death or euthanasia. Right-to-left shunting following LAD has not been previously reported in dogs. These cases illustrate the potential for adverse shunt reversal in dogs with and emphasize the importance of careful case selection and postprocedural monitoring.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42854588/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42843177",
+      "title": "Left atrial mural infective endocarditis complicated by coronary embolism and left ventricular myocardial infarction in a cat.",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-09",
+      "abstract": "A three-year-old female Devon Rex was referred for postpartum complications. On presentation, physical examination revealed depression, hypothermia, pale mucous membranes and a grade II/VI left apical systolic murmur. Laboratory tests showed severe non-regenerative anaemia, moderate leucocytosis and increased cardiac troponin I (4.16 ng/mL; upper hospital limit <0.2 ng/mL). Transthoracic echocardiography showed no remodelling or dysfunction of either cardiac chamber and no valvular abnormalities. However, a 6-mm echogenic structure with well-defined margins was identified in the left atrial (LA) cavity, apparently adherent to the mural endocardium. Differential diagnosis initially included a LA mural endocarditis and a LA thrombus. The cat was hospitalized and treated with packed red blood cells, ampicillin-sulbactam, enoxaparin and clopidogrel. On day 2, the cat developed acute aortic thromboembolism, rapidly followed by cardiac arrest. The owner consented to a partial postmortem examination limited to the heart. Gross and histological findings were consistent with multisite infective endocarditis (IE) without valvular involvement, featuring LA mural vegetation and pulmonary venous thrombosis, complicated by coronary embolism and an acute left ventricular myocardial infarction. These findings appear to be unique according to the existing feline literature, as in previously described cats with IE, the pathological process involved the mitral and/or aortic valves and primarily led to congestive heart failure or arrhythmias. However, they are consistent with IE cases described in human medicine. This report therefore provides additional insight into feline IE, indicating that, in cats - as already documented in humans - the condition can also present with atypical manifestations and complications.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42843177/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42772022",
+      "title": "Cone reconstruction for severe tricuspid valve dysplasia in a dog.",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-09",
+      "abstract": "Tricuspid valve dysplasia (TVD) is a congenital cardiac malformation in dogs characterized by abnormal tricuspid valve morphology, leaflet tethering, impaired leaflet coaptation, and right atrial and ventricular remodelling. This report describes cone reconstruction for severe TVD in a dog. A three-year-and-10-month-old female Labrador retriever presented with a grade IV/VI systolic murmur and exercise intolerance. Echocardiography revealed severe tricuspid regurgitation, a right atrial-to-left atrial ratio of 1.57, malformed and tethered tricuspid valve leaflets, impaired leaflet coaptation, and marked right-sided cardiac enlargement, consistent with severe TVD. Surgery involved tricuspid valve leaflet mobilization, delamination of adherent leaflet tissue and abnormal subvalvular attachments, annular reduction, and reconstruction of the available leaflet tissue into a cone-like valve with leaflet rotation and reattachment. A small, thin, dysplastic portion of the right ventricular free wall was also excluded from the functional right ventricular cavity by longitudinal plication. The dog was discharged on postoperative day seven without other major complications. On postoperative day 294, echocardiography showed a reduction in the colour Doppler tricuspid regurgitant jet, a decrease in the right atrial-to-left atrial ratio to 0.50, and a reduction in right atrial size. Exercise intolerance resolved, although a grade III/VI systolic murmur persisted. Cone reconstruction, adapted from the technique used in human patients with Ebstein's anomaly, may improve tricuspid valve function and clinical signs in selected dogs with severe TVD. However, its indications, reproducibility, and long-term durability in dogs remain unestablished. Further studies are needed to evaluate patient selection, long-term benefits, and potential complications.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42772022/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42766978",
+      "title": "Use of a novel integrated dilator-needle system for trans-septal puncture in three dogs undergoing left atrial decompression.",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-08",
+      "abstract": "Left atrial decompression (LADEC) is an emerging palliative intervention for dogs with advanced left-sided congestive heart failure. Trans-septal puncture is a critical step of this procedure and is traditionally performed using Brockenbrough-style needles with multiple device exchanges. A novel integrated dilator-needle system (FlexCath Cross™, Medtronic) has been developed in human cardiology to allow a zero-exchange approach to trans-septal puncture; however, its use in veterinary patients has not previously been described. This report describes the technical feasibility of using this integrated system for trans-septal access in three dogs undergoing LADEC for congestive heart failure secondary to myxomatous mitral valve disease. In three cases, trans-septal access was successfully achieved using the integrated dilator-needle system, allowing completion of the planned LADEC procedure. No major device-related complications were observed. These cases demonstrate the feasibility of this alternative trans-septal access technique in selected canine patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42766978/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -701,106 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Capnocytophaga  species are fastidious gram-negative bacilli found in the oral flora of dogs and cats. Although human infection is typically associated with localized soft tissue disease following animal exposure, invasive infection can result in severe sepsis. We present a case of  Capnocytophaga  bacteremia in an immunocompetent woman with occupational exposure to dogs. A 49-year-old woman with a history of Factor V Leiden mutation, prior deep vein thrombosis and pulmonary embolism, and Raynaud's syndrome presented with fever, chills, fatigue, myalgias, abdominal pain, vomiting, diarrhea, and transient vaginal bleeding. Evaluation revealed acute kidney injury, lactic acidosis, transaminitis, severe thrombocytopenia, and a petechial rash. An extensive infectious and autoimmune workup was unrevealing. Further history revealed recurrent occupational exposure to dogs as a photographer and walker, including a recent healing scratch to her right arm without evidence of local infection. Due to persistent leukocytosis and lack of clinical improvement, antimicrobial therapy was escalated to meropenem, resulting in gradual clinical and laboratory recovery. Blood cultures eventually grew  Capnocytophaga  species after delayed growth on anaerobic media. The patient was transitioned to oral amoxicillin-clavulanate to complete a two-week course. Susceptibility testing could not be performed because of insufficient organism growth. This case highlights the potential for severe  Capnocytophaga  bacteremia in an immunocompetent host with recurrent occupational exposure to animals. The nonspecific presentation and difficulty identifying this fastidious organism contributed to diagnostic uncertainty and delayed targeted therapy. Clinicians should consider  Capnocytophaga  infection in patients with unexplained sepsis and a history of animal exposure, even in the absence of a significant bite wound or overt soft-tissue infection.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43034526/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43093974",
-      "title": "An Unusual Case of Acquired Nasopharyngeal Stenosis Associated with Chronic Displaced Skull Fractures in a Cat.",
-      "journal": "Veterinary sciences",
-      "publication_date": "2026-11",
-      "abstract": "A 3-year-old neutered male domestic shorthair cat was referred for bilateral mucopurulent nasal discharge, marked stertor, sneezing, and reverse sneezing that, according to the owner, developed immediately after a road traffic accident about one year earlier. Clinical signs had shown mild, transient improvement during repeated courses of antimicrobial and anti-inflammatory treatment. Computed tomography revealed multiple chronic comminuted skull fractures with smooth, sclerotic margins. Displaced fracture fragments were associated with marked narrowing of the rostral nasopharynx, with a minimum luminal diameter of 1.5 mm. Retroflexed nasopharyngoscopy identified a fixed, concentric stenosis that could not be traversed with a 3.5 mm endoscope. A deflated 10 mm balloon catheter was advanced antegrade across the lesion; seven inflations produced minimal luminal enlargement and no clinically meaningful improvement. Brush cytology showed predominantly neutrophilic inflammation, and bacterial culture was negative. Stertor persisted despite oral prednisolone, while nasal discharge recurred after treatment. At reassessment 1 month later, the clinical condition was unchanged; repeat imaging and endoscopy were declined.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43093974/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42716777",
-      "title": "Ovarian leiomyoma with an epithelioid differentiation in a dog.",
-      "journal": "The Journal of veterinary medical science",
-      "publication_date": "2026-09",
-      "abstract": "A 12-years-3-months-old female Toy Poodle underwent ovariohysterectomy, and an 8-mm ovarian mass was incidentally identified on pathological examination. On the cut surface, the mass consisted of a yellowish-white solid oval area surrounded by a soft white crescent-shaped peripheral area. Histopathologically, the oval area was composed of interlacing fascicles of spindle neoplastic cells with elongated to cigar-shaped nuclei, whereas the crescent-shaped peripheral area contained solitary or clustered polygonal to round neoplastic cells scattered within myxoid stroma. Immunohistochemically, both tumor cell populations were positive for α-smooth muscle actin, desmin, and vimentin. Cytokeratin expression was observed in the polygonal to round neoplastic cells, but not in the spindle neoplastic cells. Collectively, the tumor was diagnosed as an ovarian leiomyoma with an epithelioid differentiation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42716777/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42702550",
-      "title": "Magnetic resonance imaging features and management of recurrent spinal inflammatory pseudotumor with intramedullary extension in a dog.",
-      "journal": "The Journal of veterinary medical science",
-      "publication_date": "2026-09",
-      "abstract": "A 4-year-old intact female mixed-breed dog was admitted with a 2-month history of progressive thoracic and pelvic limb paresis. Neurological examination localized the lesion to the cervical spine. Magnetic resonance imaging (MRI) revealed a well-defined mass of the spinal cord extending from the third to fifth cervical vertebral level. The mass was T2-weighted hypointense, T1-weighted isointense, with homogeneous contrast enhancement. Based on the surgical, histopathological, and microbiologic findings, the lesion was diagnosed as an inflammatory pseudotumor. At 55 days postoperatively, the patient demonstrated marked gait improvement, and MRI confirmed successful mass removal with a small residual intramedullary lesion at the C5 level. Follow-up MRI at day 118 exhibited tumor recurrence, and hypofractionated radiotherapy was administered. One month after treatment, MRI demonstrated lesion size reduction.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42702550/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42669475",
-      "title": "Intraocular carcinosarcoma with osteosarcomatous component arising from iridociliary adenocarcinoma in a dog.",
-      "journal": "The Journal of veterinary medical science",
-      "publication_date": "2026-08",
-      "abstract": "A 9-year-old neutered male Labrador Retriever presented with increased intraocular pressure in the left eye and underwent enucleation for a suspected intraocular tumor. Grossly, a white to greyish-white solid mass occupied the anterior segment and was partially contiguous with the lens. Histologically, the tumor exhibited biphasic proliferation of epithelial and mesenchymal components. The mesenchymal component showed osteoid formation, and transitional features were observed between the two components. Based on histological and immunohistochemical findings, the tumor was diagnosed as a carcinosarcoma composed of an iridociliary adenocarcinoma component and an osteosarcomatous component. This is the first report of carcinosarcoma in the canine eye, expanding the understanding of the morphological diversity and histogenetic characteristics of canine iridociliary tumors.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42669475/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42649075",
-      "title": "Histological and proteomic characterization of hyaline material in two dogs with hyalinizing pancreatic adenocarcinoma.",
-      "journal": "The Journal of veterinary medical science",
-      "publication_date": "2026-08",
-      "abstract": "Hyalinizing pancreatic adenocarcinoma is a rare subtype of exocrine pancreatic carcinoma in dogs, characterized by abundant extracellular hyaline material within the tumor. In this study, we investigated two canine cases exhibiting this distinctive hyalinizing morphology using histological, proteomic, immunohistochemical, ultrastructural, and molecular approaches. Histological examination revealed amyloid-like eosinophilic hyaline deposits; however, these deposits lacked diagnostic features of amyloid, as confirmed by Congo red and thioflavin S staining and transmission electron microscopy. Liquid chromatography-tandem mass spectrometry (LC-MS/MS) identified bile salt-activated lipase (BAL) as the predominant component of the hyaline deposits. Immunohistochemistry confirmed strong anti-BAL immunoreactivity in the deposits. In addition to BAL, amyloid-associated proteins, including clusterin, vitronectin, apolipoprotein E, and apolipoprotein A-I, were detected. Together with the negative Congo red and thioflavin S staining and ultrastructural findings, these results support that the hyaline deposits are BAL-rich, non-amyloid extracellular deposits. Some deposits also contained collagen, indicating biochemical heterogeneity of the hyaline material. RT-qPCR analysis suggested higher CEL, and lower GRP94 expression in hyalinizing pancreatic adenocarcinomas than in non-hyalinizing pancreatic carcinomas. These observations raise a hypothesis that excessive BAL production, together with reduced GRP94-mediated chaperone support, may contribute to extracellular accumulation of aggregated BAL. Collectively, this study identifies BAL as the predominant component of hyaline deposits in canine hyalinizing pancreatic adenocarcinoma based on LC-MS/MS analysis and highlights a non-amyloid protein aggregation process associated with this tumor subtype.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42649075/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42604803",
-      "title": "A dog with suspected hypothalamic hypoadrenocorticism classified by corticotropin-releasing hormone (CRH) testing.",
-      "journal": "The Journal of veterinary medical science",
-      "publication_date": "2026-08",
-      "abstract": "A 7-year-old intact male toy poodle presented with abdominal distension, polydipsia, and polyuria. Abdominal ultrasonography revealed bilateral adrenal atrophy, and adrenocorticotropic hormone (ACTH) stimulation testing showed persistently low cortisol concentrations with concurrent low endogenous ACTH, indicating central hypoadrenocorticism. To localize dysfunction within the hypothalamic-pituitary-adrenal axis, a corticotropin-releasing hormone (CRH) stimulation test was performed. Endogenous ACTH increased markedly after CRH administration, whereas cortisol remained undetectable, demonstrating preserved pituitary responsiveness and supporting a diagnosis of hypothalamic hypoadrenocorticism. Treatment of hypoadrenocorticism with prednisolone alone resulted in long-term clinical stabilization without electrolyte abnormalities for over one year. To our knowledge, this is the first canine report classifying suspected hypothalamic hypoadrenocorticism using CRH stimulation testing.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42604803/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43008074",
-      "title": "Esophageal strictures associated with prolonged nasoesophageal tube placement in three cats.",
-      "journal": "Journal of veterinary internal medicine",
-      "publication_date": "2026-Nov",
-      "abstract": "Nasoesophageal tube placement for a prolonged period of time has not previously been associated with esophageal stricture in cats. Three cats with suspected hepatic lipidosis required extended enteral nutritional support because voluntary food intake remained < 25% of the calculated resting energy requirement. The cumulative duration of nasoesophageal tube placement was 24-37 days. Regurgitation or retching developed within 1-3 days after tube removal, and esophagoscopy identified severe focal strictures in the cervical esophagus at the C4-C6 vertebral level in all 3 cats. One cat underwent 3 endoscopic balloon dilatation sessions at 1-week intervals, with enlargement of the esophageal lumen. The consistent anatomic location and temporal association with prolonged tube placement suggest that extended nasoesophageal intubation may be a risk factor for cervical esophageal stricture formation in cats. When prolonged nutritional support is anticipated, transition to a feeding tube intended for long-term use should be considered.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43008074/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43080212",
-      "title": "Concurrent Pericardial Effusion Leading to Cardiac Tamponade as the Initial Manifestation of Multicentric Lymphoma in a Dog.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "Multicentric lymphoma is one of the most common haematopoietic neoplasms in dogs and may present with variable systemic and cardiothoracic manifestations. This report describes a case of multicentric lymphoma in an 8-year-old mixed-breed dog presenting with severe respiratory distress associated with concurrent pleural and pericardial effusions leading to cardiac tamponade. Clinical investigation included thoracic radiography, abdominal ultrasonography, echocardiography, electrocardiography and cytological evaluation of pericardial fluid. Imaging examinations revealed marked cardiomegaly, hepatomegaly, splenic mass and significant thoracic effusions associated with cardiopulmonary compromise. Pericardiocentesis was performed as both therapeutic and diagnostic procedure, allowing temporary haemodynamic stabilization and cytological identification of malignant lymphoid proliferation compatible with multicentric lymphoma. Despite supportive treatment and transient clinical improvement, rapid recurrence of respiratory signs resulted in death. This report highlights the clinical importance of recognizing concurrent thoracic effusions as potential indicators of advanced systemic neoplasia in dogs. The case emphasizes the value of rapid multimodal diagnostic investigation, particularly the integration of imaging techniques and cavitary fluid cytology, in the management of critically ill patients with suspected neoplastic thoracic disease.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080212/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43071521",
-      "title": "Suspected Anaphylactoid Reaction Induced by Intravenous Propofol Administration in a Dog.",
-      "journal": "Veterinary medicine and science",
-      "publication_date": "2026-Nov",
-      "abstract": "This report describes a case of suspected peri-induction hypersensitivity reaction associated with propofol administration in a dog. A 14-month-old female Shih-Tzu underwent anaesthetic induction with propofol and lidocaine for elective ovariohysterectomy. Shortly after induction, the patient developed severe hypotension refractory to fluid therapy and dobutamine, followed by cardiopulmonary arrest. Cardiopulmonary resuscitation was successfully performed. Post-resuscitation findings included marked gallbladder wall thickening and transient free peritoneal fluid on ultrasonography, as well as a marked increase in alanine aminotransferase activity. Supportive care, including vasopressor therapy and corticosteroid administration, resulted in progressive hemodynamic and biochemical recovery. A suspected hypersensitivity reaction temporally associated with anaesthetic induction was considered the most likely differential diagnosis. However, alternative mechanisms such as post-arrest hypoperfusion and venous congestion could not be excluded. This report highlights the diagnostic challenges in distinguishing hypersensitivity reactions from other causes of acute hemodynamic instability.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071521/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43062433",
-      "title": "Milk-related food-dependent exercise-induced anaphylaxis with suspected pork-cat syndrome in an 11-year-old boy.",
-      "journal": "Allergologia et immunopathologia",
-      "publication_date": "2026-11",
-      "abstract": "Pork-cat syndrome (PCS) is caused by cross-reactivity between cat serum albumin (Fel d 2) and pork serum albumin (Sus s 1). Although bovine serum albumin (Bos d 6) is also homologous to Fel d 2, milk-related symptoms have rarely been described in patients with PCS. We report an 11-year-old boy with food-dependent exercise-induced anaphylaxis (FDEIA) in whom milk was identified as the trigger and serum albumin cross-reactivity was suspected as a possible mechanism. He had experienced two episodes of anaphylaxis after eating pork sausage for breakfast and school lunch containing milk and pork, followed by exercise. He had lived with a cat since birth. Serum testing showed high levels of specific IgE to Fel d 2, Sus s 1, Bos d 6, cat dander, pork, beef, and milk, whereas casein-specific and alpha-gal-specific IgE levels were low. Skin prick testing was positive for raw pork, raw beef, pork sausage, and unheated milk, but negative for heated pork, heated beef, and heated milk. In an oral food challenge, symptoms were reproduced after exercise following ingestion of 300 mL of unheated milk, leading to a diagnosis of milk-related FDEIA. Inhibition enzyme-linked immunosorbent assay demonstrated partial inhibition of IgE reactivity to Bos d 6 by pork, cat hair, and milk extracts at the tested concentration. These findings suggested serum albumin cross-reactivity involving PCS. This case highlights the clinical utility of component-resolved diagnosis, particularly low casein-specific IgE with high Bos d 6-specific IgE, in raising suspicion of serum albumin-related mechanisms in patients with milk-related FDEIA.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43062433/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
