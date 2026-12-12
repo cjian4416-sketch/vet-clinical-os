@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-11T11:33:46.021198+00:00",
+  "updated_at": "2026-12-12T11:50:52.304303+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -21,6 +21,16 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43177799",
+      "title": "Detection and Characterization of Hemotropic Mycoplasma From the Aqueous and/or Vitreous Humor in Two Cats With Bilateral Chronic Uveitis Using Next Generation DNA Sequencing and Whole Genome Sequencing.",
+      "journal": "Veterinary ophthalmology",
+      "publication_date": "2027-Jan",
+      "abstract": "Two cats from Northern California with bilateral anterior uveitis and vitritis are described. Bloodwork, serology, and histopathology in both cases were inconclusive for a cause of uveitis. At the time of enucleation, combined aqueous and vitreous humor from Case 1 were submitted for Next Generation DNA Sequencing (NGS) at MiDOG Animal Diagnostics. During an intraocular pressure spike in Case 2, seven drops of aqueous were submitted to MiDOG for NGS analysis OS. A bacterium consistent with hemotropic Mycoplasma spp. was the only organism identified by MiDOG NGS in both cases. Whole genome sequencing was subsequently performed on Case 1 and an identical 16S rRNA sequence was identified by NGS from aqueous humor of Case 2. For comparison, the entire aqueous and vitreous humor of one eye of an ophthalmologically normal control cat was submitted and was negative for any organisms using MiDOG NGS. To the authors' knowledge, this is the first published report of NGS analysis on feline ocular fluid and the first to confirm the presence of a hemotropic mycoplasma in the aqueous and/or vitreous humor of cats with chronic uveitis. The role of hemotropic mycoplasma in feline uveitis is unclear and requires additional study. Full ophthalmic examinations may be warranted in feline patients diagnosed with hemotropic mycoplasma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177799/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -95,6 +105,16 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "43172320",
+      "title": "Feline renal fusion (horseshoe kidney) with ureteral obstruction: CT and intraoperative findings.",
+      "journal": "The Journal of small animal practice",
+      "publication_date": "2026-12",
+      "abstract": "PubMed 未提供摘要。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172320/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "43162455",
       "title": "Acute Respiratory Distress Syndrome in a Dog: Managing Lung Atelectasis With Airway Pressure Release Ventilation.",
       "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
@@ -151,6 +171,16 @@
       "publication_date": "2026-12",
       "abstract": "Pythiosis is an infectious disease rarely reported in cats, and not to date described affecting the colon. Here is described one case of ulcerative colitis associated with Pythium insidiosum in a cat in Northeastern Brazil. An eight-year-old male, mongrel, semi-feral cat was submitted to ophthalmic surgery and died. Macroscopically, the colon had a slightly thickened and edematous wall, multifocal to coalescent ulcers delimited by a blackish-red halo at the mucosa and blood-streaked feces, evidently in the proximal region and affecting 2/3 of the segment. Microscopically, acute severe ulcerative colitis extending into the muscularis associated with vasculitis, fibrinoid necrosis, and hyphae positively immunostained with anti-P. insidiosum antibody was observed. Due to the absence of clinically evident gastrointestinal signs prior to death, the ulcerative colitis associated with P. insidiosum observed in this case was considered an incidental finding.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120132/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43175869",
+      "title": "Fatal Canine Leptospirosis in Korea: Partial  hap1  and  rpoB  Sequences Match Strains of Serovars Hardjo and Lai.",
+      "journal": "Animals : an open access journal from MDPI",
+      "publication_date": "2026-12",
+      "abstract": "An 11-year-old male German Shorthaired Pointer in Korea presented with inappetence, lethargy, vomiting, diarrhea, and anuria. Laboratory abnormalities included severe azotemia, hyperbilirubinemia, leukocytosis, and thrombocytopenia. Despite antimicrobial treatment and one session of prolonged intermittent renal replacement therapy, the dog died three days after admission. Whole blood, serum, and catheterized urine were collected before antimicrobial administration. Urine real-time PCR was positive for  Leptospira  DNA during hospitalization and supported the clinical diagnosis of leptospirosis. Subsequent analysis of the pretreatment blood specimen by laboratory-developed multiplex real-time PCR provided confirmatory evidence retrospectively. Separate nested PCR assays generated  hap1  and  rpoB  amplicons, yielding 814-nt and 942-nt consensus sequences, respectively (GenBank PZ980053 and PZ980054). Displayed highest-scoring BLASTn matches for both loci included Hardjo- and Lai-annotated  L. interrogans  records with 100% identity and full query coverage. The sequences were therefore most consistent with  L. interrogans , but did not establish the infecting serogroup or serovar. A single acute-phase microscopic agglutination test was reported negative at 1:100 against all seven antigens, including Hardjo; convalescent testing was unavailable. This report describes a fatal case of canine leptospirosis and the limitations of partial-gene sequence identity for serovar assignment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175869/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -771,36 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Extended-spectrum β-lactamase (ESBL)-producing Enterobacterales are emerging pathogens of major importance in veterinary medicine. This study describes the clinical, microbiological, and genomic characteristics of ESBL-producing Escherichia coli and Klebsiella pneumoniae isolated from a dog with paraparesis and concurrent pyelonephritis, chronic cystitis, and a self-traumatized limb lesion. A 12-year-old mixed-breed female dog underwent repeated antimicrobial therapy during hospitalization. Urine obtained by cystocentesis and wound samples were cultured, and ESBL-producing strains were characterized by antimicrobial susceptibility testing and whole-genome sequence-based analysis. CTX-M-55-producing E. coli sequence type (ST) 457, phylogroup F, O11:H25, and fimH145, was recovered from urine and wound samples, while the wound sample also yielded a CTX-M-15- and SHV-2-producing K. pneumoniae ST39, KL149:OL2α.2. The two closely related E. coli strains differed by 96 single nucleotide polymorphisms, despite sharing the same ST, resistome, plasmid replicons, and virulence profile. ESBL-positive strains carried multiple virulence genes, with the E. coli strains classified as extraintestinal pathogenic E. coli strains. To the best of our knowledge, this is the first report of ESBL-producing K. pneumoniae ST39 in an animal in Brazil. The co-occurrence of ESBL-producing E. coli ST457 and K. pneumoniae ST39 in the same dog highlights the potential for companion animals to harbor clinically relevant multidrug-resistant lineages and reinforces the need for continuous antimicrobial resistance monitoring and antimicrobial stewardship in this sector.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42988999/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43022985",
-      "title": "Multiple cartilaginous exostosis in a feline: Case report.",
-      "journal": "Brazilian journal of veterinary medicine",
-      "publication_date": "2026-11",
-      "abstract": "Multiple cartilaginous exostoses (MCE), or osteochondromatosis, is a benign neoplasm characterized by the presence of nodules on the bone surface. In felines, the condition may be associated with feline leukemia virus (FeLV) infection and genetic mutations. This study reports the case of a 2-year-old cat diagnosed with MCE. The animal presented with cachexia, hyporexia, dehydration, and increased bone volume in multiple anatomical regions. Radiographic examination revealed proliferative sclerotic lesions, and histopathology confirmed osteochondrogenic proliferation consistent with MCE. Initial treatment included doxycycline and prednisolone. After 30 days, the cat showed clinical improvement; however, the osseous proliferations continued to increase in size. Subsequent radiographic evaluation demonstrated marked lesion progression, accompanied by worsening clinical signs. Due to the extent of the lesions and the unfavorable clinical condition, euthanasia was elected. This report highlights the clinical and imaging features of MCE in a young FeLV-positive cat and emphasizes the importance of early diagnosis and imaging follow-up in the management of affected patients.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43022985/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42989685",
-      "title": "Hypocalcemia Secondary to Inadvertent Denosumab (Prolia) Administration in a 4-Month-Old Cat.",
-      "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
-      "publication_date": "2026-11",
-      "abstract": "To describe the clinical presentation, diagnosis, and management of hypocalcemia secondary to inadvertent administration of denosumab in a 4-month-old kitten. A 4-month-old neutered female domestic shorthair kitten was presented with acute weakness, tremors, third eyelid prolapse, and ataxia for several hours. Physical examination revealed lethargy, tachycardia, hypothermia, mild dehydration, and apparent nausea. Neurologic findings included tremors, cerebellar ataxia, bilateral mydriasis, and decreased bilateral direct and indirect pupillary reflexes. ECG confirmed sinus tachycardia. Blood work showed severe ionized hypocalcemia (0.74 mmol/L [2.96 mg/dL]; reference interval [RI]: 1.10-1.40 [4.40-5.60]), mild hypokalemia (3.38 mmol/L [3.38 mEq/L]; RI: 3.90-4.90 [3.90-4.90]), and moderate hyperglycemia (10.8 mmol/L [194 mg/dL]; RI: 3.6-6.2 [64.86-111.71]). The owner later disclosed an accidental subcutaneous injection to the kitten with denosumab 1 week earlier, strongly suggesting drug-induced hypocalcemia. Treatment with IV calcium gluconate 10% (0.5 mL/kg over 10 min twice) resolved signs and normalized iCa (1.20 mmol/L [4.8 mg/dL]). Isotonic crystalloids with potassium and maropitant were given for hydration, electrolyte correction, and nausea. Oral calcium (60 mg/kg, q 24 h) was started on Day 1; iCa remained normal (1.26 mmol/L [5.04 mg/dL]) at Day 2, and the kitten was discharged. At Day 11, iCa was 1.19 mmol/L [4.76 mg/dL], the dose was halved, and at Day 18, iCa remained normal (1.24 mmol/L [4.96 mg/dL]), allowing for discontinuation of therapy. This report describes hypocalcemia secondary to inadvertent administration of denosumab to a kitten. The clinical manifestations and diagnosis are described, along with the details of management that led to the kitten in this report making a full recovery.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42989685/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43034526",
-      "title": "More than a scratch, Capnocytophaga bacteremia induced severe sepsis with multi-organ failure with occupational dog exposure: A case report.",
-      "journal": "IDCases",
-      "publication_date": "2026-11",
-      "abstract": "Capnocytophaga  species are fastidious gram-negative bacilli found in the oral flora of dogs and cats. Although human infection is typically associated with localized soft tissue disease following animal exposure, invasive infection can result in severe sepsis. We present a case of  Capnocytophaga  bacteremia in an immunocompetent woman with occupational exposure to dogs. A 49-year-old woman with a history of Factor V Leiden mutation, prior deep vein thrombosis and pulmonary embolism, and Raynaud's syndrome presented with fever, chills, fatigue, myalgias, abdominal pain, vomiting, diarrhea, and transient vaginal bleeding. Evaluation revealed acute kidney injury, lactic acidosis, transaminitis, severe thrombocytopenia, and a petechial rash. An extensive infectious and autoimmune workup was unrevealing. Further history revealed recurrent occupational exposure to dogs as a photographer and walker, including a recent healing scratch to her right arm without evidence of local infection. Due to persistent leukocytosis and lack of clinical improvement, antimicrobial therapy was escalated to meropenem, resulting in gradual clinical and laboratory recovery. Blood cultures eventually grew  Capnocytophaga  species after delayed growth on anaerobic media. The patient was transitioned to oral amoxicillin-clavulanate to complete a two-week course. Susceptibility testing could not be performed because of insufficient organism growth. This case highlights the potential for severe  Capnocytophaga  bacteremia in an immunocompetent host with recurrent occupational exposure to animals. The nonspecific presentation and difficulty identifying this fastidious organism contributed to diagnostic uncertainty and delayed targeted therapy. Clinicians should consider  Capnocytophaga  infection in patients with unexplained sepsis and a history of animal exposure, even in the absence of a significant bite wound or overt soft-tissue infection.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43034526/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
