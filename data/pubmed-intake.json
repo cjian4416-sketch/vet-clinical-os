@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-13T09:39:11.766500+00:00",
+  "updated_at": "2026-12-14T09:58:40.711176+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -181,6 +181,16 @@
       "publication_date": "2026-12",
       "abstract": "An 11-year-old male German Shorthaired Pointer in Korea presented with inappetence, lethargy, vomiting, diarrhea, and anuria. Laboratory abnormalities included severe azotemia, hyperbilirubinemia, leukocytosis, and thrombocytopenia. Despite antimicrobial treatment and one session of prolonged intermittent renal replacement therapy, the dog died three days after admission. Whole blood, serum, and catheterized urine were collected before antimicrobial administration. Urine real-time PCR was positive for  Leptospira  DNA during hospitalization and supported the clinical diagnosis of leptospirosis. Subsequent analysis of the pretreatment blood specimen by laboratory-developed multiplex real-time PCR provided confirmatory evidence retrospectively. Separate nested PCR assays generated  hap1  and  rpoB  amplicons, yielding 814-nt and 942-nt consensus sequences, respectively (GenBank PZ980053 and PZ980054). Displayed highest-scoring BLASTn matches for both loci included Hardjo- and Lai-annotated  L. interrogans  records with 100% identity and full query coverage. The sequences were therefore most consistent with  L. interrogans , but did not establish the infecting serogroup or serovar. A single acute-phase microscopic agglutination test was reported negative at 1:100 against all seven antigens, including Hardjo; convalescent testing was unavailable. This report describes a fatal case of canine leptospirosis and the limitations of partial-gene sequence identity for serovar assignment.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175869/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43168456",
+      "title": "Rabies in a puppy illegally imported into Italy from Morocco, May 2026.",
+      "journal": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
+      "publication_date": "2026-Dec",
+      "abstract": "Despite being free of endemic canine rabies, the European Union remains at risk of reintroduction through pet movements. We report a rabies case detected in Italy in May 2026 in a puppy imported from Morocco in late 2025 without the required documentation. Viral sequencing revealed 100% identity with strains circulating in Morocco. Failure by both the owner and veterinary practitioners to recognise the associated risks highlights gaps in risk awareness and the need for a participatory approach beyond official controls.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168456/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -791,16 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Squamous cell carcinoma (SCC) is one of the most common malignant epithelial tumours in cats, typically arising in the oral cavity or at cutaneous sites, whereas involvement of the anal sac region is exceptionally rare, with only two cases previously reported. An 8-year-old neutered male Domestic Shorthair cat was referred for persistent tenesmus, constipation and anorexia. A perianal swelling had initially been interpreted as anal sacculitis on cytology, but incisional biopsies confirmed SCC, characterised histologically by only moderate atypia and a low mitotic count. Contrast-enhanced computed tomography revealed a non-circumferential mass centred on the left anal sac region with infiltration of the perirectal soft tissues causing partial rectal obstruction, together with regional lymphadenomegaly; nodal metastasis was confirmed cytologically. Surgery and radiation therapy were declined, and palliative treatment with toceranib phosphate and meloxicam was started. After approximately one month of clinically stable disease, one session of electrochemotherapy with intravenous bleomycin was performed. Clinical signs transiently improved, but rapid progression occurred shortly thereafter, with invasion of the pelvic urethra. The cat died 68 days after diagnosis. Despite reassuring histological features, the tumour showed aggressive local behaviour and early regional metastasis. Toceranib was associated with transient clinical improvement and electrochemotherapy produced only short-lived improvement, likely because the lesion's extent and depth precluded complete treatment of the tumour volume. This case documents aggressive behaviour in an SCC involving the anal sac region and supports considering SCC in cats with persistent perianal swelling, tenesmus or defecatory difficulty unresponsive to medical treatment.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42995349/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42988999",
-      "title": "Genomic analysis of extended-spectrum β-lactamase-producing Escherichia coli and Klebsiella pneumoniae isolated from a dog with a severe episode of self-trauma and urinary tract infection.",
-      "journal": "Veterinary research communications",
-      "publication_date": "2026-11",
-      "abstract": "Extended-spectrum β-lactamase (ESBL)-producing Enterobacterales are emerging pathogens of major importance in veterinary medicine. This study describes the clinical, microbiological, and genomic characteristics of ESBL-producing Escherichia coli and Klebsiella pneumoniae isolated from a dog with paraparesis and concurrent pyelonephritis, chronic cystitis, and a self-traumatized limb lesion. A 12-year-old mixed-breed female dog underwent repeated antimicrobial therapy during hospitalization. Urine obtained by cystocentesis and wound samples were cultured, and ESBL-producing strains were characterized by antimicrobial susceptibility testing and whole-genome sequence-based analysis. CTX-M-55-producing E. coli sequence type (ST) 457, phylogroup F, O11:H25, and fimH145, was recovered from urine and wound samples, while the wound sample also yielded a CTX-M-15- and SHV-2-producing K. pneumoniae ST39, KL149:OL2α.2. The two closely related E. coli strains differed by 96 single nucleotide polymorphisms, despite sharing the same ST, resistome, plasmid replicons, and virulence profile. ESBL-positive strains carried multiple virulence genes, with the E. coli strains classified as extraintestinal pathogenic E. coli strains. To the best of our knowledge, this is the first report of ESBL-producing K. pneumoniae ST39 in an animal in Brazil. The co-occurrence of ESBL-producing E. coli ST457 and K. pneumoniae ST39 in the same dog highlights the potential for companion animals to harbor clinically relevant multidrug-resistant lineages and reinforces the need for continuous antimicrobial resistance monitoring and antimicrobial stewardship in this sector.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42988999/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
