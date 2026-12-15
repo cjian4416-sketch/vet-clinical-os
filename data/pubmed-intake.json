@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-14T09:58:40.711176+00:00",
+  "updated_at": "2026-12-15T16:01:08.980501+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -15,12 +15,32 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "43182379",
+      "title": "Induction of megakaryocyte-like cells from canine adipose-derived mesenchymal stromal cells.",
+      "journal": "Regenerative therapy",
+      "publication_date": "2026-12",
+      "abstract": "Canine thrombocytopenia is a common hematological abnormality, and platelet transfusion is often required. However, platelet concentrates remain limited due to restricted donor availability and their inherently short storage duration. Adipose-derived mesenchymal stromal cells (AD-MSCs) are a minimally invasive cell source used to generate megakaryocytes and platelets in humans. This study aimed to establish whether AD-MSCs can serve as a source of canine megakaryocyte-like cells (cMK-LCs). Subcutaneous adipose tissue was collected from four clinically healthy female dogs. AD-MSCs were isolated, expanded to passage 2, and characterized by surface marker profiling. AD-MSCs exhibited spindle-shaped morphology, expressed MSC-associated markers (CD29, CD44, CD90 > 98%), showed moderate CD45 (62.7%) and low CD34 (1.5%) expression, and retained trilineage differentiation potential. For megakaryocyte induction, AD-MSCs were cultured for 14 days by megakaryocyte lineage induction (MKLI) medium. cMK-LCs were evaluated by morphology, scanning and transmission electron microscopy, qRT-PCR for CD42b, VWF, and CD61, and immunofluorescence for CD34, CD45, CD42b, VWF, and CD61. After induction, approximately 1% of the cells exhibited a megakaryocyte-like phenotype, becoming floating, large, and spherical. Electron microscopy showed surface protrusions and irregular nuclei consistent with megakaryocyte-like morphology, but platelet production and function were not confirmed. Induced cells showed increased gene expression versus AD-MSCs (CD42b 4.6-fold, VWF 6.8-fold, CD61 1.5-fold). Immunofluorescence confirmed expression of CD34 (31.6%), CD45 (8.1%), CD42b (17.5%), VWF (21.3%), and CD61 (26.9%) in day-14 cMK-LCs. Our preliminary investigation demonstrated the feasibility of inducing cMK-LCs from canine AD-MSCs  in vitro  and provided a foundation for  ex vivo  platelet production.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182379/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "43134984",
       "title": "Severe pyloric gastric ulcers and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen in two dogs from the same household.",
       "journal": "Veterinary and animal science",
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43187983",
+      "title": "Acute Cervical Vertebral Subperiosteal Hematoma in a Cocker Spaniel.",
+      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+      "publication_date": "2027-Jan",
+      "abstract": "A 7-year-old, male-entire, Cocker Spaniel dog presented with acute-onset tetraparesis. No prior history of trauma or coagulopathy was present. On MRI, the spinal cord was compressed from the dorsal aspect at the level of C1 by a large mass, confirmed surgically to be a subperiosteal hematoma. Removal of the mass resulted in decompression of the cord and a full neurological recovery after 66 days. To the authors' knowledge, this is the first reported and successfully treated case of a subperiosteal hematoma in this region of the spine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187983/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -781,26 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Nematodes represent an important etiological factor in verminous bronchopneumonia in domestic cats. Traditionally, Aelurostrongylus abstrusus and Capillaria aerophila were considered the principal parasitic species colonizing feline respiratory tract. However, in recent years, the clinical relevance of Troglostrongylus brevior has been increasingly recognized. This report describes a feline case characterized by chronic cough and persistent rhinitis lasting for four months. Thoracic radiography and ultrasonography revealed pulmonary alterations consistent with pneumonia. Routine hematological and copromicroscopic examinations yielded no significant findings. Definitive diagnosis was achieved through bronchoalveolar lavage (BAL) sampling followed by duplex polymerase chain reaction (PCR), which confirmed parasitic pneumonia attributable to T. brevior. Therapeutic management consisted of a topical spot-on formulation containing imidacloprid 40 mg and moxidectin 4 mg, administered on days 1 and 28. Clinical reassessment was performed on days 28, 56, 84, 112, and 140 post-treatment initiation. By day 140, all clinical signs had resolved completely. Follow-up thoracic radiographs and lung ultrasonography demonstrated no pathological changes. To the authors' knowledge, this is the first case report describing confirmed feline troglostrongylosis in Lithuania. Future studies should further investigate the epidemiological significance of cats in T. brevior infection, including the prevalence and distribution of the parasite within feline populations.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43017998/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43001339",
-      "title": "Laparoscopic-assisted treatment of giant urachal cyst in a female Dachshund.",
-      "journal": "Veterinary surgery : VS",
-      "publication_date": "2026-11",
-      "abstract": "To describe the clinical features and successful surgical management of a giant, symptomatic urachal cyst (UC) in a dog using a laparoscopic-assisted approach without partial cystectomy. Case report. A 10-year-old, 4.6 kg, spayed female Dachshund. The dog presented with urinary incontinence, pollakiuria, and abdominal distension. Computed tomography (CT) and cystography identified a 13-cm cystic lesion at the bladder apex without luminal communication. A laparoscopic exploration was initially attempted either for cyst resection, or for decortication combined with omentalization. Following percutaneous aspiration of the cyst, the lesion was dissected from the surrounding omental adhesion. Due to the inability to identify the course of both ureters and the indistinct anatomical margins between the cyst and the bladder, the procedure was converted to a mini-laparotomy. The cystic wall was readily separated from the bladder apex by blunt dissection and completely excised after circumferential incision at the external junction between the cyst and the bladder using a vessel sealing device. Following omentalization of the cyst resection site, the bladder was returned to its anatomical position within the peritoneal cavity. Postoperative recovery was uneventful. Transient apical bulging and discomfort during bladder distension were observed on postoperative cystography, attributed to a localized compliance mismatch between the denuded bladder wall and the stiffer, thermally coagulated region. Bladder capacity normalized by day 21 with a normal bladder silhouette. Histopathology confirmed a subserosal UC with no evidence of malignancy. The patient remained clinically well, and no recurrence was noted during a 20-month follow-up. Laparoscopic-assisted resection was an effective, minimally invasive treatment for the giant UC in this dog. Consistent with current human medical guidelines, simple marginal excision without partial cystectomy proved feasible and sufficient for a UC lacking luminal communication, regardless of lesion size.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43001339/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42995349",
-      "title": "Squamous cell carcinoma involving the anal sac region in a cat: clinical course and multimodal management with toceranib and electrochemotherapy.",
-      "journal": "Veterinary research communications",
-      "publication_date": "2026-11",
-      "abstract": "Squamous cell carcinoma (SCC) is one of the most common malignant epithelial tumours in cats, typically arising in the oral cavity or at cutaneous sites, whereas involvement of the anal sac region is exceptionally rare, with only two cases previously reported. An 8-year-old neutered male Domestic Shorthair cat was referred for persistent tenesmus, constipation and anorexia. A perianal swelling had initially been interpreted as anal sacculitis on cytology, but incisional biopsies confirmed SCC, characterised histologically by only moderate atypia and a low mitotic count. Contrast-enhanced computed tomography revealed a non-circumferential mass centred on the left anal sac region with infiltration of the perirectal soft tissues causing partial rectal obstruction, together with regional lymphadenomegaly; nodal metastasis was confirmed cytologically. Surgery and radiation therapy were declined, and palliative treatment with toceranib phosphate and meloxicam was started. After approximately one month of clinically stable disease, one session of electrochemotherapy with intravenous bleomycin was performed. Clinical signs transiently improved, but rapid progression occurred shortly thereafter, with invasion of the pelvic urethra. The cat died 68 days after diagnosis. Despite reassuring histological features, the tumour showed aggressive local behaviour and early regional metastasis. Toceranib was associated with transient clinical improvement and electrochemotherapy produced only short-lived improvement, likely because the lesion's extent and depth precluded complete treatment of the tumour volume. This case documents aggressive behaviour in an SCC involving the anal sac region and supports considering SCC in cats with persistent perianal swelling, tenesmus or defecatory difficulty unresponsive to medical treatment.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42995349/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
