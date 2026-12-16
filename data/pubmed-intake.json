@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-15T16:01:08.980501+00:00",
+  "updated_at": "2026-12-16T09:49:59.406843+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -31,6 +31,16 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43191310",
+      "title": "Case Report: d-Penicillamine-Induced Nephrotic Syndrome in a Dog.",
+      "journal": "Veterinary medicine and science",
+      "publication_date": "2027-Jan",
+      "abstract": "A 7-year-old female-spayed Doberman Pinscher dog was evaluated for abdominal distention and an acute onset of polyuria and polydipsia. The dog had received d-penicillamine (DPA) for 8 weeks to treat an elevated hepatic copper concentration. Laboratory testing revealed proteinuria, hypoalbuminemia, hypercholesterolemia and a pure transudate peritoneal effusion, consistent with nephrotic syndrome. d-Penicillamine was discontinued, and laboratory abnormalities resolved within 2 months, supporting a diagnosis of penicillamine-induced glomerular injury. Penicillamine-induced nephropathy has been described in humans, but this is the first detailed case report in a dog. Biochemistry panels and urinalyses should be performed in dogs receiving DPA to screen for drug-induced nephropathy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191310/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -791,16 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "A 7-year-old castrated male Golden Retriever weighing 41 kg was presented with progressive ambulatory paraparesis and bilateral pelvic limb proprioceptive ataxia (modified Frankel grade 2). Computed tomography and magnetic resonance imaging confirmed a right-ventrolateral T13-L1 intervertebral disc extrusion reducing the cross-sectional area of the spinal cord by approximately 30% at the site of maximal compression. Spinal cord decompression was performed through a unilateral biportal endoscopic interlaminar approach, with the skin entry points of both portals positioned along the medial pedicle line. The interlaminar window was enlarged by partial laminotomy and partial medial facetectomy while preserving the pedicle and the majority of the articular processes joint. The wide dorsal endoscopic view provided direct visualization of an adherent, encapsulated disc fragment and an adjacent congested internal vertebral venous sinus facilitating their management. The dog recovered uneventfully from anesthesia. Mild residual left pelvic limb monoparesis was present at discharge and, at the final evaluation on postoperative day 109 (modified Frankel grade 2), at which time the paw placement response was normal in the right pelvic limb and intermittently mildly delayed in the left pelvic limb. No recurrence of clinical signs was reported by the owner on postoperative day 121. To the authors' knowledge, this is the first clinical report of an interlaminar unilateral biportal endoscopic approach for canine thoracolumbar intervertebral disc extrusion, broadening the minimally invasive options for this condition.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43094654/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43017998",
-      "title": "Feline parasitic pneumonia caused by Troglostrongylus brevior: a case report.",
-      "journal": "Revista brasileira de parasitologia veterinaria = Brazilian journal of veterinary parasitology : Orgao Oficial do Colegio Brasileiro de Parasitologia Veterinaria",
-      "publication_date": "2026-11",
-      "abstract": "Nematodes represent an important etiological factor in verminous bronchopneumonia in domestic cats. Traditionally, Aelurostrongylus abstrusus and Capillaria aerophila were considered the principal parasitic species colonizing feline respiratory tract. However, in recent years, the clinical relevance of Troglostrongylus brevior has been increasingly recognized. This report describes a feline case characterized by chronic cough and persistent rhinitis lasting for four months. Thoracic radiography and ultrasonography revealed pulmonary alterations consistent with pneumonia. Routine hematological and copromicroscopic examinations yielded no significant findings. Definitive diagnosis was achieved through bronchoalveolar lavage (BAL) sampling followed by duplex polymerase chain reaction (PCR), which confirmed parasitic pneumonia attributable to T. brevior. Therapeutic management consisted of a topical spot-on formulation containing imidacloprid 40 mg and moxidectin 4 mg, administered on days 1 and 28. Clinical reassessment was performed on days 28, 56, 84, 112, and 140 post-treatment initiation. By day 140, all clinical signs had resolved completely. Follow-up thoracic radiographs and lung ultrasonography demonstrated no pathological changes. To the authors' knowledge, this is the first case report describing confirmed feline troglostrongylosis in Lithuania. Future studies should further investigate the epidemiological significance of cats in T. brevior infection, including the prevalence and distribution of the parasite within feline populations.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43017998/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
