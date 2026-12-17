@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-16T09:49:59.406843+00:00",
+  "updated_at": "2026-12-17T02:22:33.381830+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -135,6 +135,16 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "43194566",
+      "title": "Clinical, Histopathological and Phenotypic Characterisation of Cutaneous Non-Epitheliotropic T-Cell Lymphoma Associated With Widespread Metastasis in a Cat.",
+      "journal": "Veterinary dermatology",
+      "publication_date": "2026-12",
+      "abstract": "A 9-year-old male neutered domestic shorthair cat was evaluated for alopecic and erythematous plaque-to-nodular cutaneous lesions and peripheral lymphadenopathy. Histopathological results and phenotyping showed cutaneous non-epitheliotropic CD5 + CD8 +  T-cell lymphoma, with blood, lymph nodes, liver and caecum dissemination, with concurrent demodicosis. These findings expand the disease's clinico-pathological spectrum with a novel phenotypic profile.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194566/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "43172320",
       "title": "Feline renal fusion (horseshoe kidney) with ureteral obstruction: CT and intraoperative findings.",
       "journal": "The Journal of small animal practice",
@@ -201,6 +211,36 @@
       "publication_date": "2026-12",
       "abstract": "Pythiosis is an infectious disease rarely reported in cats, and not to date described affecting the colon. Here is described one case of ulcerative colitis associated with Pythium insidiosum in a cat in Northeastern Brazil. An eight-year-old male, mongrel, semi-feral cat was submitted to ophthalmic surgery and died. Macroscopically, the colon had a slightly thickened and edematous wall, multifocal to coalescent ulcers delimited by a blackish-red halo at the mucosa and blood-streaked feces, evidently in the proximal region and affecting 2/3 of the segment. Microscopically, acute severe ulcerative colitis extending into the muscularis associated with vasculitis, fibrinoid necrosis, and hyphae positively immunostained with anti-P. insidiosum antibody was observed. Due to the absence of clinically evident gastrointestinal signs prior to death, the ulcerative colitis associated with P. insidiosum observed in this case was considered an incidental finding.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120132/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43195030",
+      "title": "Case Report: SARS-CoV-2 omicron infection and severe cardiac comorbidity in a  Trypanosoma cruzi -infected domestic cat and subsequent viral detection in a veterinary technician.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "Companion animals are susceptible to SARS-CoV-2, but natural infections with late-Omicron lineages remain uncommon despite ongoing surveillance, and little is known about their health impact. We report a case of a domestic cat with pre-existing cardiac disease and persistently elevated cardiac troponin I that developed a relapse of respiratory distress during an episode of SARS-CoV-2 infection, resulting in owner-elected euthanasia. Virological analysis demonstrated the cat shed infectious virus. Postmortem analysis revealed fibrotic endomyocardial lesions in the ventricle and atria and secondary pulmonary edema along with interstitial pneumonia compatible with SARS-CoV-2-associated pneumonia. However, concurrent conditions precluded attribution of the cat's clinical deterioration to SARS-CoV-2. Because a veterinary technician who handled the cat during the infectious period later tested positive for SARS-CoV-2, we evaluated the possibility of cat-to-human transmission. Genomic analysis recovered the two viruses as each other's closest relatives within the Texas KP.3.1.1 Omicron clade. Their consensus genomes differed at only three positions and shared four substitutions relative to ancestral KP.3.1.1, compatible with, but not conclusive for direct transmission. Additionally, the cat had evidence of low-level  Trypanosoma cruzi  infection, agent of Chagas disease, supported by serology, antemortem blood deep-sampling PCR and postmortem cardiac tissue deep-sampling PCR. We report infectious KP.3.1.1 shedding by a cat alongside a temporally and genomically compatible infection in an exposed veterinary technician. Although directionality of transmission could not be resolved, we demonstrate the value of rapid, paired human-animal sampling, virus isolation and genomic analysis for identifying potential bidirectional transmission events at the human-companion animal interface.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195030/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43194903",
+      "title": "Case Report: Calcite rhinolithiasis in a Chihuahua with chronic nasal discharge.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "A 13-year-old spayed female Chihuahua was presented with right-sided nasal discharge, nasal pain, blepharospasm and recurrent epistaxis. The dog had a history of chronic rhinitis and reverse sneezing. Computed tomography (CT) revealed two mineral-attenuating structures within the right nasal cavity and one mineral-attenuating structure within the left nasal cavity. Rhinoscopic examination identified firm mineralized lesions in the right nasal cavity with surrounding mucosal edema. The right-sided lesions were successfully removed using a combination of antegrade extraction through the nasal cavity and retrograde manipulation toward the oral cavity, whereas the mineralized structure suspected in the left nasal cavity was not identified during rhinoscopy. Compositional analysis of one of the removed mineralized specimens revealed 100% calcite, consistent with calcium carbonate, supporting a diagnosis of right-sided rhinolithiasis. After endoscopic removal, the right-sided nasal pain response, mucopurulent nasal discharge, blepharospasm and epistaxis resolved, although mild clinical signs associated with pre-existing chronic rhinitis persisted. At the 2-month follow-up, CT showed no recurrence of the removed right-sided mineralized lesions. At 7 months, no recurrence of the previous right-sided nasal signs was reported, although mild signs of pre-existing chronic rhinitis persisted. Histopathological examination of the nasal mucosa at the previous rhinolith site revealed chronic-active inflammatory rhinitis without evidence of neoplasia or fungal infection. This case highlights the importance of considering rhinolithiasis in dogs with chronic unilateral nasal signs and intranasal mineralized lesions, and demonstrates the usefulness of further examination including CT, rhinoscopy, compositional analysis, follow-up CT, and histopathological evaluation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194903/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43194857",
+      "title": "Case Report: Pelvic wall closure: a new flap technique in three cases.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "One dog and one cat underwent external partial hemipelvectomy to remove, respectively, a pelvic and a hindlimb tumor, achieving clean margins. A hit-by-car cat with a comminuted femur fracture and a prepubic hernia underwent limb amputation. All three cases presented a large pelvic defect afterward, which was closed with an intact or pathology-free rectus femoris muscle flap. All cases were discharged after a few days in good general condition and progressively improved gait and walking coordination. Reconstructing the gap created after an external hemipelvectomy or a traumatic prepubic herniation can be challenging. Different techniques have been described using the available/preserved hindlimb muscles. Here, we present a new closure method using the entire rectus femoris muscle from its origin to its end with the patellar tendon on the tibial crest, which proved to be a valuable anchorage point for strong reconstruction of the pelvic or prepubic defect.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194857/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -761,46 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Four dogs with mitral regurgitation (MR) secondary to myxomatous mitral valve disease (MMVD) were referred for mitral valve plasty (MVP). Electrocardiography revealed the absence of P waves and irregular RR intervals in all dogs, confirming atrial fibrillation (AF). Echocardiography showed mitral valve prolapse with regurgitation and enlargement of the left atrium (LA) and left ventricle. All dogs underwent MVP under cardiopulmonary bypass (CPB) with chordal reconstruction and annuloplasty, combined with left atrial appendage (LAA) excision as an adjunctive procedure to address potential LAA blood stasis, thrombus formation, and arrhythmogenic substrate. Postoperatively, episodes of AF or other supraventricular tachyarrhythmias occurred in all dogs; however, sinus rhythm (SR) was restored in all dogs and was documented on follow-up surface electrocardiograms (ECGs) more than 1 year after surgery, although AF later recurred in one dog. LA size decreased after surgery, although LA enlargement persisted at 3 months. These cases illustrate the postoperative rhythm changes following MVP with concomitant LAA excision and highlight the importance of longitudinal rhythm assessment. Larger comparative studies with systematic rhythm monitoring are needed to evaluate postoperative rhythm outcomes and the contributions of the individual procedures. Moreover, because all four dogs weighed less than 10 kg, these findings cannot be generalized to medium- and large-sized dogs.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104920/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43031276",
-      "title": "Markedly enlarged orbital lipoma in a dog.",
-      "journal": "The Journal of small animal practice",
-      "publication_date": "2026-11",
-      "abstract": "PubMed 未提供摘要。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43031276/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43025691",
-      "title": "A rare case of disseminated mucocutaneous candidiasis in a dog.",
-      "journal": "Topics in companion animal medicine",
-      "publication_date": "2026-11",
-      "abstract": "A 6-year-old, neutered, male, mongrel dog was referred to the oncology team with numerous ulcerated nodules distributed throughout the skin and mucocutaneous regions. With the initial suspicion of a recurrent canine transmissible venereal tumor, fine-needle aspiration cytology was performed on a 5 × 4 cm ulcerated nodule in the ventral abdomen; however, the findings were similar to reactive cutaneous histiocytosis. The dog was then referred for biopsy and histopathological examination, which confirmed chronic pyogranulomatous dermatitis with intralesional fungal structures. Culture enabled a conclusive diagnosis of a rare case of disseminated mucocutaneous candidiasis (DMC). Treatment with itraconazole was administered, with complete clinical remission achieved within two months, demonstrating the importance of appropriate diagnosis and therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025691/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43020466",
-      "title": "Electrochemotherapy for urinary bladder botryoid rhabdomyosarcoma in a dog: case report.",
-      "journal": "Topics in companion animal medicine",
-      "publication_date": "2026-11",
-      "abstract": "Urinary bladder rhabdomyosarcoma (RMS) is a rare malignant neoplasm in dogs, most commonly affecting young animals and frequently arising from the trigone region, where complete surgical removal is challenging. Reported median survival time for dogs with vesical RMS is 45 days, ranging from 20 to 120 days. This report describes the diagnosis and multimodal treatment of a six-month-old intact female Golden Retriever diagnosed with vesical botryoid rhabdomyosarcoma. The patient presented with urinary incontinence, dysuria, and hematuria and was initially treated for suspected cystitis without clinical improvement. Ultrasonography identified a bladder mass located in the trigone region, and exploratory cystotomy with surgical debulking was performed. Intraoperative electrochemotherapy with bleomycin was administered, followed by six sessions of systemic doxorubicin chemotherapy. Complete remission was achieved, but recurrence was noted after 183 days, and the patient presented a survival time of 277 days, exceeding previously reported outcomes for this neoplasm. Although disease progression ultimately occurred, this case suggests that incorporating electrochemotherapy into a multimodal protocol may improve locoregional control in infiltrative vesical rhabdomyosarcoma and potentially prolong survival in dogs affected by this malignancy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43020466/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43094654",
-      "title": "Case Report: Interlaminar approach for unilateral biportal endoscopy of a thoracolumbar intervertebral disc extrusion in a dog.",
-      "journal": "Frontiers in veterinary science",
-      "publication_date": "2026-11",
-      "abstract": "A 7-year-old castrated male Golden Retriever weighing 41 kg was presented with progressive ambulatory paraparesis and bilateral pelvic limb proprioceptive ataxia (modified Frankel grade 2). Computed tomography and magnetic resonance imaging confirmed a right-ventrolateral T13-L1 intervertebral disc extrusion reducing the cross-sectional area of the spinal cord by approximately 30% at the site of maximal compression. Spinal cord decompression was performed through a unilateral biportal endoscopic interlaminar approach, with the skin entry points of both portals positioned along the medial pedicle line. The interlaminar window was enlarged by partial laminotomy and partial medial facetectomy while preserving the pedicle and the majority of the articular processes joint. The wide dorsal endoscopic view provided direct visualization of an adherent, encapsulated disc fragment and an adjacent congested internal vertebral venous sinus facilitating their management. The dog recovered uneventfully from anesthesia. Mild residual left pelvic limb monoparesis was present at discharge and, at the final evaluation on postoperative day 109 (modified Frankel grade 2), at which time the paw placement response was normal in the right pelvic limb and intermittently mildly delayed in the left pelvic limb. No recurrence of clinical signs was reported by the owner on postoperative day 121. To the authors' knowledge, this is the first clinical report of an interlaminar unilateral biportal endoscopic approach for canine thoracolumbar intervertebral disc extrusion, broadening the minimally invasive options for this condition.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094654/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
