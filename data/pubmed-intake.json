@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-17T02:22:33.381830+00:00",
+  "updated_at": "2026-12-18T01:29:15.954861+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -131,6 +131,16 @@
       "publication_date": "2026-07",
       "abstract": "Two male, neutered, Domestic Shorthair cats, aged 5 and 8 years, were presented to the University of Florida for evaluation and correction of rectal perforations that occurred during faecal sample collection with faecal loops at their primary care hospitals. One cat presented with a fever, neutropenia, and lymphocytosis, while the other had a fever, thrombocytopenia, hyperglycaemia, and was approximately 5% dehydrated. In both cases, radiography identified a heterogeneous soft tissue and gas opacity adjacent to the rectum, and CT scans identified a defect in the rectal wall with associated pocketing, subcutaneous faecal material, and subcutaneous emphysema. The rectal defects were repaired surgically in both cats using a lateral perineal approach. Both surgical sites were treated with open wound management and left to heal by second intention. Iatrogenic rectal perforation. There are risks associated with the use of instruments, such as faecal loops or thermometers, in the rectum. Associated trauma can lead to potentially life-threatening complications. Early detection of rectal perforation is vital to reduce further complications and improve clinical outcomes.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42442925/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42112677",
+      "title": "Masseter and Pterygoid Muscle Hypertrophy in a Cat.",
+      "journal": "Journal of veterinary dentistry",
+      "publication_date": "2026-05",
+      "abstract": "A 6-year-old neutered male feline patient was presented with left sided facial swelling. A diagnosis of benign hypertrophy of the masseter and pterygoid muscles was made based on clinical, imaging, and histopathologic findings. Benign hypertrophy of masticatory muscles is an uncommon condition described in the human literature. Masseter muscle hypertrophy has been diagnosed rarely in humans with few references reporting concurrent hypertrophy of the medial and lateral pterygoid muscles. The primary inciting cause of this condition is unknown. Treatment in humans is primarily sought for cosmetic reasons with multiple treatment modalities being described including medical and surgical management. This article describes the first reported case of benign masseter and pterygoid muscle hypertrophy in the veterinary literature.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42112677/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -791,16 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "The cause of exercise-associated collapse is rarely established when episodes are transient and occur in the field. A 4.5-year-old intact female Siberian Husky with a body condition score of 3/9 collapsed while competing in a 246 km multi-stage sled-dog race at about 1500 m altitude. On day 2, after 14 min of running and at the start of the first uphill section, she fell into lateral recumbency, became apnoeic and unresponsive, and recovered within seconds after chest compressions by the musher. Investigations comprised clinical examination, blood analyses at 30 min and 72 h, dietary analysis, training records and race tracking data. The examination 10 min later was unremarkable. Hyperglycaemia, increased cortisol and muscle and liver enzyme activities, and a mildly decreased haematocrit were consistent with an acute exercise and stress response. Calculated energy intake (1633 kcal/day) was below estimated racing requirements (2116-2539 kcal/day), and she had trained almost exclusively on flat terrain near sea level. No definitive cause could be identified. Several contributing factors were considered, including body condition, nutritional status, training specificity, altitude exposure, and race demands. A transient mismatch between oxygen delivery and metabolic demand remains one possible explanation; however, this hypothesis could not be confirmed, and a transient cardiac arrhythmia could not be excluded. Unexplained collapse in canine endurance athletes warrants withdrawal from competition and a structured cardiovascular, metabolic, nutritional, and training evaluation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43087578/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43104920",
-      "title": "Restoration of sinus rhythm after mitral valve plasty with concomitant left atrial appendage excision in four small-breed dogs with myxomatous mitral valve disease and atrial fibrillation: a case series.",
-      "journal": "Frontiers in veterinary science",
-      "publication_date": "2026-11",
-      "abstract": "Four dogs with mitral regurgitation (MR) secondary to myxomatous mitral valve disease (MMVD) were referred for mitral valve plasty (MVP). Electrocardiography revealed the absence of P waves and irregular RR intervals in all dogs, confirming atrial fibrillation (AF). Echocardiography showed mitral valve prolapse with regurgitation and enlargement of the left atrium (LA) and left ventricle. All dogs underwent MVP under cardiopulmonary bypass (CPB) with chordal reconstruction and annuloplasty, combined with left atrial appendage (LAA) excision as an adjunctive procedure to address potential LAA blood stasis, thrombus formation, and arrhythmogenic substrate. Postoperatively, episodes of AF or other supraventricular tachyarrhythmias occurred in all dogs; however, sinus rhythm (SR) was restored in all dogs and was documented on follow-up surface electrocardiograms (ECGs) more than 1 year after surgery, although AF later recurred in one dog. LA size decreased after surgery, although LA enlargement persisted at 3 months. These cases illustrate the postoperative rhythm changes following MVP with concomitant LAA excision and highlight the importance of longitudinal rhythm assessment. Larger comparative studies with systematic rhythm monitoring are needed to evaluate postoperative rhythm outcomes and the contributions of the individual procedures. Moreover, because all four dogs weighed less than 10 kg, these findings cannot be generalized to medium- and large-sized dogs.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104920/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
