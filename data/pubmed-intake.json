@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-18T01:29:15.954861+00:00",
+  "updated_at": "2026-12-19T01:16:26.497913+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -31,6 +31,16 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43210353",
+      "title": "Computed Tomographic Finding of Concurrent Ectopic Horseshoe Kidney, Duplicated Caudal Vena Cava, and Caudal Regression Syndrome in a Dog.",
+      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+      "publication_date": "2027-Jan",
+      "abstract": "A 9-year-old female crossbreed dog was referred for evaluation of uterine enlargement and a suspected renal anomaly detected at a previous veterinary hospital. Diagnostic imaging revealed concurrent congenital abnormalities involving the urinary, vascular, and vertebral systems. Ultrasonography demonstrated an ectopic horseshoe kidney. Computed tomography (CT) confirmed fusion of the kidneys' caudal poles and duplication of the caudal vena cava. Additionally, agenesis of the caudal lumbar/sacral vertebrae with lumbopelvic fusion was identified, consistent with caudal regression syndrome. These findings demonstrate the value of CT in characterizing rare concurrent congenital malformations in dogs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210353/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -125,6 +135,16 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "42934880",
+      "title": "Presumed myofibroblastic hepatic sarcoma associated with a retained surgical swab in a 3.5-year-old dog.",
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "publication_date": "2026-10",
+      "abstract": "A 3.5-y-old spayed female Labrador Retriever was presented with inappetence, weakness, vomiting, and a tense abdomen. Via abdominal ultrasonography, radiography, and diagnostic laparotomy, we identified a hepatic mass. Thereafter, we performed a lobectomy and sent the resected specimen for histologic examination. The dog was euthanized given the lack of clinical improvement and the formation of an intrathoracic soft-tissue mass identified with radiography. Histologically, the thoracic mass was an infiltrative, highly cellular mesenchymal neoplasm. Its spindle cells were arranged in interwoven fascicles and bundles with marked anisocytosis, anisokaryosis, and nuclear atypia, and a high mitotic count. The tumor tissue surrounded large necrotic areas with numerous cotton fibers originating from a retained surgical swab, which had elicited a marked granulomatous inflammatory response. The neoplastic cells uniformly expressed strong cytoplasmic vimentin immunolabeling. Approximately 50% of the neoplastic cells had strong cytoplasmic \"tram-track\" α-SMA and moderate cytoplasmic calponin immunolabeling. Tumor cells did not have desmin, S100, CD31, factor VIII-related antigen (von Willebrand factor), HepPar1, or IBA1 immunolabeling. The microscopic and immunohistochemical features were consistent with a soft-tissue sarcoma, most likely a myofibroblastic sarcoma. Hepatic myofibroblastic sarcoma related to retained surgical swab has not been reported previously in dogs, to our knowledge, nor has the use of HepPar1 immunohistochemistry to investigate the possible hepatocellular origin of the tumor.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42934880/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "42442925",
       "title": "Iatrogenic rectal perforation in two cats secondary to use of a faecal loop.",
       "journal": "New Zealand veterinary journal",
@@ -151,6 +171,36 @@
       "publication_date": "2026-12",
       "abstract": "A 9-year-old male neutered domestic shorthair cat was evaluated for alopecic and erythematous plaque-to-nodular cutaneous lesions and peripheral lymphadenopathy. Histopathological results and phenotyping showed cutaneous non-epitheliotropic CD5 + CD8 +  T-cell lymphoma, with blood, lymph nodes, liver and caecum dissemination, with concurrent demodicosis. These findings expand the disease's clinico-pathological spectrum with a novel phenotypic profile.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194566/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43187877",
+      "title": "Intravenous lidocaine-ketamine infusions associated with long-term remission of refractory neuropathic orofacial pain in a cat: a case report.",
+      "journal": "Veterinary research communications",
+      "publication_date": "2026-12",
+      "abstract": "Chronic neuropathic orofacial pain is a challenging condition in cats, and therapeutic options remain limited, particularly in cases refractory to treatment. This report describes the long-term clinical management of a 14-year-old spayed female domestic shorthair cat presenting with persistent orofacial pain following multiple dental extractions and revision oral surgery. Despite complete healing of the oral tissues and approximately three months of gabapentin therapy, the patient continued to exhibit behaviors consistent with neuropathic orofacial pain, including repetitive licking movements, pawing at the mouth, hyporexia, and selective feeding. Oral radiographs and neurological examination failed to identify significant abnormalities that could explain the clinical presentation. Based on the clinical findings and exclusion of major differential diagnoses, a chronic trigeminal neuropathic pain condition was suspected, with feline orofacial pain syndrome remaining one of the principal differential diagnoses. The patient was treated with three intravenous lidocaine-ketamine infusions administered at 72-hour intervals. Improvement was observed after the first infusion, including increased voluntary food intake and reduction of abnormal oral behaviors. Complete resolution of clinical signs and return to normal feeding behavior occurred after the second infusion and were maintained following the third infusion. Apart from mild transient sedation following one administration, no clinically relevant adverse effects were observed. Notably, the patient remained free of clinical signs for approximately two years after treatment. Two years after the initial series of three intravenous infusions, during which the cat remained free of orofacial pain, a recurrence of clinical signs was observed. Administration of two additional lidocaine and ketamine infusions, followed by oral liquid gabapentin, again resulted in marked clinical improvement. Although a causal relationship cannot be established from a single case, the close temporal association between treatment and resolution of clinical signs suggests that intravenous lidocaine and ketamine infusions may represent a promising adjunctive therapeutic approach for cats with refractory neuropathic orofacial pain. Prospective controlled studies are warranted to evaluate the efficacy, safety, and optimal treatment protocols for this therapeutic strategy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187877/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43187826",
+      "title": "Clinical application of a ventral approach for zygomatic sialoadenectomy in a dog with mucoepidermoid carcinoma.",
+      "journal": "Veterinary research communications",
+      "publication_date": "2026-12",
+      "abstract": "Salivary gland neoplasms are rare in dogs, accounting for less than 1% of all neoplasms in this species. Among them, mucoepidermoid carcinoma (MEC) is an infrequent epithelial neoplasm. This report describes a case of MEC in the zygomatic gland (ZG) of a 10-year-old Maltese dog presenting with right-sided facial swelling and an incisional biopsy consistent with mucoepidermoid carcinoma. Surgical excision of the gland was performed using a ventral approach to the zygomatic arch, an alternative to zygomatic arch ostectomy. This approach allowed gross removal of the gland without zygomatic arch ostectomy, with adequate visualization of the surgical field. The postoperative course was uneventful, and the patient exhibited no neurological sequelae. Histopathological analysis confirmed the diagnosis of MEC, with compromised surgical margins and no evidence of metastasis in the regional lymph nodes. Toceranib phosphate was used as adjuvant therapy. During 780 days of follow-up, no clinically apparent local recurrence or evidence of metastasis was detected. In this dog, the ventral approach allowed gross gland removal without zygomatic arch ostectomy and was followed by an uncomplicated postoperative recovery. However, compromised histopathological margins and concurrent adjuvant toceranib therapy limit interpretation of the oncological outcome. To the authors' knowledge, this is the first report describing the clinical application of the previously described ventral approach for zygomatic sialoadenectomy in a dog with MEC.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187826/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43187823",
+      "title": "Pyogranulomatous pneumonia caused by Nocardia sp. in a dog with canine distemper: a case report.",
+      "journal": "Veterinary research communications",
+      "publication_date": "2026-12",
+      "abstract": "Nocardia spp. are environmental opportunistic pathogens and can affect domestic animals depending on the infectious dose, bacterial species, and host immune status; infection frequently results in pyogranulomatous inflammation. A pyogranulomatous pneumonia caused by Nocardia sp. was reported in a 6-month-old dog coinfected with canine distemper virus. The animal had alopecia, apathy, anorexia, lateral recumbency, and severe respiratory distress. Hematological analysis revealed normochromic anemia, toxic neutrophils, and intraleukocytic Lentz inclusion bodies. Lung histopathology confirmed severe pyogranulomatous pneumonia, and Gram staining revealed Gram-positive rods within histiocytes. White, powdery, catalase-positive colonies were isolated from pulmonary pyogranuloma samples and microscopically identified as branching, Gram-positive, partially acid-fast rods. Genus identification was performed by hsp65 gene sequencing. This case highlights the need for molecular tools for accurate diagnosis given the morphological similarities between Nocardia spp. and other actinomycetes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187823/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -205,6 +255,16 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "43207726",
+      "title": "Case Report: Schiff-Sherrington-like posture in a dog with central cord syndrome and multifocal intervertebral disc disease.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "The Schiff-Sherrington posture is classically associated with an acute, severe thoracolumbar (T3-L3) spinal cord lesion and is characterized by thoracic-limb extensor hypertonia despite preserved thoracic-limb postural reactions. In contrast, central cord syndrome (CCS) is characterized by paresis that is more severe in the thoracic limbs than in the pelvic limbs, or that involves only the thoracic limbs. This report describes a dog with multifocal intervertebral disc disease (IVDD) presenting with greater motor impairment of the thoracic limbs than of the pelvic limbs, consistent with CCS, together with marked thoracic-limb extensor hypertonia resembling a Schiff-Sherrington posture. A 10-year-old spayed female Miniature Pinscher presented with acute non-ambulatory tetraparesis following a fall. Neurological examination revealed marked thoracic-limb extensor hypertonia, and manual flexion of the thoracic limbs resulted in an immediate, forceful return to rigid extension. Despite the overall non-ambulatory tetraparetic status, no effective voluntary motor activity was observed in the thoracic limbs, whereas greater motor function was retained in the pelvic limbs. Paw placement was absent in both thoracic limbs and reduced to absent in the pelvic limbs, and a hopping response remained elicitable in the right pelvic limb. Segmental spinal reflexes were preserved. These findings indicated more severe paresis in the thoracic limbs than in the pelvic limbs, consistent with CCS. Magnetic resonance imaging identified multifocal cervical and thoracolumbar intervertebral disc extrusions and protrusions, with only mild cervical spinal cord compression despite the severity of the neurological deficits. The dog was managed conservatively and regained independent ambulation by day 9. This case highlights a potential diagnostic challenge in multifocal spinal disease, in which marked thoracic-limb extensor hypertonia resembling a Schiff-Sherrington posture may coexist with thoracic-limb-predominant paresis indicating cervical spinal cord involvement. Careful assessment of motor function, segmental spinal reflexes, and postural reactions, rather than limb posture alone, is important for accurate neuroanatomical localization in dogs with atypical or multifocal spinal cord disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207726/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "43123414",
       "title": "Sonourethrography in the diagnosis of canine prostatic carcinoma: a case report.",
       "journal": "Veterinary research communications",
@@ -251,6 +311,16 @@
       "publication_date": "2026-12",
       "abstract": "One dog and one cat underwent external partial hemipelvectomy to remove, respectively, a pelvic and a hindlimb tumor, achieving clean margins. A hit-by-car cat with a comminuted femur fracture and a prepubic hernia underwent limb amputation. All three cases presented a large pelvic defect afterward, which was closed with an intact or pathology-free rectus femoris muscle flap. All cases were discharged after a few days in good general condition and progressively improved gait and walking coordination. Reconstructing the gap created after an external hemipelvectomy or a traumatic prepubic herniation can be challenging. Different techniques have been described using the available/preserved hindlimb muscles. Here, we present a new closure method using the entire rectus femoris muscle from its origin to its end with the patellar tendon on the tibial crest, which proved to be a valuable anchorage point for strong reconstruction of the pelvic or prepubic defect.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194857/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43190517",
+      "title": "'I Think My Dog Ate My Toe': Traumatic Digital Amputation During Sleep in a Woman With Diabetes and Profound Neuropathy.",
+      "journal": "International wound journal",
+      "publication_date": "2026-Dec",
+      "abstract": "Canine-associated toe or foot tissue loss in an insensate limb is rarely reported in the peer-reviewed medical literature, yet it represents a clinically important and potentially preventable mechanism of injury in people with advanced neuropathy. We report a woman with poorly controlled type 2 diabetes, profound peripheral neuropathy, peripheral arterial disease and recent hospitalization for a limb-threatening foot infection who returned 1 day after discharge with a traumatic second-toe amputation after awakening to find her household dog consuming tissue from her foot. This case report is presented with a focused review of peer-reviewed publications and non-peer-reviewed media reports because many incidents likely occur in private settings and may be underrecognized and underreported in the medical literature. Prior reports demonstrate a recurring phenotype of sleep-related access to an insensate foot, often in the setting of tissue compromise or potential olfactory attractants, and notable instances of repeated behaviour by the same dog, supporting that an initial event should be treated as a sentinel warning requiring immediate risk mitigation and patient counselling. Practical prevention strategies include avoiding pet access to feet during sleep when wounds, necrosis or malodorous dressings are present, maintaining secure wound coverage and incorporating targeted questions about pet exposure when nocturnal tissue injury occurs without another clear mechanism.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190517/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -731,76 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "This case report describes the surgical, prosthetic, radiographic, and histologic outcomes of prosthetic rehabilitation of a healed edentulous mandibular ridge in a beagle using canine-specific dental implant systems. Two customized implant systems with distinct macrogeometry, thread configuration, collar design, and prosthetic connection characteristics were used to restore the edentulous sites. Digital intraoral impressions were obtained after an 8-week healing period and used to develop customized CAD/CAM-fabricated implant-supported prostheses. Implant stability was assessed by resonance frequency analysis at Weeks 8 and 26, with individual implants showing variable changes in implant stability quotient (ISQ) values. Clinical observations were documented during follow-up, which extended to 24 months after prosthetic delivery, whereas radiographic assessments were performed immediately after implant placement, at 8 weeks, and after prosthetic delivery. Terminal histologic evaluation demonstrated direct bone-to-implant contact, with mean bone-to-implant contact values of 53.2% and 62.6% for Systems A and B, respectively. This case illustrates the application of customized implant designs and digital prosthetic workflows in canine mandibular rehabilitation. The findings provide descriptive clinical and histologic observations, but long-term implant stability and radiographic bone-level maintenance cannot be established from this single-animal case.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43088089/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43045463",
-      "title": "Suspected Cullen's sign in a domestic shorthair cat with severe hepatopancreatobiliary disease.",
-      "journal": "The Journal of small animal practice",
-      "publication_date": "2026-11",
-      "abstract": "PubMed 未提供摘要。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43045463/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43042548",
-      "title": "Transmural and Intraluminal Gallbladder Hemorrhage (Hemocholecyst) in a Dog Following Snakebite Envenomation.",
-      "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
-      "publication_date": "2026-11",
-      "abstract": "To describe a case of hemocholecyst as a sequela to snake envenomation in a dog. A 2-year-old neutered male mixed-breed dog was hospitalized for 4 days after a suspected crotaline envenomation and possible anaphylactic reaction. Significant clinical findings included coagulopathy, thrombocytopenia, hyperbilirubinemia, anemia, multiorgan dysfunction, and hypotension. Point-of-care ultrasound was suggestive of gallbladder wall thickening, a finding frequently associated with anaphylaxis or intramural hemorrhage, with other differentials including cholecystitis, mucocele, or neoplasia. Despite aggressive therapy with antivenom, blood products, and supportive care, the dog experienced cardiopulmonary arrest. Necropsy revealed widespread hemorrhage, multiorgan tissue necrosis, pigment nephropathy, and marked obstructive hemorrhage and necrosis of the gallbladder, consistent with hemocholecyst formation. To the authors' knowledge, this is the first report of hemocholecyst as a sequela to snake envenomation in a dog. Obstructive hemocholecyst and transmural gallbladder wall hemorrhage should remain differentials for severe hyperbilirubinemia in dogs with venom-induced coagulopathy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43042548/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43041205",
-      "title": "Acute Tracheal Narrowing due to Suspected Intramural Tracheal Hemorrhage in a Dog With Hemophilia A.",
-      "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
-      "publication_date": "2026-11",
-      "abstract": "To describe a case of spontaneous intramural tracheal hemorrhage with subsequent tracheal narrowing leading to a respiratory crisis in a dog with hemophilia A (factor VIII deficiency). A 5-year-old neutered male Havanese presented in respiratory distress following acute-onset cough. The dog had a known history of hemophilia A and had been evaluated at a different facility the day prior, where thoracic radiographs showed severe tracheal attenuation, leading to a presumptive diagnosis of tracheal collapse. The patient was intubated on presentation due to severe respiratory distress. Serial blood work monitoring showed development of anemia and a prolonged activated partial thromboplastin time. Intramural tracheal hemorrhage was suspected, and a cryoprecipitate transfusion was administered. Subsequent thoracic radiographs at the 1-week follow-up showed improving tracheal attenuation, with complete resolution of tracheal narrowing. In hindsight, having a high index of suspicion of hemorrhage as the cause of respiratory distress at first presentation, and early transfusion of a factor VIII-containing blood product, would have likely reduced the progression and severity of the clinical episode in this dog. Intramural tracheal hemorrhage can present similarly to tracheal collapse and is a differential for tracheal narrowing on radiographs. There have been previous reports of dogs in respiratory distress with tracheal narrowing due to hemorrhage caused by anticoagulant rodenticide toxicosis. This is the first case report documenting spontaneous hemorrhage secondary to hemophilia A causing tracheal narrowing. Although rare, hemorrhage should be considered in all cases of tracheal narrowing, especially in patients without a chronic history of cough and those that fail to respond to standard treatment for tracheal collapse. Dogs with a known diagnosis of hemophilia A should be assumed to have bleeding almost regardless of their clinical presentation and treated accordingly.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43041205/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43040156",
-      "title": "Gastric ulcers in cats with feline infectious peritonitis.",
-      "journal": "Veterinary research communications",
-      "publication_date": "2026-11",
-      "abstract": "Feline infectious peritonitis (FIP) is one of the leading causes of death in cats worldwide. Although multiple organs can be affected, gastric ulcers have not been previously described as part of the pathological picture. Here we describe the macroscopic, histopathological, and immunohistochemical features of gastric ulcers of four domestic cats with FIP. The mean age of affected cats was 19 months. The affected cats had multisystemic involvement and the disease was classified as three mixed and one non-effusive case of FIP. Gross changes in the stomach were identified in all cases and consisted of single or multiple ulcers of variable diameter that were surrounded by a hyperemic halo. Histologically, ulcerated lesions consisted of areas of mucosal loss with coagulative necrosis surrounded by fibrin and cellular debris and, in some cases, pyogranulomatous inflammation. In the submucosa there was pyogranulomatous vasculitis, thrombosis, and fibrinoid vascular necrosis. All cases had positive immunolabeling for FCoV in the cytoplasm of macrophages within the gastric mucosa and submucosa. Although ulcerative gastritis is not a classic manifestation of FIP, the vasculitis and thrombosis observed in these cases likely contributed to the development of gastric ulcers. FIP should be considered as a differential diagnosis in cats with gastric ulcers associated with pyogranulomatous inflammatory infiltrate.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43040156/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43040794",
-      "title": "Intrametatarsal pad injection of indocyanine green for near-infrared fluorescence imaging of the thoracic duct in four dogs and two cats with chylothorax.",
-      "journal": "Veterinary surgery : VS",
-      "publication_date": "2026-11",
-      "abstract": "To assess the efficacy of direct near-infrared fluorescence (NIRF) using indocyanine green (ICG) via intrametatarsal pad injection in dogs and cats with idiopathic chylothorax. Retrospective case series of client-owned animals undergoing intrametatarsal ICG injection and thoracoscopic thoracic duct ligation between 2020 and 2025. A total of four dogs and two cats. Inclusion criteria consisted of cytologically confirmed chylothorax, preoperative computed tomography (CT) lymphangiogram (CTL), and known intraoperative injection of ICG in the metatarsal pad(s). Data collected included signalment, weight, preoperative diagnostics, number of ducts visualized intraoperatively, dose of ICG, additional doses required, and concordance with CTL. Time to visualization of the ICG in the thoracic duct, surgical procedures performed, and any intraoperative complications encountered were also reported. Postoperative data included time to discharge, time to first recheck, presence of fluid at first recheck, postoperative complications, status at last recheck, and total follow-up time. Median number of ducts seen between T10 and 13 region on preoperative CT was 2.5 (range: 1-4). The ICG dose ranged from 0.06 to 0.25 mg/kg, and two cases required additional injections to visualize the duct and all branches. A duct not previously seen on CT was visualized with NIRF in one dog. Median time to TD visualization was 7 min (range: 5-22 min). No intra- or postoperative complications due to the metatarsal injections were reported, and all patients were discharged. A total of 5/6 patients did not require thoracocentesis and were clinically well at a median last follow-up of 647 days (range: 454-793). Intrametatarsal injection of ICG appears effective for identification of the thoracic duct in animals with chylothorax.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43040794/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43035958",
-      "title": "Detection of Urinary Round Cells in a Dog With IgA Paraproteinemia: A Case of Myeloma-Related Disorder.",
-      "journal": "Veterinary clinical pathology",
-      "publication_date": "2026-11",
-      "abstract": "An 11-year-old neutered male Rottweiler mixed-breed dog was presented with apathy, anorexia, and polyuria/polydipsia. Clinicopathologic evaluation revealed hypercalcemia, azotemia, mild hyperproteinemia, and hyperglobulinemia, and proteinuria with concurrent glucosuria. Urinary cytology identified numerous neoplastic round cells morphologically consistent with plasma cells. Abdominal ultrasound demonstrated hepatic and splenic hypoechoic lesions, lymphadenomegaly, and hypoechoic prostatic parenchyma. Cytology of aspirates from hepatic and splenic lesions revealed the same neoplastic round cell population as observed in the urine. Based on these findings, a presumptive diagnosis of myeloma-related disorder (MRD), most likely multiple myeloma (MM), was made. Further laboratory investigations were pursued with serum protein electrophoresis (SPE) and immunofixation (IM), as well as immunocytochemistry. SPE coupled with IM revealed an IgA paraproteinemia, and immunocytochemistry findings were suggestive of plasma cell differentiation. The present findings are indicative of an MRD. To the authors' knowledge, this is the first description of plasmacytoid cells in urine from a dog with concurrent paraproteinemia, highlighting urine cytology as a potential non-invasive diagnostic tool for MRD.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43035958/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43087578",
-      "title": "Acute Exercise-Associated Collapse in a Racing Siberian Husky: A Case Report.",
-      "journal": "Animals : an open access journal from MDPI",
-      "publication_date": "2026-11",
-      "abstract": "The cause of exercise-associated collapse is rarely established when episodes are transient and occur in the field. A 4.5-year-old intact female Siberian Husky with a body condition score of 3/9 collapsed while competing in a 246 km multi-stage sled-dog race at about 1500 m altitude. On day 2, after 14 min of running and at the start of the first uphill section, she fell into lateral recumbency, became apnoeic and unresponsive, and recovered within seconds after chest compressions by the musher. Investigations comprised clinical examination, blood analyses at 30 min and 72 h, dietary analysis, training records and race tracking data. The examination 10 min later was unremarkable. Hyperglycaemia, increased cortisol and muscle and liver enzyme activities, and a mildly decreased haematocrit were consistent with an acute exercise and stress response. Calculated energy intake (1633 kcal/day) was below estimated racing requirements (2116-2539 kcal/day), and she had trained almost exclusively on flat terrain near sea level. No definitive cause could be identified. Several contributing factors were considered, including body condition, nutritional status, training specificity, altitude exposure, and race demands. A transient mismatch between oxygen delivery and metabolic demand remains one possible explanation; however, this hypothesis could not be confirmed, and a transient cardiac arrhythmia could not be excluded. Unexplained collapse in canine endurance athletes warrants withdrawal from competition and a structured cardiovascular, metabolic, nutritional, and training evaluation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087578/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
