@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-19T01:16:26.497913+00:00",
+  "updated_at": "2026-12-20T00:55:44.734417+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -135,12 +135,42 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "42937254",
+      "title": "Systemic fibrinogen Aα-chain amyloidosis in 3 Japanese raccoon dogs.",
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "publication_date": "2026-10",
+      "abstract": "Systemic fibrinogen Aα-chain (FibA) amyloidosis-in which amyloid is deposited in renal glomeruli and the heart-has been reported in humans, Japanese squirrels, and dogs. Here, we describe systemic FibA amyloidosis in 3 aged Japanese raccoon dogs ( Nyctereutes procyonoides viverrinus ). Histologically, we observed marked deposits of amyloid in the renal glomeruli and cardiac arterial walls. Liquid chromatography-tandem mass spectrometry-based proteomic analysis of the amyloid deposits, together with immunohistochemistry, identified the αC-domain of FibA as the major component of the amyloid. Given that all affected individuals were aged (>12-y-old) and genetic analysis revealed no amino acid mutations in FibA, aging may have contributed to disease development. The deposition of αC-domain-derived FibA amyloid in the renal glomeruli and heart in Japanese raccoon dogs resembles that reported in Japanese squirrels and dogs, suggesting a conserved pathogenic mechanism across species.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42937254/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "42934880",
       "title": "Presumed myofibroblastic hepatic sarcoma associated with a retained surgical swab in a 3.5-year-old dog.",
       "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
       "publication_date": "2026-10",
       "abstract": "A 3.5-y-old spayed female Labrador Retriever was presented with inappetence, weakness, vomiting, and a tense abdomen. Via abdominal ultrasonography, radiography, and diagnostic laparotomy, we identified a hepatic mass. Thereafter, we performed a lobectomy and sent the resected specimen for histologic examination. The dog was euthanized given the lack of clinical improvement and the formation of an intrathoracic soft-tissue mass identified with radiography. Histologically, the thoracic mass was an infiltrative, highly cellular mesenchymal neoplasm. Its spindle cells were arranged in interwoven fascicles and bundles with marked anisocytosis, anisokaryosis, and nuclear atypia, and a high mitotic count. The tumor tissue surrounded large necrotic areas with numerous cotton fibers originating from a retained surgical swab, which had elicited a marked granulomatous inflammatory response. The neoplastic cells uniformly expressed strong cytoplasmic vimentin immunolabeling. Approximately 50% of the neoplastic cells had strong cytoplasmic \"tram-track\" α-SMA and moderate cytoplasmic calponin immunolabeling. Tumor cells did not have desmin, S100, CD31, factor VIII-related antigen (von Willebrand factor), HepPar1, or IBA1 immunolabeling. The microscopic and immunohistochemical features were consistent with a soft-tissue sarcoma, most likely a myofibroblastic sarcoma. Hepatic myofibroblastic sarcoma related to retained surgical swab has not been reported previously in dogs, to our knowledge, nor has the use of HepPar1 immunohistochemistry to investigate the possible hepatocellular origin of the tumor.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42934880/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42725627",
+      "title": "Methomyl poisoning in dogs: report of 5 cases and literature review.",
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "publication_date": "2026-09",
+      "abstract": "Methomyl is a widely available carbamate pesticide that acts as an acetylcholinesterase inhibitor. Here, we describe 5 cases of methomyl poisoning in dogs. The main gross and microscopic findings included pulmonary edema and multisystemic congestion and hemorrhages, which were most severe in the respiratory tract. The diagnosis of poisoning was confirmed in all cases by detecting methomyl in gastric contents using gas chromatography-mass spectrometry. Differential diagnoses include poisoning by organophosphates, coumarin rodenticides, and sodium fluoroacetate, which share clinical and pathology features but differ in pathogenesis. Additionally, we conducted a review of the literature on methomyl poisoning in animals focused on pathogenesis, clinical signs, lesions, and diagnosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42725627/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "42668364",
+      "title": "Placentitis and abortion caused by canine distemper virus in a Linnaeus's two-toed sloth.",
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "publication_date": "2026-08",
+      "abstract": "Canine distemper virus (CDV; family  Paramyxoviridae , taxon species  Morbillivirus canis ) causes systemic disease in a broad range of mammalian hosts. CDV commonly targets epithelial, lymphoid, and nervous tissues. Reproductive disease is reported less frequently. Here, we describe CDV-associated placentitis and abortion in a 4-y-old, female Linnaeus's two-toed sloth ( Choloepus didactylus ) from a private collection. The animal developed respiratory and gastrointestinal illness, aborted a midgestational fetus, and subsequently died. Gross examination revealed necrotizing placentitis. Histologically, the uterus and placenta had vasculitis with thrombosis, endothelial syncytia, and intracytoplasmic and intranuclear viral inclusions within endothelial cells. Additional maternal lesions included bronchointerstitial pneumonia, lymphoid depletion, hepatic necrosis, multisystemic intracytoplasmic and intranuclear viral inclusions, and secondary fungal infection. CDV antigen was abundant within endothelial cells, vessel walls, and perivascular stroma in the uterus and placenta by immunohistochemistry. Real-time PCR detected CDV in the maternal uterus, lung, and placenta. The hemagglutinin gene shared 98.3% nucleotide sequence identity with a CDV previously detected in a raccoon in the United States. Our case documents CDV-associated reproductive failure and endothelial tropism in a sloth, highlighting the potential for severe disease in captive nontraditional hosts.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42668364/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -771,36 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "To describe the clinical outcomes of beating-heart open-heart surgery under cardiopulmonary bypass (CPB) for surgical extraction of adult heartworms from the pulmonary arteries in dogs without caval syndrome. Animals Three client-owned dogs. Three client-owned dogs with heartworm disease, ≥5 adult heartworms visualized within a single pulmonary arterial branch, and no evidence of caval syndrome were included. After establishment of CPB, the pulmonary artery was opened without cardioplegic arrest, and adult heartworms were surgically extracted. Clinical follow-up ranged from 6 to 22 months, with objective echocardiographic, radiographic, right pulmonary artery distensibility (RPAD) index, and heartworm antigen assessments performed at scheduled follow-up examinations. Study design Case report. Adult heartworms visible intraoperatively were surgically removed in each dog. All dogs survived surgery and were discharged without major perioperative complications. During follow-up, heartworm antigen tests became negative, and no residual heartworms were detected on echocardiographic examinations. Pulmonary arterial dilation and radiographic abnormalities improved, while right pulmonary artery distensibility (RPAD) index values increased from 27.7%, 28.0%, and 22.5% preoperatively to 38.8%, 35.6%, and 35.4%, respectively. Surgical extraction of adult heartworms from the pulmonary arteries was associated with favorable postoperative and follow-up findings in these three dogs.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43059157/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43094027",
-      "title": "Postoperative Contralateral Pneumothorax After Right Cranial Lung Lobectomy and Cranial Mediastinal Lymph Node Excision in a Dog: A Case Report Highlighting Mediastinal Defect Repair and Unilateral Pleural Evacuation.",
-      "journal": "Veterinary sciences",
-      "publication_date": "2026-11",
-      "abstract": "Postoperative pneumothorax is a recognized complication of lung lobectomy, and interpleural communication in dogs can make pleural air distribution and evacuation difficult to predict. A 10-year-old neutered male mixed-breed dog underwent right cranial lung lobectomy and excision of a metastatic cranial mediastinal lymph node. The excision created an approximately 2.5-cm full-thickness mediastinal defect through which the contralateral lung was visible; the defect was subsequently closed. At thoracic closure, pleural air was evacuated only from the right hemithorax. On postoperative day 1, tachypnea and increased respiratory effort developed, and a right-sided hemothorax was identified. After removal of 93 mL of hemorrhagic pleural fluid and initiation of whole-blood transfusion, respiratory abnormalities persisted. Contrast-enhanced computed tomography (CT) was performed to investigate the persistent respiratory abnormalities and a possible source of postoperative hemorrhage. CT demonstrated a large left-sided pneumothorax without active contrast extravasation or a definite bleeding source. Left thoracocentesis removed approximately 95 mL of air, with subsequent respiratory improvement. Temporary interpleural communication followed by repair and unilateral pleural evacuation may have contributed to contralateral air retention, although delayed bronchial stump or pulmonary parenchymal leakage could not be excluded. This case emphasizes bilateral pleural assessment and postoperative drainage planning after mediastinal manipulation or repair.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094027/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43049821",
-      "title": "Paediatric Lagenidiosis Involving the Lacrimal Sac: A Rare Oomycete Infection in an Immunocompetent Child.",
-      "journal": "Mycopathologia",
-      "publication_date": "2026-11",
-      "abstract": "Lagenidium giganteum, an oomycete, causes invasive disease in dogs and horses following freshwater exposure, but only two human infections have been reported, both in adults. We describe a healthy 3-year-old boy who developed a firm lacrimal sac mass over three weeks, following freshwater exposure. Inflammatory markers were normal, and antibacterial therapy was ineffective. Biopsy demonstrated broad, sparsely septate hyphae within granulomatous and eosinophilic inflammation. Routine cultures were initially negative. Prolonged incubation yielded a slow-growing, submerged colony, and internal transcribed spacer sequencing identified Lagenidium giganteum forma caninum. The isolate did not grow sufficiently to facilitate susceptibility testing. Two surgical debridements, performed one week apart, did not achieve complete source control. Twelve months of oral posaconazole and terbinafine with topical natamycin produced sustained clinical and radiologic improvement, maintained after cessation of therapy. This is the first reported paediatric human lagenidiosis and the first involving the lacrimal apparatus.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43049821/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43088089",
-      "title": "Prosthetic Rehabilitation of Posterior Edentulous Regions in a Beagle Mandible Using Canine-Specific Dental Implants.",
-      "journal": "Bioengineering (Basel, Switzerland)",
-      "publication_date": "2026-11",
-      "abstract": "This case report describes the surgical, prosthetic, radiographic, and histologic outcomes of prosthetic rehabilitation of a healed edentulous mandibular ridge in a beagle using canine-specific dental implant systems. Two customized implant systems with distinct macrogeometry, thread configuration, collar design, and prosthetic connection characteristics were used to restore the edentulous sites. Digital intraoral impressions were obtained after an 8-week healing period and used to develop customized CAD/CAM-fabricated implant-supported prostheses. Implant stability was assessed by resonance frequency analysis at Weeks 8 and 26, with individual implants showing variable changes in implant stability quotient (ISQ) values. Clinical observations were documented during follow-up, which extended to 24 months after prosthetic delivery, whereas radiographic assessments were performed immediately after implant placement, at 8 weeks, and after prosthetic delivery. Terminal histologic evaluation demonstrated direct bone-to-implant contact, with mean bone-to-implant contact values of 53.2% and 62.6% for Systems A and B, respectively. This case illustrates the application of customized implant designs and digital prosthetic workflows in canine mandibular rehabilitation. The findings provide descriptive clinical and histologic observations, but long-term implant stability and radiographic bone-level maintenance cannot be established from this single-animal case.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43088089/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
