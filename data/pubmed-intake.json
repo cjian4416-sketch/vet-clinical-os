@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-21T01:15:20.004624+00:00",
+  "updated_at": "2026-12-22T03:19:29.956856+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -91,6 +91,16 @@
       "publication_date": "2027-Jan",
       "abstract": "The toxic metabolites of ethylene glycol (EG) exert neurological, metabolic and renal effects. The most severe effects of these metabolites occur in the renal parenchyma, where they can cause acute renal failure, often with fatal consequences. This report describes the pathological and urinalysis findings in a wild female Eurasian lynx (Lynx lynx) with suspected EG toxicosis. An adult female L. lynx had escaped from its enclosure at Baghlar Baghi Wildlife Animal Centre in Tabriz, Iran, and was subsequently found alive in a car garage, exhibiting dehydration, depression, ataxia and salivation. The animal died approximately 2 days after being found, and its carcass was submitted to the pathology laboratory. Following an external examination, a systematic necropsy was performed. Tissue samples were collected for histopathological examination and PCR assays. In addition, a commercial urine test strip was used for urinalysis. Formalin-fixed tissue samples were processed using routine histopathological procedures and stained with haematoxylin and eosin (H&E). PCR assays were also conducted to detect feline calicivirus (FCV), feline coronavirus (FCoV/FIP) and felid alphaherpesvirus 1 (FHV-1) using specific primers following nucleic acid extraction. At necropsy, the urinary bladder was markedly distended with urine, and the kidneys were congested. Pulmonary oedema and focal hepatic necrosis, accompanied by hyperaemia and haemorrhage, were also observed. Microscopically, in addition to hepatic necrosis and pulmonary oedema, the kidneys showed nephrosis, acute tubular necrosis (ATN) and glomerular atrophy. Structures suspected to be calcium oxalate crystals, with rosette- and prism-shaped morphologies, were observed and were most prominent in the proximal tubules. Moreover, urine dipstick analysis indicated renal compromise, as evidenced by proteinuria, haematuria and bilirubinuria. Notably, the PCR results were negative for FCV, FHV-1 and FCoV. The pathological findings and urinalysis results raise suspicion of EG toxicosis in this L. lynx. This represents a rare report of antifreeze intoxication in a wild felid. This report provides important information regarding the vulnerability of endangered wild carnivores to environmental chemical contaminants.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43162307/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43161894",
+      "title": "Fatal Illness in Dog Infected with Orientia-Like Organism, Illinois, USA, 2025.",
+      "journal": "Emerging infectious diseases",
+      "publication_date": "2026-12",
+      "abstract": "We describe a fatal illness in a dog from Illinois, USA, in 2025, that showed culture, molecular, and serologic evidence of infection with an Orientia-like organism. Phylogenetic analyses demonstrated variable relationships with recognized Orientia species. Increased veterinary and public health surveillance of Orientia spp. will be needed in North America.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161894/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -191,6 +201,26 @@
       "publication_date": "2026-05",
       "abstract": "A 6-year-old neutered male feline patient was presented with left sided facial swelling. A diagnosis of benign hypertrophy of the masseter and pterygoid muscles was made based on clinical, imaging, and histopathologic findings. Benign hypertrophy of masticatory muscles is an uncommon condition described in the human literature. Masseter muscle hypertrophy has been diagnosed rarely in humans with few references reporting concurrent hypertrophy of the medial and lateral pterygoid muscles. The primary inciting cause of this condition is unknown. Treatment in humans is primarily sought for cosmetic reasons with multiple treatment modalities being described including medical and surgical management. This article describes the first reported case of benign masseter and pterygoid muscle hypertrophy in the veterinary literature.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42112677/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43218936",
+      "title": "Mitral valve-associated mass-like lesion with leaflet restriction and presumed pulmonary oedema in a dog.",
+      "journal": "The Journal of small animal practice",
+      "publication_date": "2026-12",
+      "abstract": "PubMed 未提供摘要。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218936/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43218136",
+      "title": "Multiple intracranial abscesses with intralesional T2*W susceptibility foci suggestive of haemorrhage in a dog.",
+      "journal": "The Journal of small animal practice",
+      "publication_date": "2026-12",
+      "abstract": "PubMed 未提供摘要。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218136/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -771,36 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "To describe the clinical presentation, management, and outcome of a dog with suspected pericardial effusion and cardiac tamponade that may have been released with chest compressions during CPR. A dog was presented to a primary care veterinarian for dyspnea. Thoracic radiographs showed a globoid cardiac silhouette and no pleural effusion. The dog was transferred immediately to a referral veterinary hospital and was unresponsive and pulseless on arrival. Chest compressions were commenced as part of CPR, and return of spontaneous circulation was achieved. Thoracic radiographs after return of spontaneous circultation showed a more normal-appearing cardiac silhouette and new pleural effusion. An echocardiogram showed a right auricular mass. The dog died at home approximately 48 h after initial presentation. This report describes the first known case of suspected incidental release of cardiac tamponade temporally associated with chest compressions in a dog.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43070051/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43070048",
-      "title": "Deep Fibromucinous Disease With Features of Scleromyxedema in a Dog Managed With Leflunomide.",
-      "journal": "Veterinary dermatology",
-      "publication_date": "2026-11",
-      "abstract": "A 5-month-old female English bulldog was presented with firm, linear subcutaneous plaques associated with muscular involvement. Histopathological evaluation revealed mucin deposition, fibroblast proliferation and dermal fibrosis, consistent with fibromucinous disease with features consistent with scleromyxedema-like disease. Treatment with leflunomide resulted in clinical improvement and lesion stability during a 4-year follow-up period.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43070048/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43062764",
-      "title": "Extended-spectrum β-lactamase-producing Enterobacter hormaechei and Klebsiella pneumoniae isolated from mammary and postoperative wounds in canine oncology patients.",
-      "journal": "Veterinary research communications",
-      "publication_date": "2026-11",
-      "abstract": "Extended-spectrum β-lactamase (ESBL)-producing Enterobacterales represent an increasing challenge in small animal medicine due to their limited treatment options and potential for dissemination in clinical settings. Although ESBL-positive Enterobacterales are increasingly recognized in dogs, their detection and clinical significance among dogs with cancer remain poorly investigated. Herein, we report the detection and genomic characterization of three ESBL-producing isolates recovered from wound samples of two dogs with neoplastic diseases. One Enterobacter hormaechei isolate was recovered from an ulcerated mammary tumor, whereas another E. hormaechei isolate and a Klebsiella pneumoniae isolate were recovered from a postoperative wound following thoracic nodulectomy. All three isolates were classified as multidrug-resistant and belonged to clinically relevant sequence types: E. hormaechei sequence type (ST) 114 and ST133, and K. pneumoniae ST11. All isolates carried bla CTX-M-15 , while K. pneumoniae ST11 additionally harbored bla CTX-M-8 . Genomic analyses also identified multiple virulence-associated determinants, including siderophore-associated genes in E. hormaechei ST133. To the best of our knowledge, this represents the first published report of E. hormaechei ST133 in a dog. These findings highlight the detection of clinically relevant ESBL-producing lineages in canine oncology patients and reinforce the importance of microbiological surveillance and antimicrobial susceptibility testing in veterinary practice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43062764/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43059157",
-      "title": "Beating-heart pulmonary arteriotomy under cardiopulmonary bypass for heartworm extraction in three dogs without caval syndrome.",
-      "journal": "Veterinary surgery : VS",
-      "publication_date": "2026-11",
-      "abstract": "To describe the clinical outcomes of beating-heart open-heart surgery under cardiopulmonary bypass (CPB) for surgical extraction of adult heartworms from the pulmonary arteries in dogs without caval syndrome. Animals Three client-owned dogs. Three client-owned dogs with heartworm disease, ≥5 adult heartworms visualized within a single pulmonary arterial branch, and no evidence of caval syndrome were included. After establishment of CPB, the pulmonary artery was opened without cardioplegic arrest, and adult heartworms were surgically extracted. Clinical follow-up ranged from 6 to 22 months, with objective echocardiographic, radiographic, right pulmonary artery distensibility (RPAD) index, and heartworm antigen assessments performed at scheduled follow-up examinations. Study design Case report. Adult heartworms visible intraoperatively were surgically removed in each dog. All dogs survived surgery and were discharged without major perioperative complications. During follow-up, heartworm antigen tests became negative, and no residual heartworms were detected on echocardiographic examinations. Pulmonary arterial dilation and radiographic abnormalities improved, while right pulmonary artery distensibility (RPAD) index values increased from 27.7%, 28.0%, and 22.5% preoperatively to 38.8%, 35.6%, and 35.4%, respectively. Surgical extraction of adult heartworms from the pulmonary arteries was associated with favorable postoperative and follow-up findings in these three dogs.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43059157/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
