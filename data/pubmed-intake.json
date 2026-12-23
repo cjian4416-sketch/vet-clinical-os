@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-22T03:19:29.956856+00:00",
+  "updated_at": "2026-12-23T02:17:52.093115+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -31,6 +31,36 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43223529",
+      "title": "Eosinophilic Granulomatous Hepatitis and Glossitis Associated with Hypereosinophilic Syndrome in a Mastiff.",
+      "journal": "Journal of the American Animal Hospital Association",
+      "publication_date": "2027-01",
+      "abstract": "A 10 mo old, male mastiff was presented for a health check before castration. He was asymptomatic, and his physical examination was normal. Preanesthetic complete blood count and serum chemistry identified a severe hypereosinophilia with severe hepatic transaminase elevations. Bile acids were normal, and a fecal parasite screen was negative. The patient was referred to the Veterinary Teaching Hospital for an internal medicine consultation. Abdominal ultrasound identified a small amount of anechoic free fluid, heterogeneous and mildly hyperechoic liver parenchyma with prominent irregular and thickened portal venous walls. Thoracic radiographs were normal. Baseline cortisol was normal, and Heterobilharzia americana fecal polymerase chain reaction was negative. A liver biopsy was collected laparoscopically, and a granulomatous eosinophilic hepatitis was identified on hepatic histology. A sublingual mass was also biopsied and identified as granulomatous eosinophilic glossitis on histology. A low-dose glucocorticoid therapy was initiated, resulting in resolution of the hypereosinophilia and hepatic transaminase elevations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223529/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43223526",
+      "title": "Hepatoblastoma in a 4 Yr Old SF Chihuahua: A Case Report.",
+      "journal": "Journal of the American Animal Hospital Association",
+      "publication_date": "2027-01",
+      "abstract": "Hepatoblastoma is an exceptionally rare primary hepatic tumor in dogs, with only two cases previously reported. An approximately 4 yr old SF Chihuahua was evaluated for progressive abdominal distension, weight gain, lethargy, and polydipsia. Diagnostic imaging identified a large cavitated mass arising from the left lateral liver lobe without evidence of metastasis, and a complete lobectomy was performed. Histopathology confirmed high-grade hepatoblastoma with vascular invasion and narrow but complete margins. Adjuvant chemotherapy with alternating carboplatina and doxorubicinb was administered, with maintenance olaparibc initiated based on genomic profiling. Serial follow-up examinations and computed tomography imaging over 13 mo showed no evidence of recurrence or metastasis, and the patient maintained an excellent quality of life. This case demonstrates that a young dog with localized hepatoblastoma can maintain no evidence of recurrence or metastasis for over a year following complete surgical resection and adjuvant chemotherapy and small-molecule inhibitor therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223526/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43223525",
+      "title": "Infiltrative Cardiac Melanoma Causing Third-Degree Atrioventricular Block in a Dog.",
+      "journal": "Journal of the American Animal Hospital Association",
+      "publication_date": "2027-01",
+      "abstract": "A 12 yr old female, spayed terrier cross dog presented with a 1 wk history of collapsing. On auscultation, there was a grade II/VI heart murmur and a heart rate of 20 bpm, with mild dyspnea but normal lung sounds. Third-degree atrioventricular block was diagnosed. Two-dimensional transthoracic echocardiography revealed a heterogeneous soft tissue structure associated with the interatrial septum and extension into the left atrium that represented either tumor invasion or associated thrombus. Scant ascites was present, but no pericardial or pleural effusions. Pacemaker implantation was offered, but the owner elected humane euthanasia. The lesion was diagnosed on limited necropsy of the heart with mass as an infiltrative melanoma of the interatrial septum.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223525/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -281,6 +311,16 @@
       "publication_date": "2026-12",
       "abstract": "To describe the use of airway pressure release ventilation (APRV) for the management of lung atelectasis in a dog with acute respiratory distress syndrome (ARDS), with the support of computed tomography (CT). An 11-year-old mixed-breed dog was presented to the emergency service with ARDS, likely secondary to aspiration pneumonia. Noninvasive ventilation and pressure-assisted controlled mechanical ventilation failed to improve oxygenation parameters. Because recruitment maneuvers were beneficial, APRV was initiated. In the following days, respiratory parameters improved, and a follow-up CT showed a reduction in atelectatic pulmonary areas. The dog eventually developed multiple organ dysfunction syndrome, however, and the owners opted for euthanasia. In this report, lung atelectasis due to ARDS was considered to be an important contributor to the patient's respiratory dysfunction. This case highlights a canine patient with ARDS in which APRV was used to promote lung recruitment, as evidenced by a reduction in atelectatic pulmonary areas on follow-up CT.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43162455/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43225630",
+      "title": "Case Report: Juvenile-onset copper-associated chronic hepatitis in a Bichon Frise with marked hepatic copper accumulation and long-term follow-up.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "An 8-month-old neutered male Bichon Frise was evaluated for persistent hyporexia, reported weight loss, and biochemical evidence of hepatobiliary disease. Multiphase computed tomography did not identify a macroscopic portosystemic shunt. A liver biopsy showed mild chronic mixed hepatitis, pigment granulomas, and marked hepatocellular copper accumulation. Copper accumulation was graded as 5 by rhodanine staining, with a reported predominantly centrilobular distribution. The hepatic copper concentration was 3,130 ppm/dry weight. Multifocal portal vascular abnormalities were also present; concurrent primary portal vein hypoplasia could not be excluded. Genetic testing for  COMMD1 ,  ATP7A , and  ATP7B  was reported as normal. D-penicillamine was initiated and increased to approximately 20 mg/kg orally twice daily, alongside a hepatic diet and supportive treatment. Approximately 15 months after diagnosis, hemoperitoneum developed with a right cranial abdominal mass-like lesion adjacent to the liver. A hematoma with hepatic rupture was suspected clinically, but low-cellularity cytology did not establish the cause. The dog recovered with conservative management. At the latest clinical examination, nearly 4 years after presentation, the dog was clinically stable, with alanine aminotransferase (ALT) within its reported reference interval and persistent alkaline phosphatase (ALP) elevation. Repeat biopsy and copper quantification were declined by the owner, precluding confirmation of copper depletion or histologic resolution. This case illustrates the diagnostic value of histopathology and quantitative copper measurement in a juvenile dog with concurrent portal vascular abnormalities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225630/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -761,46 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Primary diffuse meningeal melanomatosis is a rare neoplasm in dogs that arises from leptomeningeal melanocytes of neural crest origin. This report describes the clinicopathological and immunohistochemical features of a primary diffuse meningeal melanomatosis in a 10-year-old female spayed Staffordshire Bull Terrier that presented with progressive neurological dysfunction, including blindness and seizures. Cerebrospinal fluid analysis revealed moderate mononuclear pleocytosis. Histologically, a densely cellular, poorly demarcated and infiltrative neoplasm multifocally expanded the leptomeninges overlying the cerebrum and cerebellum and invaded the adjacent neuroparenchyma. Neoplastic cells were arranged in sheets, cords and solid aggregates, polygonal to spindle-shaped and occasionally contained intracytoplasmic, brown granular pigment consistent with melanin. Immunohistochemically, neoplastic cells exhibited moderate diffuse nuclear immunoreactivity for SOX10 and moderate cytoplasmic labelling for Melan A, supporting melanocytic differentiation. Based on morphological features, the invasive growth pattern and immunophenotype, a diagnosis of primary diffuse meningeal melanomatosis was established. No extracranial primary melanoma was identified at postmortem examination. From a comparative perspective, this case mirrors the spectrum of primary central nervous system melanocytic tumours recognised in human neuropathology, where the exclusion of metastatic disease is essential, and histological features such as mitotic activity and parenchymal invasion correlate with biological behaviour.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098139/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43081715",
-      "title": "Presumed Leflunomide-Induced Lung Injury in a Dog.",
-      "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
-      "publication_date": "2026-11",
-      "abstract": "To describe a clinical case of presumed drug-induced lung disease (DILD) caused by leflunomide, including a clinical case summary and a discussion of current veterinary and translational understandings of the diagnostic and therapeutic approach to DILD and the possible relationship between leflunomide use and interstitial lung disease in a dog. A 1-year-old intact male mixed-breed dog with a history of steroid-responsive meningitis-arteritis managed on prednisone, leflunomide, and cyclosporine was presented for a 2-day history of coughing, vomiting, lethargy, and anorexia. Thoracic radiographs showed an interstitial pulmonary pattern, while computed tomography showed diffuse pulmonary infiltrates and severe tracheobronchial lymphadenomegaly. Diagnostic testing including fungal serology and airway cytology/culture effectively ruled out infectious etiologies. Because the patient responded completely to a cessation of leflunomide therapy and anti-inflammatory doses of corticosteroids, we suspect these signs were the result of DILD as has been reported with leflunomide use in people. This is the first report of leflunomide-induced lung disease in veterinary medicine. Clinicians should be aware of the adverse drug event and use caution when considering this medication in patients with preexisting pulmonary disease.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43081715/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43079147",
-      "title": "Cystic clear cell thymoma in a cat: clinical, imaging, anatomopathological and immunohistochemical findings.",
-      "journal": "Veterinary research communications",
-      "publication_date": "2026-11",
-      "abstract": "Thymomas are uncommon thymic epithelial neoplasms in cats and may present uncommon histological variants, such as cystic clear cell thymoma. The aim of this case report was to describe the clinical, imaging, anatomopathological, and immunohistochemical findings of a cystic clear cell thymoma in a four-year-old mixed-breed female cat presented with anorexia and progressive dyspnea. Imaging examinations revealed a large heterogeneous mediastinal mass with cystic components, accompanied by pleural effusion and pulmonary compression. Ultrasound-guided cytology was inconclusive. Despite intensive supportive care, the patient died due to respiratory failure. Necropsy revealed a large mediastinal mass occupying approximately 70-80% of the thoracic cavity, accompanied by compressive pulmonary atelectasis and hydrothorax. Histologically, the neoplasm was predominantly composed of carbohydrate-rich clear epithelial cells accompanied by cystic structures, scattered mature lymphocytes and rare Hassall's corpuscles. Immunohistochemistry demonstrated strong nuclear expression of p40, p63 and CKAE1/AE3 in the neoplastic cells, whereas CD3 labeling was restricted to non-neoplastic lymphocytes, supporting the diagnosis of cystic clear cell thymoma. This report expands the current knowledge of this rare tumor variant in cats and highlights the importance of imaging examinations, histopathology, and immunohistochemistry for establishing a definitive diagnosis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43079147/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43073020",
-      "title": "Description of a transtemporal surgical approach to the mandibular coronoid process region in two dogs with oral pain.",
-      "journal": "The Journal of small animal practice",
-      "publication_date": "2026-11",
-      "abstract": "Conditions affecting the mandibular coronoid process and surgical approaches to it are rarely described in veterinary medicine. We describe and illustrate an alternative surgical approach to the mandibular coronoid process in two dogs. Two dogs presented with a chronic history of pain while opening the mouth. Computed tomography identified unilateral contrast-enhancing soft tissues around the proximal mandibular coronoid process. The mandibular coronoid process in each dog was approached via a transtemporal muscular approach dorsal to the zygomatic arch, without the need for a zygomatic osteotomy. This allowed access to both the proximal medial and lateral aspects of the mandibular coronoid process. A foreign body was surgically identified in one case, whereas no foreign material was retrieved in the other. Both dogs were free of clinical signs up to 6 months postoperatively. The described technique provided a less invasive approach, resulting in reduced tissue damage, reduced postoperative pain and rapid recovery.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073020/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43070051",
-      "title": "Suspected Incidental Release of Cardiac Tamponade From Chest Compressions in a Dog.",
-      "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
-      "publication_date": "2026-11",
-      "abstract": "To describe the clinical presentation, management, and outcome of a dog with suspected pericardial effusion and cardiac tamponade that may have been released with chest compressions during CPR. A dog was presented to a primary care veterinarian for dyspnea. Thoracic radiographs showed a globoid cardiac silhouette and no pleural effusion. The dog was transferred immediately to a referral veterinary hospital and was unresponsive and pulseless on arrival. Chest compressions were commenced as part of CPR, and return of spontaneous circulation was achieved. Thoracic radiographs after return of spontaneous circultation showed a more normal-appearing cardiac silhouette and new pleural effusion. An echocardiogram showed a right auricular mass. The dog died at home approximately 48 h after initial presentation. This report describes the first known case of suspected incidental release of cardiac tamponade temporally associated with chest compressions in a dog.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43070051/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
