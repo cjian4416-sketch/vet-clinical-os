@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-23T02:17:52.093115+00:00",
+  "updated_at": "2026-12-24T02:36:27.777704+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -31,6 +31,16 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43231595",
+      "title": "Diagnosis and Management of Primary Femoral Hemangiosarcoma in a Cat.",
+      "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+      "publication_date": "2027-Jan",
+      "abstract": "A 5-year-old male castrated Ragdoll presented for acute right pelvic limb lameness. Radiographs revealed an aggressive, monostotic, and predominantly osteolytic lesion of the right femur with irregular periosteal proliferation. Thoracic radiographs and abdominal ultrasound showed no evidence of metastasis. Surgical intervention, repeated imaging, and individualized adjuvant doxorubicin chemotherapy may have contributed to prolonged survival time and maintaining quality of life. Hemangiosarcoma is rare in cats, and management typically relies on extrapolation from canine literature. Primary appendicular hemangiosarcoma is exceptionally uncommon; based on a systematic literature review (PubMed, CAB, VetSRev; inception-May 2026), this is the first reported case of feline femoral hemangiosarcoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231595/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -231,6 +241,16 @@
       "publication_date": "2026-05",
       "abstract": "A 6-year-old neutered male feline patient was presented with left sided facial swelling. A diagnosis of benign hypertrophy of the masseter and pterygoid muscles was made based on clinical, imaging, and histopathologic findings. Benign hypertrophy of masticatory muscles is an uncommon condition described in the human literature. Masseter muscle hypertrophy has been diagnosed rarely in humans with few references reporting concurrent hypertrophy of the medial and lateral pterygoid muscles. The primary inciting cause of this condition is unknown. Treatment in humans is primarily sought for cosmetic reasons with multiple treatment modalities being described including medical and surgical management. This article describes the first reported case of benign masseter and pterygoid muscle hypertrophy in the veterinary literature.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42112677/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43229777",
+      "title": "Histological Regression of Neoplasia Associated With Lokivetmab and Concurrent Immunomodulatory Therapies in Two Dogs With Canine Cutaneous Epitheliotropic T-Cell Lymphoma.",
+      "journal": "Veterinary dermatology",
+      "publication_date": "2026-12",
+      "abstract": "In two dogs with cutaneous epitheliotropic T-cell lymphoma, off-label lokivetmab administered concurrently with other immunomodulatory therapy rapidly relieved severe pruritus and was associated with partial regression of skin lesions; follow-up biopsy samples showed no neoplastic cells, suggesting a potential adjunct benefit beyond pruritus control. Prospective studies with larger cohorts are needed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229777/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -781,26 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "To describe the anatomical characteristics and surgical practicality of repairing an ostium secundum atrial septal defect (ASD), lacking a dorsal rim, in a dog. Case report. A 1-year-old, 4.7 kg spayed female Bichon Frise dog presenting with exercise intolerance and cough. Clinical data, including diagnostic imaging studies, surgical records, and postoperative follow-up findings, were reviewed. The dog underwent open-heart repair under cardiopulmonary bypass using a glutaraldehyde-fixed autologous pericardial patch, with the rim-deficient dorsal portion anchored to the atrial free wall. The dog recovered uneventfully from surgery, and the closed defect remained stable during a 406 days follow-up period. No peri- or postoperative complications were observed. Surgical closure of a secundum ASD lacking a dorsal rim was successfully achieved using an autologous pericardial patch, resulting in stable defect repair without complications during follow-up.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099923/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43098659",
-      "title": "Computed tomographic features and clinical outcome of a presumed subconjunctival hibernoma in a dog.",
-      "journal": "The Journal of small animal practice",
-      "publication_date": "2026-11",
-      "abstract": "An 11-year-old male neutered German shepherd dog was presented for evaluation of a left subconjunctival mass associated with mild exophthalmos and ventral globe deviation. CT identified a well-defined, contrast-enhancing, soft tissue attenuating mass within the dorsal subconjunctival region. The mass was removed via globe-sparing excisional biopsy after it was found intraoperatively to be discrete and readily separable from surrounding tissues. Histopathology identified an adipocytic neoplasm most consistent with hibernoma, although liposarcoma could not be definitively excluded. No clinically apparent local tumour recurrence was identified on general physical examination 18 months postoperatively. This report provides CT characterisation of a presumed subconjunctival hibernoma together with globe-sparing excision and long-term clinical follow-up.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098659/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43098139",
-      "title": "Primary diffuse meningeal melanomatosis in a dog: Histopathological and immunohistochemical findings.",
-      "journal": "Australian veterinary journal",
-      "publication_date": "2026-11",
-      "abstract": "Primary diffuse meningeal melanomatosis is a rare neoplasm in dogs that arises from leptomeningeal melanocytes of neural crest origin. This report describes the clinicopathological and immunohistochemical features of a primary diffuse meningeal melanomatosis in a 10-year-old female spayed Staffordshire Bull Terrier that presented with progressive neurological dysfunction, including blindness and seizures. Cerebrospinal fluid analysis revealed moderate mononuclear pleocytosis. Histologically, a densely cellular, poorly demarcated and infiltrative neoplasm multifocally expanded the leptomeninges overlying the cerebrum and cerebellum and invaded the adjacent neuroparenchyma. Neoplastic cells were arranged in sheets, cords and solid aggregates, polygonal to spindle-shaped and occasionally contained intracytoplasmic, brown granular pigment consistent with melanin. Immunohistochemically, neoplastic cells exhibited moderate diffuse nuclear immunoreactivity for SOX10 and moderate cytoplasmic labelling for Melan A, supporting melanocytic differentiation. Based on morphological features, the invasive growth pattern and immunophenotype, a diagnosis of primary diffuse meningeal melanomatosis was established. No extracranial primary melanoma was identified at postmortem examination. From a comparative perspective, this case mirrors the spectrum of primary central nervous system melanocytic tumours recognised in human neuropathology, where the exclusion of metastatic disease is essential, and histological features such as mitotic activity and parenchymal invasion correlate with biological behaviour.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098139/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
