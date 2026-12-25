@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-24T02:36:27.777704+00:00",
+  "updated_at": "2026-12-25T02:33:28.963287+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -241,6 +241,16 @@
       "publication_date": "2026-05",
       "abstract": "A 6-year-old neutered male feline patient was presented with left sided facial swelling. A diagnosis of benign hypertrophy of the masseter and pterygoid muscles was made based on clinical, imaging, and histopathologic findings. Benign hypertrophy of masticatory muscles is an uncommon condition described in the human literature. Masseter muscle hypertrophy has been diagnosed rarely in humans with few references reporting concurrent hypertrophy of the medial and lateral pterygoid muscles. The primary inciting cause of this condition is unknown. Treatment in humans is primarily sought for cosmetic reasons with multiple treatment modalities being described including medical and surgical management. This article describes the first reported case of benign masseter and pterygoid muscle hypertrophy in the veterinary literature.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42112677/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43235571",
+      "title": "Disseminated mycosis caused by Phialemonium thermophilum in a Dalmatian dog.",
+      "journal": "Australian veterinary journal",
+      "publication_date": "2026-12",
+      "abstract": "Opportunistic infections caused by environmental hyaline fungi are increasingly recognised in animals. The closely related genera of Phialemonium and Acremonium are uncommon causes of invasive mycosis in dogs. Phialemonium thermophilum has not previously been reported as a cause of systemic disease in animals or humans. A 3-year-old castrated Dalmatian dog presented with urinary incontinence and tremors, with only persistent eosinophilia as the main clinicopathological finding, culminating in rapid neurological deterioration and euthanasia. Necropsy and histopathology revealed disseminated pyogranulomatous and necrotising inflammation with intralesional septate hyphae in the left kidney, brain and multiple organs, consistent with haematogenous spread. Colonial and microscopic morphology was consistent with P. thermophilum. Isolates from the liver and spleen were identified by pan-fungal PCR and 28S sequencing with 99.82% similarity across the LSU locus, and 96.33% similarity across the ITS locus, with the type strain (CBS 734.71). Similarly, isolates from the left kidney were in concordance with those from the liver and spleen with a 96.17% similarity across the ITS locus, with the type strain. This represents the first reported case, amongst animals and people, of systemic P. thermophilum infection. Increased awareness of regional fungal pathogens and their clinical behaviour, in addition to searching for causes of eosinophilia when clinical presentation is nonspecific, may facilitate earlier recognition and improve prognosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235571/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -791,16 +801,6 @@
       "publication_date": "2026-11",
       "abstract": "Hepatic neuroendocrine carcinoma is a rare hepatic neoplasm in cats. It is generally considered highly malignant with a poor prognosis. Therefore, early diagnosis and appropriate treatment of such tumors are critical for a successful outcome. This report describes a 6-year-old male Oriental Longhair cat presented to our hospital with a primary complaint of recurrent vomiting and mild abdominal distension. Ultrasonography revealed heterogeneous echogenicity of the hepatic parenchyma, indicating uneven hepatic density. Laparotomy revealed white and dark red nodules of varying sizes on the liver surface. Histopathological examination showed that the hepatic mass was composed of malignant neoplastic cells with typical neuroendocrine differentiation features. Immunohistochemical staining for CgA and NSE confirmed that the liver tumor cells were derived from the neuroendocrine system. Following histopathological diagnosis, the cat received palliative treatment and died 34 days after the initial presentation. Through histopathological observation and diagnosis of feline hepatic neuroendocrine carcinoma, this study provides a useful reference for the future clinical diagnosis of this disease.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43102671/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43099923",
-      "title": "Surgical repair of an ostium secundum atrial septal defect with absent dorsal rim in a dog.",
-      "journal": "Veterinary surgery : VS",
-      "publication_date": "2026-11",
-      "abstract": "To describe the anatomical characteristics and surgical practicality of repairing an ostium secundum atrial septal defect (ASD), lacking a dorsal rim, in a dog. Case report. A 1-year-old, 4.7 kg spayed female Bichon Frise dog presenting with exercise intolerance and cough. Clinical data, including diagnostic imaging studies, surgical records, and postoperative follow-up findings, were reviewed. The dog underwent open-heart repair under cardiopulmonary bypass using a glutaraldehyde-fixed autologous pericardial patch, with the rim-deficient dorsal portion anchored to the atrial free wall. The dog recovered uneventfully from surgery, and the closed defect remained stable during a 406 days follow-up period. No peri- or postoperative complications were observed. Surgical closure of a secundum ASD lacking a dorsal rim was successfully achieved using an autologous pericardial patch, resulting in stable defect repair without complications during follow-up.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43099923/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
