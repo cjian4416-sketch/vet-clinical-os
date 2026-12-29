@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-28T02:07:57.174011+00:00",
+  "updated_at": "2026-12-29T04:12:58.889190+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -265,6 +265,16 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "43244006",
+      "title": "[A case of severe hearing loss caused by complex noise exposure in a police dog trainer].",
+      "journal": "Zhonghua lao dong wei sheng zhi ye bing za zhi = Zhonghua laodong weisheng zhiyebing zazhi = Chinese journal of industrial hygiene and occupational diseases",
+      "publication_date": "2026-Dec",
+      "abstract": "This paper reported a case of binaural hearing loss in a police dog trainer caused by long-term unprotected exposure to complex noise. The patient worked as a police dog trainer with occupational exposure to noise from firecrackers and dog barking. He developed binaural hearing loss in 2017, which could be relieved by rest. In May 2023, after participating in police dog bite training and close exposure to noise from dog barking and firecrackers, the binaural hearing loss of the patient was aggravated, accompanied with tinnitus and ear distending pain. Recurrent exacerbation of symptoms occurred upon re-exposure to similar noise, with progressive hearing deterioration. The patient was diagnosed with occupational moderate noise-induced deafness on July 16th, 2024. Combined with the patient's medical records, occupational history, on-site investigation results and occupational disease diagnosis conclusions, this paper analyzed the correlation between the onset characteristics of the case and noise, extended the discussion on the common problems of noise exposure in the police dog training industry, and put forward targeted prevention and control countermeasures, aiming to enhance the attention to the occupational health of police dog trainers, improve the industrial noise prevention and control system, and reduce the occurrence of noise-induced hearing loss.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244006/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "43218936",
       "title": "Mitral valve-associated mass-like lesion with leaflet restriction and presumed pulmonary oedema in a dog.",
       "journal": "The Journal of small animal practice",
@@ -321,6 +331,26 @@
       "publication_date": "2026-12",
       "abstract": "Nocardia spp. are environmental opportunistic pathogens and can affect domestic animals depending on the infectious dose, bacterial species, and host immune status; infection frequently results in pyogranulomatous inflammation. A pyogranulomatous pneumonia caused by Nocardia sp. was reported in a 6-month-old dog coinfected with canine distemper virus. The animal had alopecia, apathy, anorexia, lateral recumbency, and severe respiratory distress. Hematological analysis revealed normochromic anemia, toxic neutrophils, and intraleukocytic Lentz inclusion bodies. Lung histopathology confirmed severe pyogranulomatous pneumonia, and Gram staining revealed Gram-positive rods within histiocytes. White, powdery, catalase-positive colonies were isolated from pulmonary pyogranuloma samples and microscopically identified as branching, Gram-positive, partially acid-fast rods. Genus identification was performed by hsp65 gene sequencing. This case highlights the need for molecular tools for accurate diagnosis given the morphological similarities between Nocardia spp. and other actinomycetes.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43187823/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43249729",
+      "title": "Case Report: CT-based 3D-printed model-assisted planning for repair of a chronic comminuted feline femoral diaphyseal fracture.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "CT-based three-dimensional (3D)-printed models have been applied to veterinary fracture management; however, rigid bone models do not reproduce peri-fracture soft-tissue constraints. A 7-month-old domestic short-haired cat rescued after an unknown period following trauma was referred 38 days after rescue with a chronic comminuted fracture of the left femoral diaphysis. The cat was debilitated; the entire left forelimb distal to the shoulder joint was absent, including the humerus. Radiographs showed overlapping fracture fragments, but the precise fracture morphology was unclear; therefore, computed tomography (CT) was performed. A three-dimensional (3D)-printed model of the fractured femur was created from CT data to enable detailed preoperative rehearsal for open reduction and internal fixation (ORIF). Intraoperatively, abundant peri-fracture fibrous tissue was encountered, and the achieved reduction and implant configuration differed from the model-based plan. Postoperatively, the cat could stand and walk with gradual improvement in weight-bearing lameness. Radiographic fracture union was documented on postoperative day 57. Following MRSA isolation from a postoperative abscess aspirate, recurrent local abscessation prompted implant removal and fistula debridement on postoperative day 100, after radiographic union had been documented on postoperative day 57. This case illustrates both the utility and limitations of a rigid 3D-printed bone model for planning chronic fracture repair. The 3D-printed model facilitated preoperative rehearsal and implant pre-contouring, but the achieved reduction and implant configuration differed from the rehearsal plan. Intraoperatively observed soft-tissue constraints likely contributed to these discrepancies, although potential inaccuracies in modeling, fabrication, and surgical positioning could not be excluded. Stable fixation and radiographic union were achieved despite residual alignment deviations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249729/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43247357",
+      "title": "Fecal microbiota transplantation by retention enema in a puppy with recurrent giardiasis and gastrointestinal dysbiosis: a case report.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "Recurrent giardiasis remains a therapeutic challenge in some dogs despite appropriate antiparasitic treatment and environmental management. Fecal microbiota transplantation (FMT) has emerged as a microbiota-directed therapy for several canine gastrointestinal disorders; however, its use in dogs with recurrent giardiasis has not been reported. A 5-month-old female intact Golden Retriever presented with chronic diarrhea associated with recurrent  Giardia duodenalis  infection despite repeated antiparasitic therapy, environmental hygiene measures, dietary modification, probiotics, and oral lyophilized fecal microbiota capsules. Fecal microbiome analysis identified significant gastrointestinal dysbiosis (Dysbiosis Index 4.4) with decreased abundance of  Peptacetobacter ( formerly  Clostridium) hiranonis . Following a fresh donor fecal microbiota transplantation retention enema (FMT-RE), fecal consistency normalized within 10 days and remained normal throughout approximately 5 months of follow-up without additional antiparasitic therapy. Repeat fecal microbiome analysis demonstrated normalization of the Dysbiosis Index (0.8) and  P. hiranonis  abundance. Although  Giardia  antigen positivity persisted on follow-up,  Giardia  cysts were no longer detected on fecal examination. This case describes sustained clinical resolution of chronic diarrhea associated with recurrent giardiasis following multimodal management that included adjunctive FMT-RE. The temporal association between FMT-RE, normalization of the Dysbiosis Index, and sustained clinical improvement supports further investigation of FMT-RE as an adjunctive treatment for dogs with recurrent giardiasis complicated by gastrointestinal dysbiosis. Conventional FMT may serve as a foundation for identifying beneficial microbial populations and functions to guide the development of targeted or synthetic microbiome-based therapeutics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43247357/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -771,36 +801,6 @@
       "publication_date": "2026-07",
       "abstract": "This report describes two canine cases involving fracture of a small-bore wire-guided thoracostomy drain during pericardiocentesis and thoracocentesis. Clinical records were reviewed to extract relevant signalment, presentation details, diagnostic findings, procedural notes, interventions and outcomes.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42472666/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "41928403",
-      "title": "Ecological Implications of Rodenticide Exposure: First Evidence of Bromadiolone Poisoning in an Indian Leopard ( Panthera pardus fusca ).",
-      "journal": "Environmental toxicology",
-      "publication_date": "2026-04",
-      "abstract": "Large carnivores such as Indian leopard ( Panthera pardus fusca ) play a crucial role in maintaining ecosystem stability. However, they face increasing threats from habitat loss and other anthropogenic pressures. One significant but underreported threat is unintentional or deliberate poisoning, particularly from chemical pesticides. This study reports the first documented case of rodenticide (bromadiolone) poisoning in a large mammalian carnivore in India. In this study, a deceased female leopard (~5 years old) was recovered from the Nilgiris Forest Division, Tamil Nadu, India. Tissues of kidney, liver, and gut contents of the leopard were collected for toxicological investigation. Using high-performance liquid chromatography-mass spectrometry (LC-MS/MS), the samples were screened for 51 pesticides. Bromadiolone, a second-generation anticoagulant rodenticide (SGAR), was detected at concentrations of 802.9 ng/g in kidney, 237.7 ng/g in liver, and 39.3 ng/g in gut. No other pesticides were detected in any of the samples studied. Postmortem examination revealed internal hemorrhaging consistent with bromadiolone-induced coagulopathy, confirming it as the likely cause of death. This study underscores the ecological risk posed by rodenticides through deliberate or secondary poisoning of nontarget wildlife. To prevent such incidents, stricter regulations and greater public awareness regarding the use of anticoagulant rodenticides near forested areas are urgently needed. Additionally, long-term monitoring and research on rodenticide exposure are strongly recommended to guide further conservation actions and safeguard wildlife across the country.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41928403/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43104533",
-      "title": "Cerebellar haemorrhage associated with a congenital vascular malformation in a four-week-old Bernese mountain dog puppy.",
-      "journal": "Acta veterinaria Scandinavica",
-      "publication_date": "2026-11",
-      "abstract": "Spontaneous intracranial haemorrhage is rarely reported in young animals but may result in severe neurological deficits if present. Clinical signs and imaging findings may mimic other intracranial pathologies, including neoplasia and inflammatory disorders. Advanced imaging, particularly magnetic resonance imaging (MRI) of the neurocranium, is essential for accurate clinical diagnosis and characterisation of intracranial lesions. A four-week-old Bernese Mountain Dog puppy was presented with acute, non-progressive cerebellar ataxia, hypermetria, and intention tremors. Neurological examination localised the lesion to the cerebellum. Differential diagnoses included neoplasia, inflammatory disease, and vascular pathology. MRI of the brain revealed a cerebellar lesion with mixed signal characteristics and susceptibility artefacts consistent with haemorrhage. The puppy was euthanised, and histopathological examination identified a vascular lesion most consistent with a congenital vascular malformation with secondary haemorrhage. This case highlights intracranial haemorrhage secondary to a vascular malformation as an important differential diagnosis for acute cerebellar dysfunction in young dogs. The case report contributes to the limited literature describing the clinical presentation, neurological examination findings, MRI characteristics, and pathological features of intracranial haemorrhage in puppies. Recognition of this condition may facilitate more accurate diagnosis and inform clinical decision-making in similar cases.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104533/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "43102671",
-      "title": "Histopathological observation and diagnosis of hepatic neuroendocrine carcinoma in a cat.",
-      "journal": "Veterinary research communications",
-      "publication_date": "2026-11",
-      "abstract": "Hepatic neuroendocrine carcinoma is a rare hepatic neoplasm in cats. It is generally considered highly malignant with a poor prognosis. Therefore, early diagnosis and appropriate treatment of such tumors are critical for a successful outcome. This report describes a 6-year-old male Oriental Longhair cat presented to our hospital with a primary complaint of recurrent vomiting and mild abdominal distension. Ultrasonography revealed heterogeneous echogenicity of the hepatic parenchyma, indicating uneven hepatic density. Laparotomy revealed white and dark red nodules of varying sizes on the liver surface. Histopathological examination showed that the hepatic mass was composed of malignant neoplastic cells with typical neuroendocrine differentiation features. Immunohistochemical staining for CgA and NSE confirmed that the liver tumor cells were derived from the neuroendocrine system. Following histopathological diagnosis, the cat received palliative treatment and died 34 days after the initial presentation. Through histopathological observation and diagnosis of feline hepatic neuroendocrine carcinoma, this study provides a useful reference for the future clinical diagnosis of this disease.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43102671/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
