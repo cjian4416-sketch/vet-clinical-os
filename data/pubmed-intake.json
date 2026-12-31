@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-30T02:40:51.613422+00:00",
+  "updated_at": "2026-12-31T02:40:21.620558+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -31,6 +31,16 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43255087",
+      "title": "Multiparametric Ultrasound Findings of a Sertoli Cell Tumour in a Dog.",
+      "journal": "Veterinary medicine and science",
+      "publication_date": "2027-Jan",
+      "abstract": "Cryptorchidism affects approximately 0.8-9.7% of dogs and increases the risk of testicular neoplasia. Advanced ultrasound techniques complement B-mode imaging by providing information on vascularisation, tissue stiffness, and microperfusion. To describe the contribution of multiparametric ultrasonography to the preoperative characterisation of a cryptorchid testicular lesion subsequently diagnosed as a Sertoli cell tumour. A 13-year-old intact male Yorkshire Terrier with unilateral inguinal cryptorchidism was evaluated for enlargement of a retained testicle. Multiparametric ultrasonography, including B-mode, colour Doppler, strain elastography, two-dimensional shear wave elastography, and contrast-enhanced ultrasonography, was performed. B-mode imaging identified architectural distortion and a central hypoechoic nodular lesion. Additional techniques demonstrated intralesional and perilesional vascularisation, areas of high relative stiffness, and contrast enhancement. Orchiectomy and histopathology confirmed a Sertoli cell tumour. Multiparametric ultrasonography provided complementary information for preoperative lesion characterisation but did not establish the histologic subtype or distinguish benign from malignant behaviour.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255087/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -291,6 +301,26 @@
       "publication_date": "2026-12",
       "abstract": "PubMed 未提供摘要。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43218136/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43256864",
+      "title": "The first autochthonous case of  Dirofilaria immitis  infection in a dog in eastern Poland - confirmed by post-mortem examination.",
+      "journal": "Annals of agricultural and environmental medicine : AAEM",
+      "publication_date": "2025-12",
+      "abstract": "Dirofilaria immitis  is an emerging parasitic threat in Central Europe with veterinary and zoonotic relevance. The case is described of a fatal autochthonous case in a seven-year-old Cavalier King Charles Spaniel from south-eastern Poland, with no travel history. The dog presented with dyspnea, ascites, cough, syncope, and cyanosis; echocardiography revealed right heart enlargement, tricuspid regurgitation, pulmonary hypertension, and left ventricular diastolic collapse. Euthanasia was performed due to poor prognosis. Necropsy identified six pre-adult worms in the right atrium, ventricle, and pulmonary outflow tract, with pulmonary congestion and oedema. This prepatent infection confirms local transmission of  D. immitis  in Poland and highlights the growing risk of autochthonous dirofilariosis in Central Europe, driven by climate change, vector spread, and animal movement. Vigilance is warranted given the public health implications and potential for misdiagnosis of human pulmonary lesions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256864/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43255536",
+      "title": "Case Report: Fluorescence-guided surgery using delayed-window indocyanine green for canine primary spinal cord tumours.",
+      "journal": "Frontiers in oncology",
+      "publication_date": "2026-12",
+      "abstract": "Primary spinal cord tumours are a clinically significant cause of progressive myelopathy in dogs and present considerable surgical challenges due to their intimate association with the spinal cord and surrounding neurovascular structures. Near-infrared fluorescence (NIRF) imaging is an emerging intraoperative imaging technique in veterinary medicine. Delayed-window indocyanine green (DW-ICG) fluorescence involves assessing tissue fluorescence after a defined interval following ICG administration, allowing the contrast agent to clear from surrounding tissues and potentially enhancing tumour visualisation. Although this approach has been investigated in human oncology, its application in veterinary medicine remains limited, particularly for the detection of canine spinal neoplasia. This case series describes two dogs with primary spinal cord tumours managed using DW-ICG fluorescence-guided surgery. The first case involved a 6-year-old intact female Pit Bull Terrier presenting with ambulatory hindlimb paraparesis (Modified Frankel Score [MFS] II/V) secondary to a L2-L3 spinal tumor. The second case describes a 10-year-old intact male Bulldog presenting with non-ambulatory tetraparesis (MFS III/V) secondary to a C4 neoplastic lesion. In both cases, ICG was administered intravenously on the day preceding surgery to enable near-infrared fluorescence-guided tumour localisation during surgical excision. ICG fluorescence imaging enabled visualisation of the lesion beneath the dura mater, facilitated selection of the optimal site for durectomy, and provided additional intraoperative contrast between neoplastic and adjacent spinal cord tissue. Although persistent fluorescence was also present in surrounding tissues to a lesser extent, ICG fluorescence provided useful intraoperative visualisation of tumour-associated vasculature and the tumour itself. Neurologic function improved postoperatively in both dogs. Delayed-window ICG fluorescence facilitated tumour localisation and surgical planning, supporting a precise surgical approach while preserving adjacent neural structures. These findings highlight both the potential value and current limitations of ICG fluorescence in the surgical management of canine spinal tumours.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255536/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -771,36 +801,6 @@
       "publication_date": "2026-07",
       "abstract": "Rabies is almost invariably fatal after symptom onset but is preventable with timely post-exposure prophylaxis. A 23-year-old woman presented after a category III stray-cat bite. In 2022, tongue swelling and generalized urticaria had occurred immediately after her first rabies vaccine dose, and the series was discontinued. Because the new exposure was high risk and she was not fully immunized, prophylaxis was administered in a resuscitation area with intramuscular epinephrine and advanced airway equipment immediately available. Equine rabies immunoglobulin and vaccine were given after antihistamine and corticosteroid premedication. Only transient localized erythema occurred. After the first two doses were tolerated during 16- and 8-h observation periods, the third and fourth doses were administered after oral cetirizine with 4-h monitoring in a standard monitored area. After individualized assessment, prophylaxis may be completed despite previous immediate hypersensitivity when full resuscitation preparedness and progressive de-escalation of monitoring are used. Premedication does not prevent anaphylaxis and must not replace prompt epinephrine treatment.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42580000/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42488998",
-      "title": "Surgical management of a penetrating cardiac foreign body causing tamponade in a dog: case report.",
-      "journal": "Australian veterinary journal",
-      "publication_date": "2026-07",
-      "abstract": "Penetrating cardiac foreign bodies are rare in dogs but can result in life-threatening complications, including pericardial effusion and cardiac tamponade. Prompt diagnosis, emergency stabilization, and definitive surgical management are essential to achieve a favorable outcome. An 8-year-old spayed female mixed-breed dog weighing 11.3 kg was presented for evaluation of lethargy. The owner suspected that a foreign body had become lodged in the left lateral thoracic wall approximately 24 h earlier. Thoracic radiographs identified a metallic foreign body within the fourth left intercostal space, directed toward the cardiac silhouette. Shortly after radiographic examination, the dog developed acute dyspnea, oral mucosal cyanosis, jugular venous distension, weak femoral pulses, and muffled heart sounds. Echocardiography revealed pericardial effusion causing cardiac tamponade and a hyperechoic structure consistent with a foreign body perforating the pericardium and left ventricular free wall. Emergency pericardiocentesis resulted in rapid clinical improvement. Computed tomography performed for surgical planning confirmed a metallic foreign body embedded approximately 3.1 cm within the left ventricular free wall, with its tip directed toward the left atrium. A left lateral thoracotomy followed by subphrenic pericardiectomy was performed, and the foreign body, identified as a 4.8-cm sewing needle, was successfully removed. At 9-day follow-up, the dog was clinically normal with an uncomplicated surgical wound and no radiographic evidence of pleural effusion or pulmonary abnormalities. Electrocardiography demonstrated persistent right bundle branch block and axis deviation. This case demonstrates that penetrating cardiac foreign bodies should be considered in dogs presenting with thoracic penetrating injuries and acute cardiovascular compromise. Echocardiography is invaluable for rapid diagnosis of cardiac tamponade, while computed tomography facilitates surgical planning. Emergency pericardiocentesis can be life-saving, and prompt surgical removal of the foreign body may result in an excellent short-term clinical outcome despite persistent postoperative conduction abnormalities.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42488998/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42486512",
-      "title": "Endogenous rhinolithiasis in a dog: computed tomographic findings, histopathology and surgical removal via a transalveolar approach.",
-      "journal": "The Journal of small animal practice",
-      "publication_date": "2026-07",
-      "abstract": "An 8-year-old spayed female Chihuahua (1.9 kg) was referred for a 7-month history of dyspnoea, stertor and right-sided nasal discharge. Contrast-enhanced computed tomography identified a 6.3 × 4.1 × 3.6 mm irregular mineral-attenuating structure within the right nasal cavity and mild bilateral intranasal fluid, supporting rhinolithiasis. Endoscopic retrieval was attempted but was unsuccessful because the calculus was large relative to the nasal lumen and firmly adhered to the turbinates. Surgical removal was therefore performed via a transalveolar approach following extraction of the right maxillary canine tooth. Postoperative and follow-up computed tomography at 3 and 11 months confirmed complete removal and no recurrence, with resolution of clinical signs. Histopathology demonstrated basophilic mineralised deposits without an exogenous nidus, supporting an endogenous rhinolith. This case highlights the value of computed tomography for diagnosis and procedural planning and suggests that a transalveolar approach can be a useful salvage option when endoscopic extraction is unsuccessful.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42486512/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42472666",
-      "title": "Intracavity catheter fragmentation during modified Seldinger pericardiocentesis and thoracocentesis in two dogs.",
-      "journal": "The Journal of small animal practice",
-      "publication_date": "2026-07",
-      "abstract": "This report describes two canine cases involving fracture of a small-bore wire-guided thoracostomy drain during pericardiocentesis and thoracocentesis. Clinical records were reviewed to extract relevant signalment, presentation details, diagnostic findings, procedural notes, interventions and outcomes.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42472666/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
