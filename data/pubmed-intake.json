@@ -1,7 +1,7 @@
 {
   "source": "PubMed E-utilities",
   "query": "(\"case reports\"[Publication Type]) AND (dog OR canine OR cat OR feline) AND (veterinary OR animal)",
-  "updated_at": "2026-12-31T02:40:21.620558+00:00",
+  "updated_at": "2027-01-01T02:43:28.300409+00:00",
   "policy": "自动任务只更新待审核线索。任何病例必须完成结构化审核、来源核对和教学重构后，才可进入正式训练池。",
   "records": [
     {
@@ -31,6 +31,16 @@
       "publication_date": "2026-11",
       "abstract": "Loxoprofen is a non-steroidal anti-inflammatory drug (NSAID) that can cause gastrointestinal injury and bleeding. This report describes two dogs from the same household that developed severe anemia, hypoproteinemia, and recurrent gastrointestinal bleeding following suspected accidental ingestion of loxoprofen. Repeated whole-blood transfusions resulted in only transient improvement despite ongoing medical management. Endoscopic examination identified pyloric gastric lesions considered the most likely source of bleeding in both dogs, and argon plasma coagulation (APC) was performed. In Case 1, suspected recurrent gastrointestinal bleeding prompted a second APC procedure, after which melena resolved and hematologic recovery occurred gradually. In Case 2, hematocrit continued to decrease despite two APC procedures and repeated transfusions, and a Billroth I procedure was performed, followed by clinical and hematologic improvement. These cases suggest that persistent gastrointestinal bleeding should be suspected when severe anemia and hypoproteinemia continue despite transfusion and medical management after suspected loxoprofen ingestion. Efforts should be made to identify the bleeding source, and hemostatic intervention, including APC or surgery, should be considered according to the patient's clinical condition and available treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134984/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43259106",
+      "title": "Anatomical Reconstruction of both Crura of the Lateral Collateral Ligament Using Knotless SwiveLock Anchors in a Dog With Traumatic Elbow Luxation.",
+      "journal": "Veterinary medicine and science",
+      "publication_date": "2027-Jan",
+      "abstract": "Traumatic elbow luxation in dogs may result in both rotational and translational instability. Reconstruction of the cranial crus of the lateral collateral ligament (LCL) may restore rotational stability but may be insufficient when residual humeroulnar translation persists, requiring additional reconstruction of the caudal crus. This study aims to describe anatomical reconstruction of both crura of the LCL using knotless SwiveLock anchors and FiberTape in a dog with traumatic elbow luxation, with additional transulnar stabilization to address persistent humeroulnar instability. A 7-year-old mixed-breed dog with traumatic lateral elbow luxation and complete rupture of both crura of the LCL underwent anatomical reconstruction using two knotless SwiveLock anchors and FiberTape. Following reconstruction of the cranial crus, persistent craniomedial humeral translation was observed during elbow flexion. The remaining FiberTape was therefore passed through a transulnar bone tunnel and secured with a medial cortical button to reconstruct the caudal crus and restore humeroulnar stability. Ligament isometry and joint stability were assessed intraoperatively throughout the range of motion. At 12 months postoperatively, the patient demonstrated full range of motion, normal weight-bearing, maintained joint congruity and no evidence of recurrent instability. Anatomical reconstruction of both crura of the LCL using two knotless SwiveLock anchors, FiberTape and transulnar cortical button fixation restored rotational and translational stability in this case. Reconstruction of the caudal crus was required to address residual humeroulnar instability that persisted after cranial crus reconstruction alone. Anatomical reconstruction of both crura using knotless anchors may represent a surgical option for selected cases of traumatic canine elbow luxation with persistent instability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259106/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -215,6 +225,16 @@
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
     {
+      "pmid": "42861925",
+      "title": "Possible novel manifestations of papillomaviral skin disease in 4 cats, including sebaceous gland adenoma, viral plaques confined to the digits, and a viral plaque containing novel cytopathic features and felis catus type 8 DNA sequences.",
+      "journal": "Veterinary pathology",
+      "publication_date": "2026-10",
+      "abstract": "Papillomaviruses (PVs) are associated with a variety of skin lesions in cats. Herein, is reported 4 cats with unusual lesions that were associated with PV infection. For each case, the lesions were examined histologically, and p16 CDKN2A  protein immunolabeling was performed. Total DNA was extracted from the lesions, and both consensus and specific PCR primers were used to amplify PV DNA. In addition,  in situ  hybridization (ISH) was used to try to detect PV DNA within 2 of the lesions. Two cats had benign proliferations of sebaceous glands that contained histological changes suggestive of PV infection. Lesions from both cats were found to contain FcaPV5 DNA, although ISH was unable to localize PV DNA within either lesion. Another cat had multiple ulcerated lesions that were confined to the digits. Histology of one of these lesions was consistent with a viral plaque. The plaque contained PV-induced cell changes and FcaPV2 sequences. The fourth cat had a viral plaque that contained FcaPV8 DNA sequences. The epithelial cells within this plaque contained large spherical eosinophilic cytoplasmic bodies that have not been previously described and could therefore be unique to this FcaPV type. The findings from these 4 cats expand the range of lesions associated with FcaPVs in cats and suggest that careful evaluation of epithelial skin lesions for the possibility of an FcaPV cause is warranted. It is important to determine whether lesions are caused by PV infection due to the increased likelihood that multiple lesions will develop in affected cats.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42861925/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
       "pmid": "42725627",
       "title": "Methomyl poisoning in dogs: report of 5 cases and literature review.",
       "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
@@ -311,6 +331,16 @@
       "publication_date": "2025-12",
       "abstract": "Dirofilaria immitis  is an emerging parasitic threat in Central Europe with veterinary and zoonotic relevance. The case is described of a fatal autochthonous case in a seven-year-old Cavalier King Charles Spaniel from south-eastern Poland, with no travel history. The dog presented with dyspnea, ascites, cough, syncope, and cyanosis; echocardiography revealed right heart enlargement, tricuspid regurgitation, pulmonary hypertension, and left ventricular diastolic collapse. Euthanasia was performed due to poor prognosis. Necropsy identified six pre-adult worms in the right atrium, ventricle, and pulmonary outflow tract, with pulmonary congestion and oedema. This prepatent infection confirms local transmission of  D. immitis  in Poland and highlights the growing risk of autochthonous dirofilariosis in Central Europe, driven by climate change, vector spread, and animal movement. Vigilance is warranted given the public health implications and potential for misdiagnosis of human pulmonary lesions.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43256864/",
+      "status": "pending_review",
+      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
+    },
+    {
+      "pmid": "43261251",
+      "title": "Hypoglycemia associated with nutritional rehabilitation in an emaciated dog: a case report.",
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12",
+      "abstract": "Hypoglycemia associated with refeeding syndrome has been well documented in the human literature, whereas in the veterinary literature, it has only been reported in a single case involving a feline patient. This case report describes an approximately 5-year-old male intact Beagle that became hypoglycemic after nutritional rehabilitation following a period of starvation. Treatment included gradual nutritional rehabilitation, supplementation with B vitamins, thiamine, L-arginine, L-carnitine, magnesium, fish oil, and iron dextran, and serial serum chemistry analyses and a complete blood workup. Ultimately, the dog's hypoglycemia resolved and he survived to discharge. The goal of this report is to document hypoglycemia associated with nutritional rehabilitation in an emaciated dog and to elaborate upon the criteria for defining refeeding syndrome in veterinary patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261251/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     },
@@ -771,36 +801,6 @@
       "publication_date": "2026-09",
       "abstract": "A 3-year-old male Border Collie diagnosed with immune-mediated dermatopathy, managed with tapering prednisolone and cyclosporine, developed rapidly progressive ocular signs and additional cutaneous lesions. Histopathology, mycological culture, polymerase chain reaction and sequencing confirmed intraocular and cutaneous infection due to Curvularia pseudobrachyspora and nasal squamous cell carcinoma. Upon confirmation of cutaneous infection, systemic antifungal therapy was initiated, but the clinical signs worsened and the patient died. Given the lack of guidelines for treatment of C. pseudobrachyspora, this patient's isolates were tested, and the minimum concentration and minimum effective concentration were obtained for selected antifungal drugs commonly used in veterinary medicine and compared to common filamentous and yeast fungal infections in dogs to provide general guidance into the treatment of this fungal species. Commonly utilised antifungal treatments used for common Aspergillus infections may prove ineffective against other filamentous fungi. Therefore, in the absence of standardised guidelines, each isolate should be assessed for appropriate treatment options.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42714271/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42697716",
-      "title": "Airway leakage due to intratracheal malpositioning of an oesophageal temperature probe in an anaesthetised dog.",
-      "journal": "Australian veterinary journal",
-      "publication_date": "2026-09",
-      "abstract": "A 10-year-old, 16.2-kg male neutered Beagle under general anaesthesia developed an airway leak following blind insertion of an oesophageal temperature probe. Before probe placement, anaesthesia was uneventful. Intubation was performed with a high-volume, low-pressure cuffed endotracheal tube. Immediately after probe placement, capnographic morphology transitioned from a normal rectangular waveform to a low-amplitude, triangular trace consistent with airway leakage. Repeated cuff inflation did not resolve the capnographic abnormalities. Reintubation revealed inadvertent tracheal placement of the temperature probe, which had presumably disrupted the cuff seal. Capnography normalised following reintubation and the procedure was completed uneventfully. This case report describes the malpositioning of an oesophageal temperature probe intratracheally, resulting in airway leakage in an anaesthetised dog. Sudden changes in capnographic waveform or a marked reduction in expected temperature following probe insertion should prompt consideration for oesophageal temperature probe malposition.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42697716/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42685523",
-      "title": "Sex steroids in animals absent gonads: A case series.",
-      "journal": "Theriogenology",
-      "publication_date": "2026-08",
-      "abstract": "Identifying possible sources of sex steroids is challenging in animals exhibiting apparent responses in reproductive tissues but presenting with a history of having been neutered. Sex steroids, typically secreted by the gonads, also induce responses in non-reproductive tissues including the skin or brain, sometimes affecting behaviors. The analysis of hormones has become a mainstay of diagnostic endocrinology in small and large animal practice. The repertoire of those with reproductive relevance has expanded significantly with specific immunoassays detecting anti-Müllerian hormone (AMH) from either ovarian granulosa or testicular Sertoli cells. This has proven to be extremely useful differentiating neutered animals from those that are not. When AMH is undetectable, indicating neutered status, the possibility of sex steroid secretion by non-gonadal, pathological tissue, or other exogenous sources becomes very real. Reported gonadal status (as stated by owners) is not always reliable given that changes of ownership are common, and neutering is not always complete, complicating initial diagnosis. The cases reported here include several that are unique in either their presentation, diagnostic approach or likely etiologic origin. All were submitted primarily for an assessment of their gonadal status. Collectively, they illustrate, with unusual insight, the utility of AMH as a gonadal biomarker, while obviating the complexity of interpretation of reproductive hormone analyses in supposedly gonadectomized cats, horses and dogs manifesting a variety of apparent, reproductive conditions and pathologies.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42685523/",
-      "status": "pending_review",
-      "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
-    },
-    {
-      "pmid": "42580000",
-      "title": "Rabies post-exposure prophylaxis after previous immediate hypersensitivity: A case report.",
-      "journal": "The American journal of emergency medicine",
-      "publication_date": "2026-07",
-      "abstract": "Rabies is almost invariably fatal after symptom onset but is preventable with timely post-exposure prophylaxis. A 23-year-old woman presented after a category III stray-cat bite. In 2022, tongue swelling and generalized urticaria had occurred immediately after her first rabies vaccine dose, and the series was discontinued. Because the new exposure was high risk and she was not fully immunized, prophylaxis was administered in a resuscitation area with intramuscular epinephrine and advanced airway equipment immediately available. Equine rabies immunoglobulin and vaccine were given after antihistamine and corticosteroid premedication. Only transient localized erythema occurred. After the first two doses were tolerated during 16- and 8-h observation periods, the third and fourth doses were administered after oral cetirizine with 4-h monitoring in a standard monitored area. After individualized assessment, prophylaxis may be completed despite previous immediate hypersensitivity when full resuscitation preparedness and progressive de-escalation of monitoring are used. Premedication does not prevent anaphylaxis and must not replace prompt epinephrine treatment.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42580000/",
       "status": "pending_review",
       "review_note": "自动抓取的元数据线索；必须核对原文、物种、临床价值、影像授权和适用边界后才能进入训练池。"
     }
